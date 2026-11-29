@@ -1,0 +1,470 @@
+{
+ "theme": "soleil",
+ "layout": "banner",
+ "music": "marimba",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "IMPRESSION • 10 SECONDES",
+ "file": "Abonnes_Eau_Kasumbalesa.xlsx",
+ "hook": "Tu imprimes… et les titres disparaissent après la page 1 ?",
+ "question": "Régie d'eau à Kasumbalesa : 120 abonnés sur 3 pages",
+ "headers": [
+  "N°",
+  "Abonné",
+  "Quartier",
+  "Facture (FC)"
+ ],
+ "col_ratio": [
+  0.12,
+  0.36,
+  0.24,
+  0.28
+ ],
+ "right_cols": [
+  0,
+  3
+ ],
+ "rows": [
+  [
+   "1",
+   "Ilunga Marc",
+   "Kawama",
+   "12 500"
+  ],
+  [
+   "2",
+   "Kasongo Ruth",
+   "Mokambo",
+   "9 000"
+  ],
+  [
+   "3",
+   "Mwamba Joël",
+   "Centre",
+   "15 000"
+  ],
+  [
+   "4",
+   "Ngoy Sylvie",
+   "Kawama",
+   "7 500"
+  ],
+  [
+   "5",
+   "Kyungu Paul",
+   "Frontière",
+   "11 000"
+  ],
+  [
+   "6",
+   "Banza Esther",
+   "Centre",
+   "8 500"
+  ],
+  [
+   "7",
+   "Mumba Jacques",
+   "Mokambo",
+   "13 000"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Onglet Mise en page :",
+   "path": [
+    "Mise en page",
+    "Imprimer les titres"
+   ]
+  },
+  {
+   "at": 9.4,
+   "text": "2. « Lignes à répéter en haut » :",
+   "fx": "$1:$1",
+   "fx_dur": 0.8
+  },
+  {
+   "at": 11.6,
+   "text": "3. OK, puis vérifie l'aperçu :",
+   "keys": [
+    "Ctrl",
+    "P"
+   ]
+  }
+ ],
+ "select": [
+  {
+   "at": 9.4,
+   "range": [
+    1,
+    0,
+    1,
+    3
+   ],
+   "until": 12.2
+  }
+ ],
+ "paints": [
+  {
+   "at": 10.4,
+   "rows": [
+    1
+   ],
+   "cols": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "fill": [
+    255,
+    224,
+    130
+   ],
+   "color": [
+    120,
+    60,
+    0
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "at": 4.2,
+   "until": 7.4,
+   "title": "Aperçu – AVANT",
+   "headers": [
+    "N°",
+    "Abonné"
+   ],
+   "col_ratio": [
+    0.24,
+    0.76
+   ],
+   "pages": [
+    [
+     [
+      "1",
+      "Ilunga M."
+     ],
+     [
+      "2",
+      "Kasongo R."
+     ],
+     [
+      "3",
+      "Mwamba J."
+     ],
+     [
+      "4",
+      "Ngoy S."
+     ],
+     [
+      "5",
+      "Kyungu P."
+     ],
+     [
+      "6",
+      "Banza E."
+     ],
+     [
+      "7",
+      "Mumba J."
+     ],
+     [
+      "8",
+      "Kalenga A."
+     ],
+     [
+      "9",
+      "Nawej F."
+     ],
+     [
+      "10",
+      "Mutombo D."
+     ],
+     [
+      "11",
+      "Kahilu B."
+     ]
+    ],
+    [
+     [
+      "41",
+      "Kabongo L."
+     ],
+     [
+      "42",
+      "Mbayo C."
+     ],
+     [
+      "43",
+      "Kitenge R."
+     ],
+     [
+      "44",
+      "Lunda G."
+     ],
+     [
+      "45",
+      "Muyumba T."
+     ],
+     [
+      "46",
+      "Kasanda N."
+     ],
+     [
+      "47",
+      "Mukonkole I."
+     ],
+     [
+      "48",
+      "Tshiamala K."
+     ],
+     [
+      "49",
+      "Mpanga O."
+     ],
+     [
+      "50",
+      "Kapend H."
+     ],
+     [
+      "51",
+      "Sompwe V."
+     ]
+    ],
+    [
+     [
+      "81",
+      "Kasongo E."
+     ],
+     [
+      "82",
+      "Mujinga P."
+     ],
+     [
+      "83",
+      "Kalala S."
+     ],
+     [
+      "84",
+      "Ndala J."
+     ],
+     [
+      "85",
+      "Ilunga B."
+     ],
+     [
+      "86",
+      "Mwenze A."
+     ],
+     [
+      "87",
+      "Kayembe M."
+     ],
+     [
+      "88",
+      "Lukusa Z."
+     ],
+     [
+      "89",
+      "Banza R."
+     ],
+     [
+      "90",
+      "Kibwe Y."
+     ],
+     [
+      "91",
+      "Ngoie D."
+     ]
+    ]
+   ],
+   "miss_text": "Titres ?",
+   "font": 25,
+   "row_h": 46,
+   "h": 880
+  },
+  {
+   "at": 12.2,
+   "until": 18.4,
+   "title": "Aperçu – APRÈS",
+   "headers": [
+    "N°",
+    "Abonné"
+   ],
+   "col_ratio": [
+    0.24,
+    0.76
+   ],
+   "pages": [
+    [
+     [
+      "1",
+      "Ilunga M."
+     ],
+     [
+      "2",
+      "Kasongo R."
+     ],
+     [
+      "3",
+      "Mwamba J."
+     ],
+     [
+      "4",
+      "Ngoy S."
+     ],
+     [
+      "5",
+      "Kyungu P."
+     ],
+     [
+      "6",
+      "Banza E."
+     ],
+     [
+      "7",
+      "Mumba J."
+     ],
+     [
+      "8",
+      "Kalenga A."
+     ],
+     [
+      "9",
+      "Nawej F."
+     ],
+     [
+      "10",
+      "Mutombo D."
+     ],
+     [
+      "11",
+      "Kahilu B."
+     ]
+    ],
+    [
+     [
+      "41",
+      "Kabongo L."
+     ],
+     [
+      "42",
+      "Mbayo C."
+     ],
+     [
+      "43",
+      "Kitenge R."
+     ],
+     [
+      "44",
+      "Lunda G."
+     ],
+     [
+      "45",
+      "Muyumba T."
+     ],
+     [
+      "46",
+      "Kasanda N."
+     ],
+     [
+      "47",
+      "Mukonkole I."
+     ],
+     [
+      "48",
+      "Tshiamala K."
+     ],
+     [
+      "49",
+      "Mpanga O."
+     ],
+     [
+      "50",
+      "Kapend H."
+     ],
+     [
+      "51",
+      "Sompwe V."
+     ]
+    ],
+    [
+     [
+      "81",
+      "Kasongo E."
+     ],
+     [
+      "82",
+      "Mujinga P."
+     ],
+     [
+      "83",
+      "Kalala S."
+     ],
+     [
+      "84",
+      "Ndala J."
+     ],
+     [
+      "85",
+      "Ilunga B."
+     ],
+     [
+      "86",
+      "Mwenze A."
+     ],
+     [
+      "87",
+      "Kayembe M."
+     ],
+     [
+      "88",
+      "Lukusa Z."
+     ],
+     [
+      "89",
+      "Banza R."
+     ],
+     [
+      "90",
+      "Kibwe Y."
+     ],
+     [
+      "91",
+      "Ngoie D."
+     ]
+    ]
+   ],
+   "titles_at": 13.0,
+   "stagger": 0.15,
+   "font": 25,
+   "row_h": 46,
+   "h": 880
+  }
+ ],
+ "result_caption": "Les titres sur chaque page, sans rien copier-coller !",
+ "explain": [
+  [
+   "$1:$1 = la ligne 1 ; $1:$2 pour 2 lignes",
+   "yellow"
+  ],
+  [
+   "Colonne à gauche aussi : « Colonnes à répéter » $A:$A",
+   "blue"
+  ],
+  [
+   "Le réglage reste enregistré dans le fichier",
+   "green"
+  ],
+  [
+   "Bonus : Mise en page › Ajuster › 1 page en largeur",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu imprimes souvent tes tableaux ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

@@ -1,0 +1,215 @@
+{
+ "theme": "ardoise",
+ "layout": "card",
+ "music": "rumba",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "DATES • NIVEAU +",
+ "file": "Location_Chaises_Kipushi.xlsx",
+ "hook": "Samedi ou mardi ? Arrête de vérifier le calendrier !",
+ "question": "Location de chaises à Kipushi : quelles fêtes tombent le week-end ?",
+ "headers": [
+  "Client",
+  "Date",
+  "Jour"
+ ],
+ "col_ratio": [
+  0.4,
+  0.3,
+  0.3
+ ],
+ "right_cols": [
+  1
+ ],
+ "rows": [
+  [
+   "Mbuyi Patrice",
+   "04/12/2026",
+   ""
+  ],
+  [
+   "Kapinga Rose",
+   "05/12/2026",
+   ""
+  ],
+  [
+   "Tshibangu Eric",
+   "06/12/2026",
+   ""
+  ],
+  [
+   "Umba Clarisse",
+   "08/12/2026",
+   ""
+  ],
+  [
+   "Kalombo Junior",
+   "12/12/2026",
+   ""
+  ],
+  [
+   "Musonda Grâce",
+   "16/12/2026",
+   ""
+  ],
+  [
+   "Kabeya Daniel",
+   "20/12/2026",
+   ""
+  ],
+  [
+   "Nkulu Mireille",
+   "24/12/2026",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En C2, tape :",
+   "fx": "=SI(JOURSEM(B2;2)>5;\"Week-end\";\"Semaine\")",
+   "fx_dur": 2.6
+  },
+  {
+   "at": 10.6,
+   "text": "2. Valide et double-clic sur la poignée",
+   "keys": [
+    "Entrée"
+   ],
+   "fx": "=SI(JOURSEM(B2;2)>5;\"Week-end\";\"Semaine\")",
+   "fx_dur": 0.01
+  },
+  {
+   "at": 12.6,
+   "text": "3. JOURSEM(…;2) : lundi = 1 … dimanche = 7",
+   "fx": "=SI(JOURSEM(B2;2)>5;\"Week-end\";\"Semaine\")",
+   "fx_dur": 0.01
+  },
+  {
+   "at": 14.2,
+   "text": "4. Les week-ends ressortent : tarif majoré !",
+   "fx": "=SI(JOURSEM(B2;2)>5;\"Week-end\";\"Semaine\")",
+   "fx_dur": 0.01
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    2
+   ]
+  },
+  {
+   "at": 11.0,
+   "range": [
+    2,
+    2,
+    9,
+    2
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 10.8,
+   "cells": [
+    [
+     2,
+     2,
+     "Semaine"
+    ]
+   ]
+  },
+  {
+   "at": 11.3,
+   "cells": [
+    [
+     3,
+     2,
+     "Week-end"
+    ],
+    [
+     4,
+     2,
+     "Week-end"
+    ],
+    [
+     5,
+     2,
+     "Semaine"
+    ],
+    [
+     6,
+     2,
+     "Week-end"
+    ],
+    [
+     7,
+     2,
+     "Semaine"
+    ],
+    [
+     8,
+     2,
+     "Week-end"
+    ],
+    [
+     9,
+     2,
+     "Semaine"
+    ]
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "paints": [
+  {
+   "at": 14.3,
+   "rows": [
+    3,
+    4,
+    6,
+    8
+   ],
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "fill": [
+    255,
+    214,
+    153
+   ],
+   "color": [
+    140,
+    60,
+    0
+   ],
+   "stagger": 0.2
+  }
+ ],
+ "result_caption": "4 fêtes sur 8 tombent le week-end : tarif majoré !",
+ "explain": [
+  [
+   "JOURSEM(date;2) : lundi = 1, dimanche = 7",
+   "yellow"
+  ],
+  [
+   ">5 = samedi (6) ou dimanche (7)",
+   "blue"
+  ],
+  [
+   "Sans le « 2 », dimanche = 1 : piège classique",
+   "green"
+  ],
+  [
+   "Bonus : =TEXTE(B2;\"jjjj\") affiche « samedi »",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu factures plus cher le week-end ?\nRéponds en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

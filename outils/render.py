@@ -26,6 +26,9 @@ Deux modes :
      "pivots": [{"at": 10, "caption": "Nombre de Élève", "headers": [..], "rows": [[..], .., [total]], "col_ratio": [..],
                  "first": 0.5, "stagger": 0.35, "highlight": 0, "highlight_at": 15.5, "y": .., "x": [x0, x1]}]
        (tableau croisé dynamique dans un panneau « Feuil2 » par-dessus la grille ; dernière ligne = Total général)
+     "pages": [{"at": 4, "until": 7.3, "title": "Aperçu – AVANT", "headers": [..], "col_ratio": [..], "pages": [[[..], ..], ..],
+                "titles_at": 13.2 (facultatif : les titres apparaissent sur les pages 2, 3…), "miss_text": "Titres ?"}]
+       (aperçu avant impression : pages côte à côte ; sans titres_at, les pages 2+ montrent un bandeau rouge « Titres ? »)
      "bars": [{"at": 11, "col": 2, "rows": [2,3,...], "color": [r,g,b], "stagger": 0.1, "max": (facultatif)}]
        (barres de données de mise en forme conditionnelle, proportionnelles à la valeur de la cellule)
 """
@@ -792,6 +795,44 @@ def main(spec_path, out_path):
                         else: d.text((x + pcw[ci] - 14 - d.textlength(v, font=fnt), ry + 14), v, font=fnt, fill=rgba(col_, a * ra))
                         x += pcw[ci]
                     d.line([bx0 + 20, ry + ph_, bx1 - 20, ry + ph_], fill=rgba((200, 215, 230), a * ra), width=1)
+            for pg in s.get("pages", []):  # aperçu avant impression : plusieurs pages côte à côte
+                if not (pg["at"] <= t < pg.get("until", 1e9)): continue
+                a = ease((t - pg["at"]) / 0.4); pages = pg["pages"]; npg = len(pages)
+                bx0, bx1 = pg.get("x", [wx + 10, wx + ww - 10])
+                by0 = pg.get("y", grid_top - 40) + int((1 - a) * 80); bh_ = pg.get("h", 640); by1 = by0 + bh_
+                d.rounded_rectangle([bx0 + 10, by0 + 16, bx1 + 10, by1 + 16], 16, fill=rgba((0, 0, 0), 0.35 * a))
+                d.rounded_rectangle([bx0, by0, bx1, by1], 16, fill=rgba(tuple(pg.get("bg", (225, 225, 228))), a), outline=rgba(TH["sel"], a), width=4)
+                d.rounded_rectangle([bx0, by0, bx1, by0 + 66], 16, fill=rgba(TH["win_bar"], a)); d.rectangle([bx0, by0 + 46, bx1, by0 + 66], fill=rgba(TH["win_bar"], a))
+                d.text((bx0 + 24, by0 + 14), pg.get("title", "Aperçu avant impression"), font=font(30, True), fill=rgba(TH["win_bar_fg"], a))
+                gap = 22; pw_ = (bx1 - bx0 - 40 - gap * (npg - 1)) / npg; py0 = by0 + 90; py1 = by1 - 70
+                hdr_ok = tuple(pg.get("hdr_fill", (198, 239, 206))); hdr_ok_fg = tuple(pg.get("hdr_color", (0, 97, 0)))
+                miss = tuple(pg.get("miss_fill", (254, 226, 226))); miss_fg = tuple(pg.get("miss_color", (185, 28, 28)))
+                fz = pg.get("font", 19); fsm, fsb = font(fz), font(fz, True); rh_ = pg.get("row_h", 34)
+                for k, prow in enumerate(pages):
+                    ka = ease((t - pg["at"] - 0.2 - k * pg.get("stagger", 0.25)) / 0.35)
+                    if ka <= 0: continue
+                    x0 = bx0 + 20 + k * (pw_ + gap); x1 = x0 + pw_
+                    d.rectangle([x0 + 5, py0 + 7, x1 + 5, py1 + 7], fill=rgba((0, 0, 0), 0.25 * a * ka))
+                    d.rectangle([x0, py0, x1, py1], fill=rgba((255, 255, 255), a * ka), outline=rgba((170, 170, 170), a * ka), width=2)
+                    cr = pg.get("col_ratio", [1 / len(pg["headers"])] * len(pg["headers"])); cxs = [x0 + 16 + (pw_ - 24) * sum(cr[:i]) for i in range(len(cr))]; yy = py0 + 18
+                    has_hdr = k == 0 or (pg.get("titles_at") is not None and t >= pg["titles_at"] + k * 0.25)
+                    if has_hdr:
+                        ha = 1.0 if k == 0 else ease((t - pg["titles_at"] - k * 0.25) / 0.35)
+                        fill_, fg_ = ((221, 235, 247), (30, 30, 30)) if k == 0 else (hdr_ok, hdr_ok_fg)
+                        d.rectangle([x0 + 12, yy, x1 - 12, yy + rh_], fill=rgba(fill_, a * ka * ha))
+                        for ci, hv in enumerate(pg["headers"]):
+                            d.text((cxs[ci], yy + (rh_ - fz) // 2 - 2), hv, font=fsb, fill=rgba(fg_, a * ka * ha))
+                    else:
+                        d.rectangle([x0 + 12, yy, x1 - 12, yy + rh_], fill=rgba(miss, a * ka), outline=rgba(miss_fg, a * ka), width=2)
+                        mt = pg.get("miss_text", "Titres ?"); d.text(((x0 + x1 - d.textlength(mt, font=fsb)) / 2, yy + (rh_ - fz) // 2 - 2), mt, font=fsb, fill=rgba(miss_fg, a * ka))
+                    yy += rh_ + 4
+                    for rv in prow:
+                        if yy + rh_ > py1 - 10: break
+                        for ci, v in enumerate(rv):
+                            d.text((cxs[ci], yy + (rh_ - fz) // 2 - 2), str(v), font=fsm, fill=rgba((60, 60, 60), a * ka))
+                        d.line([x0 + 12, yy + rh_, x1 - 12, yy + rh_], fill=rgba((225, 225, 225), a * ka), width=1)
+                        yy += rh_
+                    lb = f"Page {k + 1}/{npg}"; d.text(((x0 + x1 - d.textlength(lb, font=font(24, True))) / 2, py1 + 14), lb, font=font(24, True), fill=rgba((70, 70, 70), a * ka))
             for al in s.get("alerts", []):  # boîte de dialogue d'erreur Excel
                 if not (al["at"] <= t < al.get("until", 1e9)): continue
                 a = ease((t - al["at"]) / 0.25); sc = 0.85 + 0.15 * a
