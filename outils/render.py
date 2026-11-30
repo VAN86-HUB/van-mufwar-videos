@@ -20,7 +20,8 @@ Deux modes :
        (boîte d'erreur Excel par-dessus la grille)
      "charts": [{"at": 10, "labels": [..], "values": [..], "title": "..", "highlight": 5, "highlight_at": 12}]
        (graphique en colonnes qui apparaît sous la fenêtre, ou dans "box": [x0,y0,x1,y1])
-     "alerts": [{"at": 13, "until": 15, "message": "..", "buttons": ["Réessayer","Annuler"]}]  (boîte d'erreur Excel)
+     "alerts": [{"at": 13, "until": 15, "message": "..", "buttons": ["Réessayer","Annuler"], "icon": "error"|"info"|"none"}]
+       (boîte de dialogue Excel ; "icon": "none" pour une boîte sans icône, ex. Rechercher et remplacer)
      "dropdowns": [{"at": 12.6, "until": 14.0, "cell": [2, 2], "items": ["A","B"], "pick": 0, "arrow_from": 12.0, "arrow_rows": [2,3]}]
        (liste déroulante ouverte sous une cellule ; flèche ▼ affichée sur arrow_rows à partir de arrow_from)
      "pivots": [{"at": 10, "caption": "Nombre de Élève", "headers": [..], "rows": [[..], .., [total]], "col_ratio": [..],
@@ -842,11 +843,18 @@ def main(spec_path, out_path):
                 d.rectangle([x0, y0, x1, y1], fill=(250, 250, 250, int(255 * a)), outline=(120, 120, 120, int(255 * a)), width=2)
                 d.text((x0 + 26, y0 + 18), al.get("title", "Microsoft Excel"), font=font(28), fill=(40, 40, 40, int(255 * a)))
                 d.text((x1 - 50, y0 + 14), "✕", font=font(30), fill=(90, 90, 90, int(255 * a)))
-                ic = (x0 + 70, y0 + 140); d.ellipse([ic[0] - 40, ic[1] - 40, ic[0] + 40, ic[1] + 40], fill=(215, 40, 40, int(255 * a)))
-                d.text((ic[0] - 17, ic[1] - 30), "✕", font=font(44, True), fill=(255, 255, 255, int(255 * a)))
+                icon = al.get("icon", "error"); tx0 = x0 + 140
+                ic = (x0 + 70, y0 + 140)
+                if icon == "error":
+                    d.ellipse([ic[0] - 40, ic[1] - 40, ic[0] + 40, ic[1] + 40], fill=(215, 40, 40, int(255 * a)))
+                    d.text((ic[0] - 17, ic[1] - 30), "✕", font=font(44, True), fill=(255, 255, 255, int(255 * a)))
+                elif icon == "info":
+                    d.ellipse([ic[0] - 40, ic[1] - 40, ic[0] + 40, ic[1] + 40], fill=(0, 103, 192, int(255 * a)))
+                    fi_ = font(50, True); d.text((ic[0] - d.textlength("i", font=fi_) / 2, ic[1] - 32), "i", font=fi_, fill=(255, 255, 255, int(255 * a)))
+                else: tx0 = x0 + 40
                 fm = font(30, True); yy = y0 + 92
-                for ln in wrap(d, al["message"], fm, bw_ - 190):
-                    d.text((x0 + 140, yy), ln, font=fm, fill=(30, 30, 30, int(255 * a))); yy += 42
+                for ln in wrap(d, al["message"], fm, x1 - tx0 - 50):
+                    d.text((tx0, yy), ln, font=fm, fill=(30, 30, 30, int(255 * a))); yy += 42
                 bx = x1 - 30
                 for k, lb in enumerate(reversed(al.get("buttons", ["Réessayer", "Annuler"]))):
                     fb_ = font(26); tw = d.textlength(lb, font=fb_) + 50; prim = k == len(al.get("buttons", [0, 0])) - 1

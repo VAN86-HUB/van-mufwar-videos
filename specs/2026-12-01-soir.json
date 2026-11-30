@@ -1,0 +1,203 @@
+{
+ "theme": "vert_excel",
+ "layout": "laptop",
+ "music": "percussions",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "TCD • NIVEAU +",
+ "file": "Recettes_Cybercafe_Kolwezi.xlsx",
+ "hook": "Quel service rapporte VRAIMENT le plus ?",
+ "question": "Cybercafé à Kolwezi : la part de chaque service dans la recette",
+ "headers": [
+  "Date",
+  "Service",
+  "Montant (FC)"
+ ],
+ "col_ratio": [
+  0.26,
+  0.38,
+  0.36
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "02/11",
+   "Impression",
+   "12 000"
+  ],
+  [
+   "03/11",
+   "Internet",
+   "30 000"
+  ],
+  [
+   "05/11",
+   "Photocopie",
+   "8 000"
+  ],
+  [
+   "08/11",
+   "Internet",
+   "25 000"
+  ],
+  [
+   "10/11",
+   "Scan",
+   "5 000"
+  ],
+  [
+   "14/11",
+   "Impression",
+   "10 000"
+  ],
+  [
+   "18/11",
+   "Photocopie",
+   "7 000"
+  ],
+  [
+   "22/11",
+   "Internet",
+   "23 000"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Clique dans les données, puis :",
+   "path": [
+    "Insertion",
+    "Tableau croisé dynamique",
+    "OK"
+   ]
+  },
+  {
+   "at": 9.8,
+   "text": "2. Service en Lignes, Montant en Valeurs"
+  },
+  {
+   "at": 12.4,
+   "text": "3. Clic droit sur un montant :",
+   "path": [
+    "Afficher les valeurs",
+    "% du total général"
+   ]
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    1,
+    0,
+    9,
+    2
+   ],
+   "until": 10.4
+  }
+ ],
+ "pivots": [
+  {
+   "at": 10.4,
+   "until": 14.2,
+   "caption": "Somme de Montant (FC)",
+   "headers": [
+    "Étiquettes de lignes",
+    "Somme de Montant"
+   ],
+   "rows": [
+    [
+     "Impression",
+     "22 000"
+    ],
+    [
+     "Internet",
+     "78 000"
+    ],
+    [
+     "Photocopie",
+     "15 000"
+    ],
+    [
+     "Scan",
+     "5 000"
+    ],
+    [
+     "Total général",
+     "120 000"
+    ]
+   ],
+   "col_ratio": [
+    0.5,
+    0.5
+   ],
+   "first": 0.4,
+   "stagger": 0.3,
+   "y": 900
+  },
+  {
+   "at": 14.2,
+   "title": "Feuil2 – % du total général",
+   "caption": "Somme de Montant (FC) en %",
+   "headers": [
+    "Étiquettes de lignes",
+    "Somme de Montant"
+   ],
+   "rows": [
+    [
+     "Impression",
+     "18,33 %"
+    ],
+    [
+     "Internet",
+     "65,00 %"
+    ],
+    [
+     "Photocopie",
+     "12,50 %"
+    ],
+    [
+     "Scan",
+     "4,17 %"
+    ],
+    [
+     "Total général",
+     "100,00 %"
+    ]
+   ],
+   "col_ratio": [
+    0.5,
+    0.5
+   ],
+   "first": 0.2,
+   "stagger": 0.25,
+   "highlight": 1,
+   "highlight_at": 15.6,
+   "y": 900
+  }
+ ],
+ "result_caption": "Internet = 65 % de la recette : c'est là qu'il faut investir !",
+ "explain": [
+  [
+   "Même TCD, autre vue : clic droit › Afficher les valeurs",
+   "yellow"
+  ],
+  [
+   "« % du total de la ligne » pour comparer par mois",
+   "blue"
+  ],
+  [
+   "Glisse Montant 2 fois : les FC ET les %",
+   "green"
+  ],
+  [
+   "Nouvelles recettes ? Clic droit › Actualiser",
+   "white"
+  ]
+ ],
+ "cta": "Rejoins @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Et chez toi, quel service rapporte le plus ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

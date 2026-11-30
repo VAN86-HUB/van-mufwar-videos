@@ -1,0 +1,258 @@
+{
+ "theme": "papier",
+ "layout": "classic",
+ "music": "piano",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "NETTOYAGE • 10 SECONDES",
+ "file": "Carburant_Hotel_Tshela.xlsx",
+ "hook": "Ta SOMME affiche 0 alors que la colonne est pleine ?",
+ "question": "Groupe électrogène d'un hôtel à Tshela : « USD » tapé partout",
+ "headers": [
+  "Date",
+  "Achat",
+  "Montant"
+ ],
+ "col_ratio": [
+  0.27,
+  0.43,
+  0.3
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "02/11",
+   "Gasoil 12 L",
+   "18 USD"
+  ],
+  [
+   "06/11",
+   "Gasoil 17 L",
+   "25 USD"
+  ],
+  [
+   "10/11",
+   "Huile moteur",
+   "12 USD"
+  ],
+  [
+   "15/11",
+   "Gasoil 20 L",
+   "30 USD"
+  ],
+  [
+   "21/11",
+   "Gasoil 15 L",
+   "22 USD"
+  ],
+  [
+   "27/11",
+   "Filtre à gasoil",
+   "15 USD"
+  ],
+  [
+   "TOTAL",
+   "",
+   "0"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne C2:C7, puis :",
+   "keys": [
+    "Ctrl",
+    "H"
+   ]
+  },
+  {
+   "at": 9.3,
+   "text": "2. Rechercher « USD » (avec l'espace devant)"
+  },
+  {
+   "at": 11.2,
+   "text": "3. Remplacer par : rien, puis :",
+   "path": [
+    "Remplacer tout"
+   ]
+  },
+  {
+   "at": 13.6,
+   "text": "Le texte devient des nombres !"
+  }
+ ],
+ "select": [
+  {
+   "at": 4.6,
+   "cell": [
+    8,
+    2
+   ],
+   "until": 7.4
+  },
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    2,
+    7,
+    2
+   ],
+   "until": 9.3
+  },
+  {
+   "at": 13.5,
+   "range": [
+    2,
+    2,
+    7,
+    2
+   ],
+   "until": 14.2
+  },
+  {
+   "at": 14.2,
+   "cell": [
+    8,
+    2
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 5.0,
+   "rows": [
+    8
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    255,
+    205,
+    205
+   ],
+   "color": [
+    180,
+    20,
+    20
+   ]
+  },
+  {
+   "at": 14.2,
+   "rows": [
+    8
+   ],
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "fill": [
+    214,
+    240,
+    214
+   ],
+   "color": [
+    20,
+    110,
+    40
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "at": 9.3,
+   "until": 12.3,
+   "title": "Rechercher et remplacer",
+   "icon": "none",
+   "message": "Rechercher : « USD »\nRemplacer par :",
+   "buttons": [
+    "Remplacer tout",
+    "Fermer"
+   ]
+  },
+  {
+   "at": 12.3,
+   "until": 13.5,
+   "title": "Microsoft Excel",
+   "icon": "info",
+   "message": "Nous avons effectué 6 remplacements.",
+   "buttons": [
+    "OK"
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 13.6,
+   "cells": [
+    [
+     2,
+     2,
+     "18"
+    ],
+    [
+     3,
+     2,
+     "25"
+    ],
+    [
+     4,
+     2,
+     "12"
+    ],
+    [
+     5,
+     2,
+     "30"
+    ],
+    [
+     6,
+     2,
+     "22"
+    ],
+    [
+     7,
+     2,
+     "15"
+    ]
+   ],
+   "stagger": 0.1
+  },
+  {
+   "at": 14.3,
+   "cells": [
+    [
+     8,
+     2,
+     "122"
+    ]
+   ]
+  }
+ ],
+ "result_caption": "De 0 à 122 USD en un seul Ctrl+H !",
+ "explain": [
+  [
+   "« 18 USD » est du texte : SOMME l'ignore",
+   "yellow"
+  ],
+  [
+   "Ctrl+H enlève l'unité dans toute la sélection",
+   "blue"
+  ],
+  [
+   "Garde « USD » à l'affichage : format personnalisé",
+   "green"
+  ],
+  [
+   "Marche aussi pour « FC », « kg » ou les points",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu tapes aussi l'unité dans tes cellules ?\nAvoue en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
