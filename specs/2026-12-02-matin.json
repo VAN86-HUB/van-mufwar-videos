@@ -1,0 +1,212 @@
+{
+ "theme": "epure",
+ "layout": "banner",
+ "music": "lofi",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "TEXTE • 10 SECONDES",
+ "file": "Clients_Credit_Mbandaka.xlsx",
+ "hook": "Défi : trouver l'opérateur de 200 clients… sans lire chaque numéro ?",
+ "question": "Boutique d'unités à Mbandaka : extraire le préfixe 81, 97, 85…",
+ "headers": [
+  "Client",
+  "Téléphone",
+  "Préfixe"
+ ],
+ "col_ratio": [
+  0.25,
+  0.5,
+  0.25
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Bokele",
+   "+243 81 452 7731",
+   ""
+  ],
+  [
+   "Mpia",
+   "+243 97 218 4406",
+   ""
+  ],
+  [
+   "Ilunga",
+   "+243 85 630 1954",
+   ""
+  ],
+  [
+   "Lokwa",
+   "+243 99 104 8823",
+   ""
+  ],
+  [
+   "Nsimba",
+   "+243 82 775 3310",
+   ""
+  ],
+  [
+   "Bofaya",
+   "+243 89 341 2067",
+   ""
+  ],
+  [
+   "Engulu",
+   "+243 98 562 0148",
+   ""
+  ],
+  [
+   "Mboyo",
+   "+243 84 907 6625",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En C2, tape :",
+   "fx": "=STXT(B2;6;2)",
+   "fx_dur": 1.8
+  },
+  {
+   "at": 9.8,
+   "text": "2. À partir du 6e caractère, prends-en 2",
+   "fx": "=STXT(B2;6;2)",
+   "fx_dur": 0.01
+  },
+  {
+   "at": 11.8,
+   "text": "3. Double-clic sur la poignée pour recopier",
+   "fx": "=STXT(B2;6;2)",
+   "fx_dur": 0.01
+  },
+  {
+   "at": 13.6,
+   "text": "Tous les préfixes d'un coup !",
+   "fx": "=STXT(B2;6;2)",
+   "fx_dur": 0.01
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    2
+   ],
+   "until": 11.8
+  },
+  {
+   "at": 11.8,
+   "range": [
+    2,
+    2,
+    9,
+    2
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 10.6,
+   "cells": [
+    [
+     2,
+     2,
+     "81"
+    ]
+   ]
+  },
+  {
+   "at": 12.2,
+   "cells": [
+    [
+     3,
+     2,
+     "97"
+    ],
+    [
+     4,
+     2,
+     "85"
+    ],
+    [
+     5,
+     2,
+     "99"
+    ],
+    [
+     6,
+     2,
+     "82"
+    ],
+    [
+     7,
+     2,
+     "89"
+    ],
+    [
+     8,
+     2,
+     "98"
+    ],
+    [
+     9,
+     2,
+     "84"
+    ]
+   ],
+   "stagger": 0.1
+  }
+ ],
+ "paints": [
+  {
+   "at": 14.0,
+   "rows": [
+    3,
+    5,
+    8
+   ],
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "fill": [
+    255,
+    228,
+    196
+   ],
+   "color": [
+    170,
+    50,
+    0
+   ],
+   "stagger": 0.15
+  }
+ ],
+ "result_caption": "8 numéros → 8 préfixes en 2 secondes !",
+ "explain": [
+  [
+   "STXT(texte ; départ ; nombre de caractères)",
+   "yellow"
+  ],
+  [
+   "« +243 » + espace = 5 caractères, le préfixe commence au 6e",
+   "blue"
+  ],
+  [
+   "Bonus : =GAUCHE(A2;3) et =DROITE(B2;4)",
+   "green"
+  ],
+  [
+   "Filtre ensuite par préfixe pour tes SMS",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quelle info veux-tu extraire d'un texte ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

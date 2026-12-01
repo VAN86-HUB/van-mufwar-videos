@@ -1,0 +1,247 @@
+{
+ "theme": "degrade",
+ "layout": "card",
+ "music": "electro",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "FORMULE DYNAMIQUE • NIVEAU +",
+ "file": "Tontine_Bunia_2027.xlsx",
+ "hook": "Tu tapes encore les dates de ta tontine une par une ?",
+ "question": "Tontine à Bunia : 8 membres, un tour chaque lundi dès le 4 janvier",
+ "headers": [
+  "Membre",
+  "Date du tour"
+ ],
+ "col_ratio": [
+  0.42,
+  0.58
+ ],
+ "right_cols": [
+  1
+ ],
+ "rows": [
+  [
+   "Kasongo",
+   ""
+  ],
+  [
+   "Mbuyi",
+   ""
+  ],
+  [
+   "Amani",
+   ""
+  ],
+  [
+   "Furaha",
+   ""
+  ],
+  [
+   "Bahati",
+   ""
+  ],
+  [
+   "Neema",
+   ""
+  ],
+  [
+   "Lokando",
+   ""
+  ],
+  [
+   "Uwezo",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En B2, une seule formule :",
+   "fx": "=SEQUENCE(NBVAL(A2:A9);1;DATE(2027;1;4);7)",
+   "fx_dur": 2.8
+  },
+  {
+   "at": 10.6,
+   "text": "2. Valide avec :",
+   "keys": [
+    "Entrée"
+   ],
+   "fx": "=SEQUENCE(NBVAL(A2:A9);1;DATE(2027;1;4);7)",
+   "fx_dur": 0.01
+  },
+  {
+   "at": 12.0,
+   "text": "3. Format date :",
+   "keys": [
+    "Ctrl",
+    "Maj",
+    "#"
+   ],
+   "fx": "=SEQUENCE(NBVAL(A2:A9);1;DATE(2027;1;4);7)",
+   "fx_dur": 0.01
+  },
+  {
+   "at": 13.8,
+   "text": "8 dates, de 7 en 7 jours !",
+   "fx": "=SEQUENCE(NBVAL(A2:A9);1;DATE(2027;1;4);7)",
+   "fx_dur": 0.01
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    1
+   ],
+   "until": 11.0
+  },
+  {
+   "at": 11.0,
+   "range": [
+    2,
+    1,
+    9,
+    1
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 11.0,
+   "cells": [
+    [
+     2,
+     1,
+     "46391"
+    ],
+    [
+     3,
+     1,
+     "46398"
+    ],
+    [
+     4,
+     1,
+     "46405"
+    ],
+    [
+     5,
+     1,
+     "46412"
+    ],
+    [
+     6,
+     1,
+     "46419"
+    ],
+    [
+     7,
+     1,
+     "46426"
+    ],
+    [
+     8,
+     1,
+     "46433"
+    ],
+    [
+     9,
+     1,
+     "46440"
+    ]
+   ],
+   "stagger": 0.08
+  },
+  {
+   "at": 12.6,
+   "cells": [
+    [
+     2,
+     1,
+     "04/01/2027"
+    ],
+    [
+     3,
+     1,
+     "11/01/2027"
+    ],
+    [
+     4,
+     1,
+     "18/01/2027"
+    ],
+    [
+     5,
+     1,
+     "25/01/2027"
+    ],
+    [
+     6,
+     1,
+     "01/02/2027"
+    ],
+    [
+     7,
+     1,
+     "08/02/2027"
+    ],
+    [
+     8,
+     1,
+     "15/02/2027"
+    ],
+    [
+     9,
+     1,
+     "22/02/2027"
+    ]
+   ],
+   "stagger": 0.08
+  }
+ ],
+ "paints": [
+  {
+   "at": 14.2,
+   "rows": [
+    9
+   ],
+   "cols": [
+    0,
+    1
+   ],
+   "fill": [
+    255,
+    224,
+    240
+   ],
+   "color": [
+    150,
+    20,
+    90
+   ]
+  }
+ ],
+ "result_caption": "Dernier tour : Uwezo le 22/02/2027 !",
+ "explain": [
+  [
+   "SEQUENCE(lignes ; colonnes ; début ; pas)",
+   "yellow"
+  ],
+  [
+   "NBVAL compte les membres : 8 lignes",
+   "blue"
+  ],
+  [
+   "Pas de 7 = chaque semaine, 14 = toutes les 2 semaines",
+   "green"
+  ],
+  [
+   "Ajoute un membre : une date de plus, toute seule (Excel 365/2021)",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Ta tontine tourne chaque semaine ou chaque mois ?\nRéponds en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}
