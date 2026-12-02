@@ -1,0 +1,286 @@
+{
+ "theme": "lagon",
+ "layout": "classic",
+ "music": "rumba",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "FORMAT • 5 SECONDES",
+ "file": "Objectifs_Pagnes_Kikwit.xlsx",
+ "hook": "Tu multiplies encore par 100 pour avoir un pourcentage ?",
+ "question": "Vendeuses de pagnes à Kikwit : qui a atteint son objectif du mois ?",
+ "headers": [
+  "Vendeuse",
+  "Objectif",
+  "Vendu",
+  "Taux"
+ ],
+ "col_ratio": [
+  0.4,
+  0.2,
+  0.18,
+  0.22
+ ],
+ "right_cols": [
+  1,
+  2,
+  3
+ ],
+ "rows": [
+  [
+   "Mapendo Sifa",
+   "40",
+   "34",
+   ""
+  ],
+  [
+   "Kabuya Nadine",
+   "50",
+   "55",
+   ""
+  ],
+  [
+   "Mukoko Ruth",
+   "30",
+   "21",
+   ""
+  ],
+  [
+   "Ilunga Esther",
+   "45",
+   "36",
+   ""
+  ],
+  [
+   "Nsimba Grâce",
+   "60",
+   "63",
+   ""
+  ],
+  [
+   "Kiese Prisca",
+   "35",
+   "14",
+   ""
+  ],
+  [
+   "Makiadi Chancelle",
+   "25",
+   "25",
+   ""
+  ],
+  [
+   "Mbuyi Rachel",
+   "40",
+   "30",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En D2, divise le vendu par l'objectif :",
+   "fx": "=C2/B2",
+   "fx_dur": 1.0
+  },
+  {
+   "at": 9.8,
+   "text": "2. Double-clic sur la poignée de recopie"
+  },
+  {
+   "at": 12.0,
+   "text": "3. Sélection D2:D9, puis :",
+   "keys": [
+    "Ctrl",
+    "Maj",
+    "%"
+   ]
+  },
+  {
+   "at": 14.2,
+   "text": "Pas de *100 : Excel affiche le % tout seul !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    3
+   ],
+   "until": 9.8
+  },
+  {
+   "at": 9.8,
+   "range": [
+    2,
+    3,
+    9,
+    3
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 8.8,
+   "cells": [
+    [
+     2,
+     3,
+     "0,85"
+    ]
+   ]
+  },
+  {
+   "at": 10.3,
+   "cells": [
+    [
+     3,
+     3,
+     "1,1"
+    ],
+    [
+     4,
+     3,
+     "0,7"
+    ],
+    [
+     5,
+     3,
+     "0,8"
+    ],
+    [
+     6,
+     3,
+     "1,05"
+    ],
+    [
+     7,
+     3,
+     "0,4"
+    ],
+    [
+     8,
+     3,
+     "1"
+    ],
+    [
+     9,
+     3,
+     "0,75"
+    ]
+   ],
+   "stagger": 0.12
+  },
+  {
+   "at": 13.0,
+   "cells": [
+    [
+     2,
+     3,
+     "85 %"
+    ],
+    [
+     3,
+     3,
+     "110 %"
+    ],
+    [
+     4,
+     3,
+     "70 %"
+    ],
+    [
+     5,
+     3,
+     "80 %"
+    ],
+    [
+     6,
+     3,
+     "105 %"
+    ],
+    [
+     7,
+     3,
+     "40 %"
+    ],
+    [
+     8,
+     3,
+     "100 %"
+    ],
+    [
+     9,
+     3,
+     "75 %"
+    ]
+   ],
+   "stagger": 0.08
+  }
+ ],
+ "paints": [
+  {
+   "at": 14.3,
+   "rows": [
+    3,
+    6,
+    8
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    204,
+    245,
+    215
+   ],
+   "color": [
+    0,
+    110,
+    50
+   ],
+   "stagger": 0.2
+  },
+  {
+   "at": 15.0,
+   "rows": [
+    7
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    255,
+    210,
+    210
+   ],
+   "color": [
+    180,
+    20,
+    20
+   ]
+  }
+ ],
+ "result_caption": "3 vendeuses à 100 % ou plus, Kiese à 40 % seulement",
+ "explain": [
+  [
+   "0,85 et 85 % : c'est la même valeur",
+   "yellow"
+  ],
+  [
+   "Ctrl+Maj+% = bouton % de l'onglet Accueil",
+   "blue"
+  ],
+  [
+   "Besoin de 85,5 % ? Bouton « Ajouter une décimale »",
+   "green"
+  ],
+  [
+   "Plus de 100 % = objectif dépassé",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Et toi, ton taux de ce mois-ci ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

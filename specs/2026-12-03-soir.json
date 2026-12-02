@@ -1,0 +1,256 @@
+{
+ "theme": "bleu_nuit",
+ "layout": "laptop",
+ "music": "piano",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "RECHERCHE • NIVEAU +",
+ "file": "Loyers_Cite_Kalemie.xlsx",
+ "hook": "Ta formule te donne le PREMIER paiement… alors que tu veux le DERNIER ?",
+ "question": "Loyers d'une cité à Kalemie : quand Kasongo a-t-il payé pour la dernière fois ?",
+ "headers": [
+  "Locataire",
+  "Date",
+  "Montant (USD)"
+ ],
+ "col_ratio": [
+  0.4,
+  0.25,
+  0.35
+ ],
+ "right_cols": [
+  1,
+  2
+ ],
+ "rows": [
+  [
+   "Kasongo Ali",
+   "05/09",
+   "80"
+  ],
+  [
+   "Mwamba Léa",
+   "07/09",
+   "60"
+  ],
+  [
+   "Feza Amani",
+   "12/09",
+   "70"
+  ],
+  [
+   "Kasongo Ali",
+   "04/10",
+   "80"
+  ],
+  [
+   "Mwamba Léa",
+   "06/10",
+   "60"
+  ],
+  [
+   "Feza Amani",
+   "03/11",
+   "70"
+  ],
+  [
+   "Mwamba Léa",
+   "05/11",
+   "60"
+  ],
+  [
+   "Kasongo Ali",
+   "",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En A9 : le locataire cherché"
+  },
+  {
+   "at": 8.9,
+   "text": "2. RECHERCHEX simple en B9…",
+   "fx": "=RECHERCHEX(A9;A2:A8;B2:B8)",
+   "fx_dur": 1.8
+  },
+  {
+   "at": 11.4,
+   "text": "3. Ajoute « 0;-1 » : Excel cherche depuis le BAS",
+   "fx": "=RECHERCHEX(A9;A2:A8;B2:B8;\"Aucun\";0;-1)",
+   "fx_dur": 2.0
+  },
+  {
+   "at": 14.3,
+   "text": "4. Valide :",
+   "keys": [
+    "Entrée"
+   ],
+   "fx": "=RECHERCHEX(A9;A2:A8;B2:B8;\"Aucun\";0;-1)",
+   "fx_dur": 0.01
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    9,
+    0
+   ],
+   "until": 8.9
+  },
+  {
+   "at": 8.9,
+   "cell": [
+    9,
+    1
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 7.8,
+   "rows": [
+    9
+   ],
+   "cols": [
+    0
+   ],
+   "fill": [
+    255,
+    236,
+    179
+   ],
+   "color": [
+    150,
+    80,
+    0
+   ]
+  },
+  {
+   "at": 10.8,
+   "rows": [
+    9
+   ],
+   "cols": [
+    1
+   ],
+   "fill": [
+    255,
+    210,
+    210
+   ],
+   "color": [
+    180,
+    20,
+    20
+   ]
+  },
+  {
+   "at": 10.9,
+   "rows": [
+    2
+   ],
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "fill": [
+    255,
+    230,
+    230
+   ],
+   "color": [
+    160,
+    30,
+    30
+   ]
+  },
+  {
+   "at": 14.9,
+   "rows": [
+    5
+   ],
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "fill": [
+    214,
+    240,
+    214
+   ],
+   "color": [
+    20,
+    110,
+    40
+   ]
+  },
+  {
+   "at": 15.0,
+   "rows": [
+    9
+   ],
+   "cols": [
+    1
+   ],
+   "fill": [
+    214,
+    240,
+    214
+   ],
+   "color": [
+    20,
+    110,
+    40
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 10.7,
+   "cells": [
+    [
+     9,
+     1,
+     "05/09"
+    ]
+   ]
+  },
+  {
+   "at": 14.8,
+   "cells": [
+    [
+     9,
+     1,
+     "04/10"
+    ]
+   ]
+  }
+ ],
+ "result_caption": "Dernier loyer : 04/10. Kasongo n'a pas payé novembre !",
+ "explain": [
+  [
+   "Sans rien, RECHERCHEX prend la 1re ligne trouvée (05/09)",
+   "yellow"
+  ],
+  [
+   "« Aucun » : texte si le nom n'existe pas",
+   "blue"
+  ],
+  [
+   "0 = correspondance exacte ; -1 = du dernier au premier",
+   "green"
+  ],
+  [
+   "Marche pour le dernier prix, la dernière visite…",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Le 1er ou le dernier : lequel cherches-tu le plus ?\nRéponds en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}
