@@ -32,6 +32,9 @@ Deux modes :
        (aperçu avant impression : pages côte à côte ; sans titres_at, les pages 2+ montrent un bandeau rouge « Titres ? »)
      "bars": [{"at": 11, "col": 2, "rows": [2,3,...], "color": [r,g,b], "stagger": 0.1, "max": (facultatif)}]
        (barres de données de mise en forme conditionnelle, proportionnelles à la valeur de la cellule)
+     "sparks": [{"at": 11.8, "col": 6, "rows": [2,..], "src": [1,2,3,4,5], "color": [r,g,b], "stagger": 0.15,
+                 "high_at": 14.0, "high_color": [r,g,b], "low_at": (facultatif), "low_color": [r,g,b]}]
+       (graphiques sparkline « Courbes » dessinés dans la cellule, à partir des valeurs des colonnes src de la même ligne)
 """
 import json, math, os, subprocess, sys, wave
 import numpy as np
@@ -598,6 +601,26 @@ def main(spec_path, out_path):
                 cc = tuple(int(255 + (cv - 255) * a) for cv in col)
                 d.rectangle([bx0 + i, by0, min(bx1, bx0 + i + 3), by1], fill=cc)
             d.rectangle([bx0, by0, bx1, by1], outline=col, width=2)
+    def draw_sparks(d, r_excel, c, t, x0, y0, x1, y1):
+        """Sparklines (courbes dans une cellule)."""
+        for sp in s.get("sparks", []):
+            if sp["col"] != c or r_excel not in sp["rows"]: continue
+            k = sp["rows"].index(r_excel); at = sp["at"] + k * sp.get("stagger", 0.15)
+            if t < at: continue
+            vals = [num(cell_value(r_excel, cc, t)[0]) or 0 for cc in sp["src"]]
+            lo, hi = min(vals), max(vals); span = (hi - lo) or 1
+            px0, px1, py0, py1 = x0 + 16, x1 - 16, y0 + 12, y1 - 12
+            pts = [(px0 + (px1 - px0) * i / (len(vals) - 1), py1 - (py1 - py0) * (v - lo) / span) for i, v in enumerate(vals)]
+            g = ease((t - at) / 0.8) * (len(pts) - 1); col = tuple(sp.get("color", (68, 114, 196)))
+            n = int(g); seg = pts[:n + 1]
+            if n < len(pts) - 1:
+                f = g - n; a_, b_ = pts[n], pts[n + 1]; seg = seg + [(a_[0] + (b_[0] - a_[0]) * f, a_[1] + (b_[1] - a_[1]) * f)]
+            if len(seg) >= 2: d.line(seg, fill=col, width=sp.get("width", 4), joint="curve")
+            for key, idx in (("high", vals.index(hi)), ("low", vals.index(lo))):
+                if sp.get(key + "_at") is not None and t >= sp[key + "_at"] + k * 0.08:
+                    mc = tuple(sp.get(key + "_color", (220, 38, 38) if key == "high" else (240, 140, 0)))
+                    rr_ = 7 + 3 * (1 - ease((t - sp[key + "_at"] - k * 0.08) / 0.3)); px, py = pts[idx]
+                    d.ellipse([px - rr_, py - rr_, px + rr_, py + rr_], fill=mc, outline=(255, 255, 255), width=2)
     def current_step(t):
         cur = None
         for st in steps:
@@ -657,7 +680,7 @@ def main(spec_path, out_path):
                         fill = tuple(int(b0 + (h - b0) * a) for b0, h in zip(TH["cell"], pf))
                         if p.get("color"): tcol = tuple(p["color"])
                 d.rectangle([x0, y0, x1, y1], fill=fill, outline=TH["grid"])
-                if mode == "steps" and 0 <= data_i < len(rows): draw_bars(d, r, c, t, x0, y0, x1, y1)
+                if mode == "steps" and 0 <= data_i < len(rows): draw_bars(d, r, c, t, x0, y0, x1, y1); draw_sparks(d, r, c, t, x0, y0, x1, y1)
                 if r == 0:
                     Lt = chr(65 + c); d.text((x0 + (x1 - x0 - d.textlength(Lt, font=fsmall)) / 2, y0 + 18), Lt, font=fsmall, fill=TH["hdr_fg"])
                 elif r == 1:

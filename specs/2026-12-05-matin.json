@@ -1,0 +1,235 @@
+{
+ "theme": "terre",
+ "layout": "banner",
+ "music": "likembe",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "MINI-GRAPHIQUES • 6H",
+ "file": "Makala_Ilebo.xlsx",
+ "hook": "Un graphique dans UNE seule cellule ? Oui, c'est possible !",
+ "question": "Vendeuses de makala à Ilebo : qui monte, qui descend ?",
+ "headers": [
+  "Vendeuse",
+  "Jan",
+  "Fév",
+  "Mar",
+  "Avr",
+  "Mai",
+  "Tendance"
+ ],
+ "col_ratio": [
+  0.22,
+  0.09,
+  0.09,
+  0.09,
+  0.09,
+  0.09,
+  0.33
+ ],
+ "right_cols": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "rows": [
+  [
+   "Kapinga",
+   "40",
+   "46",
+   "52",
+   "58",
+   "66",
+   ""
+  ],
+  [
+   "Ntumba",
+   "70",
+   "62",
+   "55",
+   "47",
+   "38",
+   ""
+  ],
+  [
+   "Mbombo",
+   "50",
+   "72",
+   "48",
+   "70",
+   "52",
+   ""
+  ],
+  [
+   "Kanku",
+   "30",
+   "32",
+   "45",
+   "60",
+   "81",
+   ""
+  ],
+  [
+   "Mujinga",
+   "60",
+   "58",
+   "61",
+   "59",
+   "60",
+   ""
+  ],
+  [
+   "Biaya",
+   "55",
+   "40",
+   "30",
+   "42",
+   "64",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne les ventes (B2:F7)"
+  },
+  {
+   "at": 9.3,
+   "text": "2. Onglet Insertion, puis :",
+   "path": [
+    "Insertion",
+    "Sparkline",
+    "Courbes"
+   ]
+  },
+  {
+   "at": 11.3,
+   "text": "3. Emplacement : G2:G7, puis OK"
+  },
+  {
+   "at": 13.4,
+   "text": "4. Coche « Point haut » pour le record",
+   "path": [
+    "Sparkline",
+    "Point haut"
+   ]
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    1,
+    7,
+    5
+   ],
+   "until": 11.3
+  },
+  {
+   "at": 11.3,
+   "range": [
+    2,
+    6,
+    7,
+    6
+   ]
+  }
+ ],
+ "sparks": [
+  {
+   "at": 11.9,
+   "col": 6,
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "src": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "color": [
+    150,
+    70,
+    20
+   ],
+   "stagger": 0.15,
+   "high_at": 14.1,
+   "high_color": [
+    0,
+    140,
+    70
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 15.6,
+   "rows": [
+    5
+   ],
+   "cols": [
+    0
+   ],
+   "fill": [
+    214,
+    240,
+    200
+   ],
+   "color": [
+    0,
+    100,
+    40
+   ]
+  },
+  {
+   "at": 15.9,
+   "rows": [
+    3
+   ],
+   "cols": [
+    0
+   ],
+   "fill": [
+    255,
+    220,
+    215
+   ],
+   "color": [
+    170,
+    30,
+    20
+   ]
+  }
+ ],
+ "result_caption": "Kanku grimpe, Ntumba chute : tout se lit en 1 coup d'œil !",
+ "explain": [
+  [
+   "Sparkline = mini-graphique DANS la cellule",
+   "yellow"
+  ],
+  [
+   "Courbes, Histogramme ou Positif/Négatif",
+   "blue"
+  ],
+  [
+   "Change un chiffre : la courbe suit",
+   "green"
+  ],
+  [
+   "Effacer : Sparkline › Effacer",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu suis quelles ventes chaque mois ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

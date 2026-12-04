@@ -1,0 +1,227 @@
+{
+ "theme": "neon",
+ "layout": "card",
+ "music": "lofi_nuit",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "PIÈGE EXCEL • 18H",
+ "file": "Heures_Vacataire_Lodja.xlsx",
+ "hook": "46 heures de travail… et Excel affiche 22:00 ?!",
+ "question": "Enseignant vacataire à Lodja : combien d'heures payer cette semaine ?",
+ "headers": [
+  "Jour",
+  "École",
+  "Heures"
+ ],
+ "col_ratio": [
+  0.38,
+  0.34,
+  0.28
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Lundi",
+   "Saint-Paul",
+   "7:30"
+  ],
+  [
+   "Mardi",
+   "Lumière",
+   "8:15"
+  ],
+  [
+   "Mercredi",
+   "Saint-Paul",
+   "6:45"
+  ],
+  [
+   "Jeudi",
+   "Tumba",
+   "9:00"
+  ],
+  [
+   "Vendredi",
+   "Lumière",
+   "8:30"
+  ],
+  [
+   "Samedi",
+   "Tumba",
+   "6:00"
+  ],
+  [
+   "Total",
+   "",
+   ""
+  ],
+  [
+   "Paie 3 000 FC/h",
+   "",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En C8 : Alt+= puis Entrée",
+   "keys": [
+    "Alt",
+    "="
+   ],
+   "fx": "=SOMME(C2:C7)",
+   "fx_dur": 1.2
+  },
+  {
+   "at": 9.6,
+   "text": "2. 22:00 ?! Après 24 h, Excel repart à zéro"
+  },
+  {
+   "at": 11.5,
+   "text": "3. Ctrl+1, Personnalisée, tape [h]:mm",
+   "path": [
+    "Ctrl+1",
+    "Personnalisée",
+    "[h]:mm"
+   ]
+  },
+  {
+   "at": 13.4,
+   "text": "4. Paie : n'oublie pas le ×24 !",
+   "fx": "=C8*24*3000",
+   "fx_dur": 1.2
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    8,
+    2
+   ]
+  },
+  {
+   "at": 13.4,
+   "cell": [
+    9,
+    2
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 8.8,
+   "cells": [
+    [
+     8,
+     2,
+     "22:00"
+    ]
+   ]
+  },
+  {
+   "at": 12.7,
+   "cells": [
+    [
+     8,
+     2,
+     "46:00"
+    ]
+   ]
+  },
+  {
+   "at": 14.8,
+   "cells": [
+    [
+     9,
+     2,
+     "138 000"
+    ]
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 9.6,
+   "rows": [
+    8
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    220,
+    38,
+    38
+   ],
+   "color": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "at": 12.7,
+   "rows": [
+    8
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    0,
+    150,
+    120
+   ],
+   "color": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "at": 15.0,
+   "rows": [
+    9
+   ],
+   "cols": [
+    0,
+    2
+   ],
+   "fill": [
+    0,
+    90,
+    80
+   ],
+   "color": [
+    0,
+    255,
+    230
+   ]
+  }
+ ],
+ "result_caption": "46 h et non 22 h : 138 000 FC, pas un franc de moins !",
+ "explain": [
+  [
+   "[h] : les heures continuent après 24",
+   "yellow"
+  ],
+  [
+   "Sans crochets : 46 h s'affiche 22:00",
+   "blue"
+  ],
+  [
+   "1 heure Excel = 1/24 de jour, d'où ×24",
+   "green"
+  ],
+  [
+   "Avec secondes : [h]:mm:ss",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu calcules quelles heures dans Excel ?\nRéponds en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}
