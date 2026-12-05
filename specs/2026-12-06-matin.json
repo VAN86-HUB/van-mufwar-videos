@@ -1,0 +1,229 @@
+{
+ "theme": "soleil",
+ "layout": "classic",
+ "music": "marimba",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "RACCOURCI • 6H",
+ "file": "Pirogues_Inongo.xlsx",
+ "hook": "Tu tires encore la poignée sur 500 lignes ?",
+ "question": "Location de pirogues à Inongo : tous les totaux d'un seul coup",
+ "headers": [
+  "Client",
+  "Jours",
+  "Prix/jour (FC)",
+  "Total (FC)"
+ ],
+ "col_ratio": [
+  0.32,
+  0.14,
+  0.27,
+  0.27
+ ],
+ "right_cols": [
+  1,
+  2,
+  3
+ ],
+ "rows": [
+  [
+   "Mbo Pascal",
+   "3",
+   "15 000",
+   ""
+  ],
+  [
+   "Ilunga Rose",
+   "5",
+   "12 000",
+   ""
+  ],
+  [
+   "Bokele Jean",
+   "2",
+   "15 000",
+   ""
+  ],
+  [
+   "Nkoy Alice",
+   "7",
+   "10 000",
+   ""
+  ],
+  [
+   "Likoko Paul",
+   "4",
+   "12 000",
+   ""
+  ],
+  [
+   "Mputu Sarah",
+   "1",
+   "15 000",
+   ""
+  ],
+  [
+   "Bosenge Eric",
+   "6",
+   "10 000",
+   ""
+  ],
+  [
+   "Lokuli Grâce",
+   "3",
+   "12 000",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En D2 : =B2*C2 puis Entrée",
+   "fx": "=B2*C2",
+   "fx_dur": 1.1
+  },
+  {
+   "at": 9.6,
+   "text": "2. Sélectionne D2 jusqu'à D9",
+   "keys": [
+    "Maj",
+    "Clic"
+   ]
+  },
+  {
+   "at": 11.6,
+   "text": "3. Le raccourci magique :",
+   "keys": [
+    "Ctrl",
+    "D"
+   ]
+  },
+  {
+   "at": 13.8,
+   "text": "4. Colonne calculée !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    3
+   ],
+   "until": 9.6
+  },
+  {
+   "at": 9.6,
+   "range": [
+    2,
+    3,
+    9,
+    3
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 9.0,
+   "cells": [
+    [
+     2,
+     3,
+     "45 000"
+    ]
+   ]
+  },
+  {
+   "at": 12.2,
+   "cells": [
+    [
+     3,
+     3,
+     "60 000"
+    ],
+    [
+     4,
+     3,
+     "30 000"
+    ],
+    [
+     5,
+     3,
+     "70 000"
+    ],
+    [
+     6,
+     3,
+     "48 000"
+    ],
+    [
+     7,
+     3,
+     "15 000"
+    ],
+    [
+     8,
+     3,
+     "60 000"
+    ],
+    [
+     9,
+     3,
+     "36 000"
+    ]
+   ],
+   "stagger": 0.15
+  }
+ ],
+ "paints": [
+  {
+   "at": 14.0,
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    255,
+    224,
+    178
+   ],
+   "color": [
+    150,
+    50,
+    0
+   ],
+   "stagger": 0.08
+  }
+ ],
+ "result_caption": "8 totaux en 1 seconde, sans tirer la poignée !",
+ "explain": [
+  [
+   "Ctrl+D = recopier vers le bas",
+   "yellow"
+  ],
+  [
+   "Ctrl+R = recopier vers la droite",
+   "blue"
+  ],
+  [
+   "Marche aussi avec du texte ou des dates",
+   "green"
+  ],
+  [
+   "Double-clic sur la poignée : même effet",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu recopies combien de lignes par jour ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
