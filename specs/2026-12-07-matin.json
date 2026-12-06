@@ -1,0 +1,150 @@
+{
+ "theme": "vert_excel",
+ "layout": "banner",
+ "music": "percussions",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "MISE EN FORME • 6H",
+ "file": "Budget_Famille_Kindu.xlsx",
+ "hook": "Où part ton argent chaque mois ?",
+ "question": "Budget familial à Kindu : les 3 plus grosses dépenses en couleur",
+ "headers": [
+  "Poste de dépense",
+  "Montant (USD)"
+ ],
+ "col_ratio": [
+  0.6,
+  0.4
+ ],
+ "right_cols": [
+  1
+ ],
+ "rows": [
+  [
+   "Loyer",
+   "150"
+  ],
+  [
+   "Nourriture",
+   "220"
+  ],
+  [
+   "Transport",
+   "60"
+  ],
+  [
+   "Frais scolaires",
+   "120"
+  ],
+  [
+   "Électricité",
+   "25"
+  ],
+  [
+   "Eau",
+   "10"
+  ],
+  [
+   "Santé",
+   "40"
+  ],
+  [
+   "Unités téléphone",
+   "15"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne les montants B2:B9"
+  },
+  {
+   "at": 9.3,
+   "text": "2. Accueil, Mise en forme conditionnelle",
+   "path": [
+    "Accueil",
+    "Mise en forme conditionnelle",
+    "Valeurs plus/moins élevées",
+    "10 valeurs les plus élevées"
+   ]
+  },
+  {
+   "at": 11.6,
+   "text": "3. Remplace 10 par 3, puis OK"
+  },
+  {
+   "at": 13.6,
+   "text": "4. Les 3 plus grosses dépenses sautent aux yeux !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    1,
+    9,
+    1
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "at": 11.8,
+   "until": 13.5,
+   "title": "10 valeurs les plus élevées",
+   "message": "Appliquer une mise en forme aux cellules qui figurent parmi les 3 valeurs les plus élevées",
+   "buttons": [
+    "OK",
+    "Annuler"
+   ],
+   "icon": "none"
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.6,
+   "rows": [
+    2,
+    3,
+    5
+   ],
+   "cols": [
+    1
+   ],
+   "fill": [
+    255,
+    199,
+    206
+   ],
+   "color": [
+    156,
+    0,
+    6
+   ],
+   "stagger": 0.2
+  }
+ ],
+ "result_caption": "Nourriture, loyer, école : 490 USD sur 640 !",
+ "explain": [
+  [
+   "Change un montant : la couleur suit seule",
+   "yellow"
+  ],
+  [
+   "Existe aussi : 10 % les plus élevés",
+   "blue"
+  ],
+  [
+   "L'inverse : valeurs les moins élevées",
+   "green"
+  ],
+  [
+   "Pour enlever : MFC › Effacer les règles",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quelle dépense te coûte le plus ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

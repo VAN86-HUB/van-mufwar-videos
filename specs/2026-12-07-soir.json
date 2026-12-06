@@ -1,0 +1,351 @@
+{
+ "theme": "violet",
+ "layout": "card",
+ "music": "lofi",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "FORMULE 365 • 18H",
+ "file": "Commandes_Bumba.xlsx",
+ "hook": "Tes commandes WhatsApp arrivent toutes collées ?",
+ "question": "Dépôt de boissons à Bumba : client, boisson et casiers en 1 formule",
+ "headers": [
+  "Commande",
+  "Client",
+  "Boisson",
+  "Casiers"
+ ],
+ "col_ratio": [
+  0.4,
+  0.21,
+  0.23,
+  0.16
+ ],
+ "rows": [
+  [
+   "Ekofo/Primus/12",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Mopepe/Fanta/5",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Lisanga/Coca/8",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Bofaya/Primus/20",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Ngondo/Sprite/6",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Liyolo/Beaufort/10",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Bokungu/Tembo/15",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Elonga/Coca/4",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Total",
+   "",
+   "",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En B2, une seule formule :",
+   "fx": "=FRACTIONNER.TEXTE(A2;\"/\")",
+   "fx_dur": 1.5
+  },
+  {
+   "at": 9.4,
+   "text": "2. Excel coupe à chaque « / »"
+  },
+  {
+   "at": 10.9,
+   "text": "3. Double-clic sur la poignée de recopie"
+  },
+  {
+   "at": 12.8,
+   "text": "4. =SOMME(D2:D9) donne 0 ?!",
+   "fx": "=SOMME(D2:D9)",
+   "fx_dur": 0.8
+  },
+  {
+   "at": 14.2,
+   "text": "5. Ce sont des textes : multiplie par 1",
+   "fx": "=SOMME(D2:D9*1)",
+   "fx_dur": 0.8
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    1
+   ],
+   "until": 10.9
+  },
+  {
+   "at": 10.9,
+   "range": [
+    2,
+    1,
+    9,
+    3
+   ],
+   "until": 12.8
+  },
+  {
+   "at": 12.8,
+   "cell": [
+    10,
+    3
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 9.2,
+   "cells": [
+    [
+     2,
+     1,
+     "Ekofo"
+    ],
+    [
+     2,
+     2,
+     "Primus"
+    ],
+    [
+     2,
+     3,
+     "12"
+    ]
+   ],
+   "stagger": 0.12
+  },
+  {
+   "at": 11.5,
+   "cells": [
+    [
+     3,
+     1,
+     "Mopepe"
+    ],
+    [
+     3,
+     2,
+     "Fanta"
+    ],
+    [
+     3,
+     3,
+     "5"
+    ],
+    [
+     4,
+     1,
+     "Lisanga"
+    ],
+    [
+     4,
+     2,
+     "Coca"
+    ],
+    [
+     4,
+     3,
+     "8"
+    ],
+    [
+     5,
+     1,
+     "Bofaya"
+    ],
+    [
+     5,
+     2,
+     "Primus"
+    ],
+    [
+     5,
+     3,
+     "20"
+    ],
+    [
+     6,
+     1,
+     "Ngondo"
+    ],
+    [
+     6,
+     2,
+     "Sprite"
+    ],
+    [
+     6,
+     3,
+     "6"
+    ],
+    [
+     7,
+     1,
+     "Liyolo"
+    ],
+    [
+     7,
+     2,
+     "Beaufort"
+    ],
+    [
+     7,
+     3,
+     "10"
+    ],
+    [
+     8,
+     1,
+     "Bokungu"
+    ],
+    [
+     8,
+     2,
+     "Tembo"
+    ],
+    [
+     8,
+     3,
+     "15"
+    ],
+    [
+     9,
+     1,
+     "Elonga"
+    ],
+    [
+     9,
+     2,
+     "Coca"
+    ],
+    [
+     9,
+     3,
+     "4"
+    ]
+   ],
+   "stagger": 0.04
+  },
+  {
+   "at": 13.7,
+   "cells": [
+    [
+     10,
+     3,
+     "0"
+    ]
+   ]
+  },
+  {
+   "at": 15.1,
+   "cells": [
+    [
+     10,
+     3,
+     "80"
+    ]
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.7,
+   "rows": [
+    10
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    220,
+    38,
+    38
+   ],
+   "color": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "at": 15.1,
+   "rows": [
+    10
+   ],
+   "cols": [
+    0,
+    3
+   ],
+   "fill": [
+    250,
+    232,
+    255
+   ],
+   "color": [
+    134,
+    25,
+    143
+   ]
+  }
+ ],
+ "result_caption": "8 commandes rangées en 3 colonnes : 80 casiers !",
+ "explain": [
+  [
+   "FRACTIONNER.TEXTE découpe au séparateur",
+   "yellow"
+  ],
+  [
+   "Les nombres sortent en texte : ×1",
+   "blue"
+  ],
+  [
+   "Dispo dans Excel 365 et Excel 2024",
+   "green"
+  ],
+  [
+   "Un seul morceau ? TEXTE.AVANT / APRES",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu reçois tes commandes comment ?\nRéponds en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}
