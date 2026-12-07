@@ -1,0 +1,267 @@
+{
+ "theme": "lagon",
+ "layout": "laptop",
+ "music": "electro",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "RECHERCHE • 18H",
+ "file": "Tarifs_Colis_Goma.xlsx",
+ "hook": "Ton prix est au croisement d'une ligne ET d'une colonne ?",
+ "question": "Agence de colis à Goma : combien pour envoyer 20 kg à Beni ?",
+ "headers": [
+  "Destination",
+  "5 kg",
+  "10 kg",
+  "20 kg",
+  "50 kg"
+ ],
+ "col_ratio": [
+  0.32,
+  0.17,
+  0.17,
+  0.17,
+  0.17
+ ],
+ "right_cols": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "rows": [
+  [
+   "Bukavu",
+   "8",
+   "12",
+   "20",
+   "40"
+  ],
+  [
+   "Butembo",
+   "10",
+   "15",
+   "25",
+   "50"
+  ],
+  [
+   "Beni",
+   "12",
+   "18",
+   "30",
+   "60"
+  ],
+  [
+   "Uvira",
+   "9",
+   "14",
+   "22",
+   "45"
+  ],
+  [
+   "Kisangani",
+   "15",
+   "25",
+   "40",
+   "80"
+  ],
+  [
+   "Beni",
+   "20 kg",
+   "",
+   "",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En A7 et B7 : destination et poids"
+  },
+  {
+   "at": 8.9,
+   "text": "2. EQUIV trouve la LIGNE de Beni : 3",
+   "fx": "=EQUIV(A7;A2:A6;0)",
+   "fx_dur": 1.0
+  },
+  {
+   "at": 10.6,
+   "text": "3. EQUIV trouve la COLONNE de 20 kg : 3",
+   "fx": "=EQUIV(B7;B1:E1;0)",
+   "fx_dur": 1.0
+  },
+  {
+   "at": 12.3,
+   "text": "4. INDEX prend la case au croisement",
+   "fx": "=INDEX(B2:E6;EQUIV(A7;A2:A6;0);EQUIV(B7;B1:E1;0))",
+   "fx_dur": 2.0
+  },
+  {
+   "at": 14.5,
+   "text": "5. Valide :",
+   "keys": [
+    "Entrée"
+   ],
+   "fx": "=INDEX(B2:E6;EQUIV(A7;A2:A6;0);EQUIV(B7;B1:E1;0))",
+   "fx_dur": 0.01
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    7,
+    0,
+    7,
+    1
+   ],
+   "until": 8.9
+  },
+  {
+   "at": 8.9,
+   "cell": [
+    7,
+    2
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 7.8,
+   "rows": [
+    7
+   ],
+   "cols": [
+    0,
+    1
+   ],
+   "fill": [
+    255,
+    236,
+    179
+   ],
+   "color": [
+    150,
+    80,
+    0
+   ]
+  },
+  {
+   "at": 9.6,
+   "rows": [
+    4
+   ],
+   "cols": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "fill": [
+    210,
+    235,
+    255
+   ],
+   "color": [
+    0,
+    70,
+    140
+   ]
+  },
+  {
+   "at": 11.3,
+   "rows": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    210,
+    235,
+    255
+   ],
+   "color": [
+    0,
+    70,
+    140
+   ],
+   "stagger": 0.08
+  },
+  {
+   "at": 14.9,
+   "rows": [
+    4
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    255,
+    90,
+    95
+   ],
+   "color": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "at": 15.0,
+   "rows": [
+    7
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    204,
+    245,
+    240
+   ],
+   "color": [
+    0,
+    100,
+    110
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 14.9,
+   "cells": [
+    [
+     7,
+     2,
+     "30"
+    ]
+   ]
+  }
+ ],
+ "result_caption": "30 USD : Excel croise Beni et 20 kg tout seul !",
+ "explain": [
+  [
+   "EQUIV(…;0) = position exacte dans la liste",
+   "yellow"
+  ],
+  [
+   "1er EQUIV → ligne ; 2e EQUIV → colonne",
+   "blue"
+  ],
+  [
+   "Change B7 en « 50 kg » : 60 USD direct",
+   "green"
+  ],
+  [
+   "Marche dans tous les Excel, même 2010",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu as une grille de prix à automatiser ?\nRaconte en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

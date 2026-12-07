@@ -1,0 +1,234 @@
+{
+ "theme": "ardoise",
+ "layout": "classic",
+ "music": "likembe",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "LOGIQUE • 6H",
+ "file": "Livraisons_Ciment_Kenge.xlsx",
+ "hook": "Tu écris un SI(…) juste pour savoir si c'est OK ?",
+ "question": "Dépôt de ciment à Kenge : quels chantiers ont reçu tous leurs sacs ?",
+ "headers": [
+  "Chantier",
+  "Commandé",
+  "Livré",
+  "Complet ?"
+ ],
+ "col_ratio": [
+  0.3,
+  0.23,
+  0.2,
+  0.27
+ ],
+ "right_cols": [
+  1,
+  2
+ ],
+ "rows": [
+  [
+   "Kapinga",
+   "40",
+   "40",
+   ""
+  ],
+  [
+   "Lukusa",
+   "25",
+   "20",
+   ""
+  ],
+  [
+   "Mbuyi",
+   "60",
+   "65",
+   ""
+  ],
+  [
+   "Ngalula",
+   "30",
+   "30",
+   ""
+  ],
+  [
+   "Tshibola",
+   "50",
+   "45",
+   ""
+  ],
+  [
+   "Kabeya",
+   "15",
+   "15",
+   ""
+  ],
+  [
+   "Mukendi",
+   "35",
+   "28",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En D2, pas de SI : juste une comparaison",
+   "fx": "=C2>=B2",
+   "fx_dur": 1.0
+  },
+  {
+   "at": 9.6,
+   "text": "2. Entrée : Excel répond VRAI ou FAUX",
+   "keys": [
+    "Entrée"
+   ]
+  },
+  {
+   "at": 11.4,
+   "text": "3. Double-clic sur la poignée de recopie"
+  },
+  {
+   "at": 13.4,
+   "text": "4. Les FAUX = livraisons incomplètes"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    3
+   ],
+   "until": 11.4
+  },
+  {
+   "at": 11.4,
+   "range": [
+    2,
+    3,
+    8,
+    3
+   ],
+   "until": 13.4
+  }
+ ],
+ "fills": [
+  {
+   "at": 10.0,
+   "cells": [
+    [
+     2,
+     3,
+     "VRAI"
+    ]
+   ]
+  },
+  {
+   "at": 11.9,
+   "cells": [
+    [
+     3,
+     3,
+     "FAUX"
+    ],
+    [
+     4,
+     3,
+     "VRAI"
+    ],
+    [
+     5,
+     3,
+     "VRAI"
+    ],
+    [
+     6,
+     3,
+     "FAUX"
+    ],
+    [
+     7,
+     3,
+     "VRAI"
+    ],
+    [
+     8,
+     3,
+     "FAUX"
+    ]
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.7,
+   "rows": [
+    3,
+    6,
+    8
+   ],
+   "cols": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "fill": [
+    255,
+    215,
+    215
+   ],
+   "color": [
+    170,
+    30,
+    30
+   ],
+   "stagger": 0.2
+  },
+  {
+   "at": 14.5,
+   "rows": [
+    2,
+    4,
+    5,
+    7
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    220,
+    240,
+    215
+   ],
+   "color": [
+    30,
+    110,
+    40
+   ],
+   "stagger": 0.1
+  }
+ ],
+ "result_caption": "3 livraisons incomplètes repérées… sans aucun SI !",
+ "explain": [
+  [
+   "Une comparaison suffit : VRAI ou FAUX",
+   "yellow"
+  ],
+  [
+   ">=  <=  >  <  =  <> : tous marchent",
+   "blue"
+  ],
+  [
+   "Ensuite : filtre sur FAUX pour relancer",
+   "green"
+  ],
+  [
+   "Besoin d'un mot (« Relancer ») ? Là, prends SI",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu vérifies tes livraisons comment ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
