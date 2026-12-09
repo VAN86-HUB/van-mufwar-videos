@@ -1,0 +1,221 @@
+{
+ "theme": "ardoise",
+ "layout": "laptop",
+ "music": "lofi_nuit",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "DATES • 18H",
+ "file": "Couture_MweneDitu.xlsx",
+ "hook": "« Livré dans 12 jours »… et tu comptes Noël et le 4 janvier ?",
+ "question": "Atelier de couture à Mwene-Ditu : la VRAIE date de livraison des tenues de fête",
+ "headers": [
+  "Client",
+  "Reçue le",
+  "Jours",
+  "Livraison",
+  "Fériés"
+ ],
+ "col_ratio": [
+  0.19,
+  0.23,
+  0.13,
+  0.23,
+  0.22
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Kabedi",
+   "14/12/2026",
+   "10",
+   "",
+   "25/12/2026"
+  ],
+  [
+   "Mbuyi",
+   "16/12/2026",
+   "8",
+   "",
+   "01/01/2027"
+  ],
+  [
+   "Tshiama",
+   "17/12/2026",
+   "5",
+   "",
+   "04/01/2027"
+  ],
+  [
+   "Kalonji",
+   "21/12/2026",
+   "7",
+   "",
+   ""
+  ],
+  [
+   "Ngalula",
+   "22/12/2026",
+   "12",
+   "",
+   ""
+  ],
+  [
+   "Mutombo",
+   "23/12/2026",
+   "3",
+   "",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En D2, tape :",
+   "fx": "=SERIE.JOUR.OUVRE(B2;C2;$E$2:$E$4)",
+   "fx_dur": 3.0
+  },
+  {
+   "at": 11.0,
+   "text": "2. Double-clic sur la poignée de recopie"
+  },
+  {
+   "at": 13.3,
+   "text": "Week-ends et jours fériés sautés !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    3
+   ],
+   "until": 11.0
+  },
+  {
+   "at": 11.0,
+   "range": [
+    2,
+    3,
+    7,
+    3
+   ],
+   "until": 15.5
+  },
+  {
+   "at": 15.5,
+   "cell": [
+    6,
+    3
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 11.6,
+   "cells": [
+    [
+     2,
+     3,
+     "29/12/2026"
+    ],
+    [
+     3,
+     3,
+     "29/12/2026"
+    ],
+    [
+     4,
+     3,
+     "24/12/2026"
+    ],
+    [
+     5,
+     3,
+     "31/12/2026"
+    ],
+    [
+     6,
+     3,
+     "12/01/2027"
+    ],
+    [
+     7,
+     3,
+     "29/12/2026"
+    ]
+   ],
+   "stagger": 0.15
+  }
+ ],
+ "paints": [
+  {
+   "at": 10.2,
+   "rows": [
+    2,
+    3,
+    4
+   ],
+   "cols": [
+    4
+   ],
+   "fill": [
+    255,
+    236,
+    150
+   ],
+   "color": [
+    120,
+    70,
+    0
+   ],
+   "stagger": 0.15
+  },
+  {
+   "at": 13.6,
+   "rows": [
+    6
+   ],
+   "cols": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "fill": [
+    198,
+    239,
+    206
+   ],
+   "color": [
+    0,
+    97,
+    0
+   ]
+  }
+ ],
+ "result_caption": "Ngalula : 12/01/2027 et pas 07/01 — 5 jours d'écart grâce aux fériés !",
+ "explain": [
+  [
+   "B2 = date de réception (non comptée)",
+   "white"
+  ],
+  [
+   "C2 = nombre de jours OUVRÉS de travail",
+   "blue"
+  ],
+  [
+   "$E$2:$E$4 = tes jours fériés, bloqués avec F4",
+   "yellow"
+  ],
+  [
+   "Tu travailles le samedi ? =SERIE.JOUR.OUVRE.INTL(B2;C2;11;$E$2:$E$4)",
+   "green"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quelle formule de dates veux-tu ?\nÉcris-la en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

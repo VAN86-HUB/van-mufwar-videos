@@ -1,0 +1,227 @@
+{
+ "theme": "epure",
+ "layout": "classic",
+ "music": "rumba",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "RACCOURCI • 6H",
+ "file": "Inscriptions_Tshikapa.xlsx",
+ "hook": "Tu cherches encore les impayés ligne par ligne ?",
+ "question": "Complexe scolaire à Tshikapa : qui n'a pas encore payé ses frais ?",
+ "headers": [
+  "Élève",
+  "Classe",
+  "Frais (FC)",
+  "Payé"
+ ],
+ "col_ratio": [
+  0.38,
+  0.17,
+  0.25,
+  0.2
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Kapinga Ruth",
+   "6e",
+   "85 000",
+   "Oui"
+  ],
+  [
+   "Mbombo Éli",
+   "5e",
+   "80 000",
+   "Non"
+  ],
+  [
+   "Kayembe Joël",
+   "6e",
+   "85 000",
+   "Oui"
+  ],
+  [
+   "Ngalula Ana",
+   "4e",
+   "75 000",
+   "Oui"
+  ],
+  [
+   "Mujinga Lys",
+   "5e",
+   "80 000",
+   "Non"
+  ],
+  [
+   "Kabasele Tim",
+   "3e",
+   "70 000",
+   "Oui"
+  ],
+  [
+   "Ilunga Sara",
+   "4e",
+   "75 000",
+   "Non"
+  ],
+  [
+   "Muamba Paul",
+   "6e",
+   "85 000",
+   "Oui"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Clique dans le tableau, puis :",
+   "keys": [
+    "Ctrl",
+    "Maj",
+    "L"
+   ]
+  },
+  {
+   "at": 10.0,
+   "text": "2. Clique sur la flèche de « Payé »"
+  },
+  {
+   "at": 11.8,
+   "text": "3. Ne coche que « Non » › OK"
+  },
+  {
+   "at": 13.5,
+   "text": "Seuls les impayés restent !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    0
+   ],
+   "until": 10.0
+  }
+ ],
+ "dropdowns": [
+  {
+   "at": 99,
+   "until": 99,
+   "cell": [
+    1,
+    0
+   ],
+   "items": [],
+   "arrow_from": 8.7,
+   "arrow_rows": [
+    1
+   ]
+  },
+  {
+   "at": 99,
+   "until": 99,
+   "cell": [
+    1,
+    1
+   ],
+   "items": [],
+   "arrow_from": 8.7,
+   "arrow_rows": [
+    1
+   ]
+  },
+  {
+   "at": 99,
+   "until": 99,
+   "cell": [
+    1,
+    2
+   ],
+   "items": [],
+   "arrow_from": 8.7,
+   "arrow_rows": [
+    1
+   ]
+  },
+  {
+   "at": 10.6,
+   "until": 13.4,
+   "cell": [
+    1,
+    3
+   ],
+   "x": [
+    690,
+    1030
+   ],
+   "items": [
+    "☐ (Sélectionner tout)",
+    "☐ Oui",
+    "☑ Non"
+   ],
+   "pick": 2,
+   "hover_after": 1.3,
+   "arrow_from": 8.7,
+   "arrow_rows": [
+    1
+   ],
+   "funnel_from": 13.4
+  }
+ ],
+ "filters": [
+  {
+   "at": 13.4,
+   "keep": [
+    3,
+    6,
+    8
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.5,
+   "rows": [
+    3,
+    6,
+    8
+   ],
+   "fill": [
+    254,
+    226,
+    226
+   ],
+   "color": [
+    185,
+    28,
+    28
+   ],
+   "stagger": 0.15
+  }
+ ],
+ "result_caption": "3 élèves sur 8 : la liste des impayés en 3 secondes !",
+ "explain": [
+  [
+   "Numéros de ligne en bleu = filtre actif",
+   "yellow"
+  ],
+  [
+   "Sélectionne les frais : 235 000 FC à encaisser",
+   "green"
+  ],
+  [
+   "Ctrl+Maj+L encore = tout réapparaît",
+   "blue"
+  ],
+  [
+   "Marche pour le stock, la paie, les présences…",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu filtres comment, toi ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

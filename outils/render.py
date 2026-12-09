@@ -23,7 +23,10 @@ Deux modes :
      "alerts": [{"at": 13, "until": 15, "message": "..", "buttons": ["Réessayer","Annuler"], "icon": "error"|"info"|"none"}]
        (boîte de dialogue Excel ; "icon": "none" pour une boîte sans icône, ex. Rechercher et remplacer)
      "dropdowns": [{"at": 12.6, "until": 14.0, "cell": [2, 2], "items": ["A","B"], "pick": 0, "arrow_from": 12.0, "arrow_rows": [2,3]}]
-       (liste déroulante ouverte sous une cellule ; flèche ▼ affichée sur arrow_rows à partir de arrow_from)
+       (liste déroulante ouverte sous une cellule ; flèche ▼ affichée sur arrow_rows à partir de arrow_from ;
+        "x": [x0, x1] élargit la liste ; "funnel_from": t remplace la flèche par un entonnoir de filtre)
+     "filters": [{"at": 13.4, "keep": [3, 6, 8], "until": (facultatif)}]
+       (filtre automatique : seules les lignes Excel de keep restent visibles, numéros de ligne en bleu)
      "pivots": [{"at": 10, "caption": "Nombre de Élève", "headers": [..], "rows": [[..], .., [total]], "col_ratio": [..],
                  "first": 0.5, "stagger": 0.35, "highlight": 0, "highlight_at": 15.5, "y": .., "x": [x0, x1]}]
        (tableau croisé dynamique dans un panneau « Feuil2 » par-dessus la grille ; dernière ligne = Total général)
@@ -542,8 +545,21 @@ def main(spec_path, out_path):
                     except ValueError: return False
                     return {">=": a >= b, "<=": a <= b, "<>": a != b, ">": a > b, "<": a < b}[op]
         return cell == vv
+    filters = s.get("filters", []); CUR = {"t": 0.0}  # filtre automatique (Ctrl+Maj+L) : lignes masquées
+    def active_filter(t):
+        cur = None
+        for f_ in filters:
+            if f_["at"] <= t < f_.get("until", 1e9): cur = f_
+        return cur
+    def row_order(t):
+        f_ = active_filter(t)
+        if not f_: return list(range(nrows_total + 1))
+        order = [0, 1] + list(f_["keep"]); nx_ = len(rows) + 2
+        while len(order) < nrows_total + 1: order.append(nx_); nx_ += 1
+        return order
     def cell_xy(col, row):
-        x = wx + rown_w + sum(colw[:col]); y = grid_top + row * rowh
+        order = row_order(CUR["t"]); disp = order.index(row) if row in order else row
+        x = wx + rown_w + sum(colw[:col]); y = grid_top + disp * rowh
         return x, y, x + colw[col], y + rowh
 
     fcell, fbold, fsmall = font(30), font(30, True), font(24)
@@ -628,6 +644,7 @@ def main(spec_path, out_path):
         return cur
 
     def draw_window(t):
+        CUR["t"] = t
         L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
         TL = Image.new("RGBA", (W, H), (0, 0, 0, 0)); td = ImageDraw.Draw(TL)  # calque translucide (fusionné à la fin)
         if layout == "laptop":
@@ -662,7 +679,8 @@ def main(spec_path, out_path):
                     if t >= sl["at"] and "cell" in sl: sel = sl["cell"]
                 if sel and sel[0] >= 2: typed = cell_value(sel[0], sel[1], t)[0]
         d.text((wx + 85, fy + 16 + (34 - fsz) // 2), typed + cursor, font=ffx, fill=TH["fx_txt"])
-        for r in range(nrows_total + 1):
+        filt_on = active_filter(t) is not None
+        for r in row_order(t):
             for c in range(ncols):
                 x0, y0, x1, y1 = cell_xy(c, r)
                 fill = TH["hdr"] if r == 0 else TH["cell"]
@@ -695,9 +713,10 @@ def main(spec_path, out_path):
                     if c in s.get("right_cols", []): d.text((x1 - 12 - d.textlength(v, font=fcell), y0 + 15), v, font=fcell, fill=tcol)
                     else: d.text((x0 + 10, y0 + 15), v, font=fcell, fill=tcol)
             if r > 0:
-                y0 = grid_top + r * rowh
+                y0 = cell_xy(0, r)[1]
                 d.rectangle([wx, y0, wx + rown_w, y0 + rowh], fill=TH["hdr"], outline=TH["grid"])
-                num = str(r); d.text((wx + (rown_w - d.textlength(num, font=fsmall)) / 2, y0 + 18), num, font=fsmall, fill=TH["hdr_fg"])
+                nfg = (0, 102, 204) if (filt_on and 2 <= r < len(rows) + 2) else TH["hdr_fg"]
+                num = str(r); d.text((wx + (rown_w - d.textlength(num, font=fsmall)) / 2, y0 + 18), num, font=fsmall if nfg == TH["hdr_fg"] else font(24, True), fill=nfg)
             else:
                 d.rectangle([wx, grid_top, wx + rown_w, grid_top + rowh], fill=TH["hdr"], outline=TH["grid"])
         if mode == "formula":
@@ -742,9 +761,13 @@ def main(spec_path, out_path):
                     for rr in dd.get("arrow_rows", [dd["cell"][0]]):
                         ax0, ay0, ax1, ay1 = cell_xy(dd["cell"][1], rr)
                         d.rectangle([ax1 - 40, ay0 + 6, ax1 - 6, ay1 - 6], fill=TH["hdr"], outline=TH["grid"])
-                        d.polygon([(ax1 - 33, ay0 + 26), (ax1 - 13, ay0 + 26), (ax1 - 23, ay0 + 38)], fill=TH["hdr_fg"])
+                        if dd.get("funnel_from") is not None and t >= dd["funnel_from"]:  # entonnoir = colonne filtrée
+                            d.polygon([(ax1 - 36, ay0 + 16), (ax1 - 10, ay0 + 16), (ax1 - 20, ay0 + 30), (ax1 - 20, ay0 + 44), (ax1 - 26, ay0 + 40), (ax1 - 26, ay0 + 30)], fill=(0, 102, 204))
+                        else:
+                            d.polygon([(ax1 - 33, ay0 + 26), (ax1 - 13, ay0 + 26), (ax1 - 23, ay0 + 38)], fill=TH["hdr_fg"])
                 if not (dd["at"] <= t < dd.get("until", dd["at"] + 1.5)): continue
                 rr, cc = dd["cell"]; x0, y0, x1, y1 = cell_xy(cc, rr)
+                if dd.get("x"): x0, x1 = dd["x"]
                 a = ease((t - dd["at"]) / 0.3); items = dd["items"]; ih = 58
                 bh = int(len(items) * ih * a) + 8
                 d.rectangle([x0 + 6, y1 + 8, x1 + 8, y1 + 10 + bh], fill=TH["key_shadow"])
