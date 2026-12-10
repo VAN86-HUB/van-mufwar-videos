@@ -1,0 +1,193 @@
+{
+ "theme": "bleu_nuit",
+ "layout": "card",
+ "music": "electro",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "SOMME ENTRE 2 DATES • 18H",
+ "file": "Caisse_Pharmacie_Uvira.xlsx",
+ "hook": "Erreur fréquente : tu tapes \">=D2\"… et Excel te répond 0 ?",
+ "question": "Pharmacie à Uvira : combien a-t-on vendu du 07/12 au 13/12, et seulement là",
+ "headers": [
+  "Date",
+  "Article",
+  "Vente $",
+  "Du",
+  "Au"
+ ],
+ "col_ratio": [
+  0.14,
+  0.3,
+  0.2,
+  0.18,
+  0.18
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "02/12",
+   "Paracétamol",
+   "120",
+   "07/12",
+   "13/12"
+  ],
+  [
+   "05/12",
+   "Amoxicilline",
+   "180",
+   "",
+   ""
+  ],
+  [
+   "07/12",
+   "Sirop toux",
+   "90",
+   "Total :",
+   ""
+  ],
+  [
+   "09/12",
+   "Moustiquaires",
+   "250",
+   "",
+   ""
+  ],
+  [
+   "10/12",
+   "Vitamine C",
+   "60",
+   "",
+   ""
+  ],
+  [
+   "13/12",
+   "Antipaludéen",
+   "150",
+   "",
+   ""
+  ],
+  [
+   "14/12",
+   "Gants",
+   "80",
+   "",
+   ""
+  ],
+  [
+   "16/12",
+   "Pansements",
+   "50",
+   "",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En E4, tape :",
+   "fx": "=SOMME.SI.ENS(C2:C9;A2:A9;\">=\"&D2;A2:A9;\"<=\"&E2)",
+   "fx_dur": 3.4
+  },
+  {
+   "at": 11.4,
+   "text": "2. Entrée"
+  },
+  {
+   "at": 13.3,
+   "text": "Seules les ventes de la semaine comptent !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    4,
+    4
+   ],
+   "until": 17
+  }
+ ],
+ "paints": [
+  {
+   "at": 9.0,
+   "rows": [
+    2
+   ],
+   "cols": [
+    3,
+    4
+   ],
+   "fill": [
+    255,
+    236,
+    150
+   ],
+   "color": [
+    120,
+    70,
+    0
+   ]
+  },
+  {
+   "at": 12.0,
+   "rows": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "fill": [
+    198,
+    239,
+    206
+   ],
+   "color": [
+    0,
+    97,
+    0
+   ],
+   "stagger": 0.15
+  }
+ ],
+ "fills": [
+  {
+   "at": 11.6,
+   "cells": [
+    [
+     4,
+     4,
+     "550"
+    ]
+   ]
+  }
+ ],
+ "result_caption": "550 $ du 07 au 13/12 (sur 980 $ au total) !",
+ "explain": [
+  [
+   "\">=\"&D2 : le & colle le signe à la date",
+   "yellow"
+  ],
+  [
+   "\">=D2\" tout entre guillemets = 0",
+   "white"
+  ],
+  [
+   "\"<=\" garde le 13/12 (\"<\" : 400 $)",
+   "blue"
+  ],
+  [
+   "Change D2 ou E2 : le total suit tout seul",
+   "green"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Total par mois ou par semaine ?\nÉcris-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

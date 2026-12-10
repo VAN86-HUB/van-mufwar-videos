@@ -1,0 +1,263 @@
+{
+ "theme": "soleil",
+ "layout": "banner",
+ "music": "likembe",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "IMPRESSION • 6H",
+ "file": "Presences_Boulangerie_Likasi.xlsx",
+ "hook": "Tu imprimes la fiche de paie… avec tes notes privées dessus ?",
+ "question": "Boulangerie à Likasi : afficher les présences sans la colonne « Remarques »",
+ "headers": [
+  "Employé",
+  "Jours",
+  "Salaire ($)",
+  "Remarques"
+ ],
+ "col_ratio": [
+  0.34,
+  0.14,
+  0.22,
+  0.3
+ ],
+ "right_cols": [
+  1,
+  2
+ ],
+ "rows": [
+  [
+   "Kabange Rose",
+   "26",
+   "260",
+   "Avance 50 $"
+  ],
+  [
+   "Mwenze Paul",
+   "24",
+   "240",
+   "2 retards"
+  ],
+  [
+   "Kyungu Aline",
+   "25",
+   "250",
+   "RAS"
+  ],
+  [
+   "Ngoy Daniel",
+   "22",
+   "220",
+   "Avance 30 $"
+  ],
+  [
+   "Mumba Chantal",
+   "26",
+   "260",
+   "Prime ?"
+  ],
+  [
+   "Banza Eric",
+   "23",
+   "230",
+   "À revoir"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne seulement A1:C7"
+  },
+  {
+   "at": 9.6,
+   "text": "2. Onglet Mise en page :",
+   "path": [
+    "Mise en page",
+    "Zone d'impression",
+    "Définir"
+   ]
+  },
+  {
+   "at": 11.8,
+   "text": "3. Vérifie l'aperçu :",
+   "keys": [
+    "Ctrl",
+    "P"
+   ]
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    1,
+    0,
+    7,
+    2
+   ],
+   "until": 12.2
+  }
+ ],
+ "paints": [
+  {
+   "at": 8.2,
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    254,
+    226,
+    226
+   ],
+   "color": [
+    185,
+    28,
+    28
+   ],
+   "stagger": 0.08
+  }
+ ],
+ "pages": [
+  {
+   "at": 4.2,
+   "until": 7.4,
+   "title": "Aperçu – AVANT : tout s'imprime",
+   "headers": [
+    "Employé",
+    "Jours",
+    "Salaire",
+    "Remarques"
+   ],
+   "col_ratio": [
+    0.34,
+    0.15,
+    0.2,
+    0.31
+   ],
+   "pages": [
+    [
+     [
+      "Kabange Rose",
+      "26",
+      "260",
+      "Avance 50 $"
+     ],
+     [
+      "Mwenze Paul",
+      "24",
+      "240",
+      "2 retards"
+     ],
+     [
+      "Kyungu Aline",
+      "25",
+      "250",
+      "RAS"
+     ],
+     [
+      "Ngoy Daniel",
+      "22",
+      "220",
+      "Avance 30 $"
+     ],
+     [
+      "Mumba Chantal",
+      "26",
+      "260",
+      "Prime ?"
+     ],
+     [
+      "Banza Eric",
+      "23",
+      "230",
+      "À revoir"
+     ]
+    ]
+   ],
+   "font": 26,
+   "row_h": 50,
+   "h": 700
+  },
+  {
+   "at": 12.3,
+   "until": 18.4,
+   "title": "Aperçu – APRÈS : la zone seulement",
+   "headers": [
+    "Employé",
+    "Jours",
+    "Salaire"
+   ],
+   "col_ratio": [
+    0.5,
+    0.22,
+    0.28
+   ],
+   "pages": [
+    [
+     [
+      "Kabange Rose",
+      "26",
+      "260"
+     ],
+     [
+      "Mwenze Paul",
+      "24",
+      "240"
+     ],
+     [
+      "Kyungu Aline",
+      "25",
+      "250"
+     ],
+     [
+      "Ngoy Daniel",
+      "22",
+      "220"
+     ],
+     [
+      "Mumba Chantal",
+      "26",
+      "260"
+     ],
+     [
+      "Banza Eric",
+      "23",
+      "230"
+     ]
+    ]
+   ],
+   "font": 26,
+   "row_h": 50,
+   "h": 700
+  }
+ ],
+ "result_caption": "Les remarques restent dans le fichier, mais ne sortent plus à l'impression !",
+ "explain": [
+  [
+   "La zone reste enregistrée dans le classeur",
+   "yellow"
+  ],
+  [
+   "Excel la marque d'un trait en pointillé",
+   "blue"
+  ],
+  [
+   "Supprimer : Zone d'impression › Annuler",
+   "green"
+  ],
+  [
+   "Une seule fois ? Ctrl+P › Imprimer la sélection",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu imprimes quoi le plus souvent ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
