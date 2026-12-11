@@ -1,0 +1,195 @@
+{
+ "theme": "terre",
+ "layout": "classic",
+ "music": "rumba",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "FORMAT DE CELLULE • 6H",
+ "file": "Membres_Mutuelle_Kolwezi.xlsx",
+ "hook": "Tu tapes 0045… et Excel affiche 45 ?",
+ "question": "Mutuelle de santé à Kolwezi : les n° de carte perdent leurs zéros",
+ "headers": [
+  "N° carte",
+  "Membre",
+  "Cotisation ($)"
+ ],
+ "col_ratio": [
+  0.26,
+  0.44,
+  0.3
+ ],
+ "right_cols": [
+  0,
+  2
+ ],
+ "rows": [
+  [
+   "45",
+   "Kabwe Josué",
+   "10"
+  ],
+  [
+   "7",
+   "Mwamba Esther",
+   "10"
+  ],
+  [
+   "312",
+   "Kasongo Jules",
+   "15"
+  ],
+  [
+   "1208",
+   "Ilunga Sarah",
+   "10"
+  ],
+  [
+   "86",
+   "Mutombo Dieu-Merci",
+   "15"
+  ],
+  [
+   "530",
+   "Kalenga Ruth",
+   "10"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne les numéros A2:A7"
+  },
+  {
+   "at": 9.4,
+   "text": "2. Ouvre Format de cellule :",
+   "keys": [
+    "Ctrl",
+    "1"
+   ]
+  },
+  {
+   "at": 11.4,
+   "text": "3. Nombre › Personnalisée :",
+   "path": [
+    "Personnalisée",
+    "Type : 0000"
+   ]
+  },
+  {
+   "at": 14.0,
+   "text": "4. OK : les zéros reviennent !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    0,
+    7,
+    0
+   ],
+   "until": 16.5
+  }
+ ],
+ "alerts": [
+  {
+   "at": 12.0,
+   "until": 13.9,
+   "title": "Format de cellule",
+   "message": "Personnalisée › Type :  0000\nAperçu : 0045",
+   "buttons": [
+    "OK",
+    "Annuler"
+   ],
+   "icon": "none"
+  }
+ ],
+ "fills": [
+  {
+   "at": 14.0,
+   "cells": [
+    [
+     2,
+     0,
+     "0045"
+    ],
+    [
+     3,
+     0,
+     "0007"
+    ],
+    [
+     4,
+     0,
+     "0312"
+    ],
+    [
+     5,
+     0,
+     "1208"
+    ],
+    [
+     6,
+     0,
+     "0086"
+    ],
+    [
+     7,
+     0,
+     "0530"
+    ]
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "paints": [
+  {
+   "at": 14.0,
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "cols": [
+    0
+   ],
+   "fill": [
+    255,
+    236,
+    200
+   ],
+   "color": [
+    140,
+    60,
+    0
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "result_caption": "Toutes les cartes sur 4 chiffres, et ça reste des nombres !",
+ "explain": [
+  [
+   "0000 = toujours au moins 4 chiffres",
+   "yellow"
+  ],
+  [
+   "Le tri et les calculs marchent toujours",
+   "blue"
+  ],
+  [
+   "Avec préfixe : \"MUT-\"0000 donne MUT-0045",
+   "green"
+  ],
+  [
+   "Évite '0045 : ça devient du texte",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Codes clients, matricules, cartes… ?\nDis-nous en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
