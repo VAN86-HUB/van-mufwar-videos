@@ -1,0 +1,263 @@
+{
+ "theme": "epure",
+ "layout": "banner",
+ "music": "marimba",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "MISE EN FORME • 6H",
+ "file": "Stock_Cosmetiques_Boende.xlsx",
+ "hook": "Ton stock se vide… et tu le découvres trop tard ?",
+ "question": "Boutique de cosmétiques à Boende : un feu tricolore sur chaque produit",
+ "headers": [
+  "Produit",
+  "Stock",
+  "Prix (FC)"
+ ],
+ "col_ratio": [
+  0.44,
+  0.24,
+  0.32
+ ],
+ "right_cols": [
+  1,
+  2
+ ],
+ "rows": [
+  [
+   "Lotion karité",
+   "24",
+   "3 500"
+  ],
+  [
+   "Savon noir",
+   "6",
+   "1 500"
+  ],
+  [
+   "Gel douche",
+   "15",
+   "6 000"
+  ],
+  [
+   "Huile de coco",
+   "3",
+   "4 000"
+  ],
+  [
+   "Déodorant",
+   "9",
+   "5 000"
+  ],
+  [
+   "Mèches",
+   "18",
+   "12 000"
+  ],
+  [
+   "Vernis",
+   "4",
+   "2 500"
+  ],
+  [
+   "Dentifrice",
+   "31",
+   "3 000"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne les stocks B2:B9"
+  },
+  {
+   "at": 9.2,
+   "text": "2. Mise en forme conditionnelle :",
+   "path": [
+    "Accueil",
+    "Mise en forme conditionnelle",
+    "Jeux d'icônes",
+    "3 feux"
+   ]
+  },
+  {
+   "at": 11.8,
+   "text": "3. Chaque produit reçoit son feu"
+  },
+  {
+   "at": 13.6,
+   "text": "4. Rouge = à commander tout de suite !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    1,
+    9,
+    1
+   ],
+   "until": 13.6
+  }
+ ],
+ "fills": [
+  {
+   "at": 11.8,
+   "cells": [
+    [
+     2,
+     1,
+     "● 24"
+    ],
+    [
+     3,
+     1,
+     "● 6"
+    ],
+    [
+     4,
+     1,
+     "● 15"
+    ],
+    [
+     5,
+     1,
+     "● 3"
+    ],
+    [
+     6,
+     1,
+     "● 9"
+    ],
+    [
+     7,
+     1,
+     "● 18"
+    ],
+    [
+     8,
+     1,
+     "● 4"
+    ],
+    [
+     9,
+     1,
+     "● 31"
+    ]
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "paints": [
+  {
+   "at": 11.8,
+   "rows": [
+    2,
+    9
+   ],
+   "cols": [
+    1
+   ],
+   "fill": [
+    226,
+    245,
+    234
+   ],
+   "color": [
+    0,
+    130,
+    60
+   ],
+   "stagger": 0.12
+  },
+  {
+   "at": 11.8,
+   "rows": [
+    4,
+    7
+   ],
+   "cols": [
+    1
+   ],
+   "fill": [
+    255,
+    243,
+    214
+   ],
+   "color": [
+    200,
+    120,
+    0
+   ],
+   "stagger": 0.12
+  },
+  {
+   "at": 11.8,
+   "rows": [
+    3,
+    5,
+    6,
+    8
+   ],
+   "cols": [
+    1
+   ],
+   "fill": [
+    255,
+    226,
+    226
+   ],
+   "color": [
+    190,
+    0,
+    0
+   ],
+   "stagger": 0.12
+  },
+  {
+   "at": 13.8,
+   "rows": [
+    3,
+    5,
+    6,
+    8
+   ],
+   "cols": [
+    0
+   ],
+   "fill": [
+    255,
+    226,
+    226
+   ],
+   "color": [
+    190,
+    0,
+    0
+   ],
+   "stagger": 0.2
+  }
+ ],
+ "result_caption": "4 produits à recommander : savon noir, huile de coco, déodorant, vernis !",
+ "explain": [
+  [
+   "Vert = tiers du haut, rouge = tiers du bas",
+   "yellow"
+  ],
+  [
+   "Gérer les règles › Modifier : rouge sous 10",
+   "blue"
+  ],
+  [
+   "Un stock change ? Le feu change tout seul",
+   "green"
+  ],
+  [
+   "Aussi : flèches, étoiles, drapeaux",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu suis ton stock comment ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
