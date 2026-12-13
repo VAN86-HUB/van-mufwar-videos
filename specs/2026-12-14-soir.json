@@ -1,0 +1,211 @@
+{
+ "theme": "papier",
+ "layout": "laptop",
+ "music": "likembe",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "LOGIQUE • 18H",
+ "file": "Absences_Clinique_Bukavu.xlsx",
+ "hook": "Encore 4 SI imbriqués pour traduire un code ? Stop.",
+ "question": "Clinique à Bukavu : que veut dire chaque code d'absence ?",
+ "headers": [
+  "Agent",
+  "Code",
+  "Motif"
+ ],
+ "col_ratio": [
+  0.36,
+  0.22,
+  0.42
+ ],
+ "right_cols": [],
+ "rows": [
+  [
+   "Mwamba",
+   "M",
+   ""
+  ],
+  [
+   "Furaha",
+   "C",
+   ""
+  ],
+  [
+   "Bahati",
+   "R",
+   ""
+  ],
+  [
+   "Amani",
+   "M",
+   ""
+  ],
+  [
+   "Zawadi",
+   "X",
+   ""
+  ],
+  [
+   "Neema",
+   "C",
+   ""
+  ],
+  [
+   "Byamungu",
+   "R",
+   ""
+  ],
+  [
+   "Kahindo",
+   "",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En C2 : la valeur, puis les paires code ; motif",
+   "fx": "=SI.MULTIPLE(B2;\"M\";\"Maladie\";\"C\";\"Congé\";\"R\";\"Retard\";\"Absent\")",
+   "fx_dur": 2.4
+  },
+  {
+   "at": 10.2,
+   "text": "2. Le dernier argument seul = « sinon »",
+   "keys": [
+    "Entrée"
+   ]
+  },
+  {
+   "at": 11.9,
+   "text": "3. Double-clic sur la poignée de recopie"
+  },
+  {
+   "at": 13.6,
+   "text": "Code inconnu ou vide → « Absent »"
+  }
+ ],
+ "fx_after": [
+  9.9,
+  "=SI.MULTIPLE(B2;\"M\";\"Maladie\";\"C\";\"Congé\";\"R\";\"Retard\";\"Absent\")"
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    2
+   ],
+   "until": 11.9
+  },
+  {
+   "at": 11.9,
+   "range": [
+    2,
+    2,
+    9,
+    2
+   ],
+   "until": 13.6
+  }
+ ],
+ "fills": [
+  {
+   "at": 10.6,
+   "cells": [
+    [
+     2,
+     2,
+     "Maladie"
+    ]
+   ]
+  },
+  {
+   "at": 12.3,
+   "cells": [
+    [
+     3,
+     2,
+     "Congé"
+    ],
+    [
+     4,
+     2,
+     "Retard"
+    ],
+    [
+     5,
+     2,
+     "Maladie"
+    ],
+    [
+     6,
+     2,
+     "Absent"
+    ],
+    [
+     7,
+     2,
+     "Congé"
+    ],
+    [
+     8,
+     2,
+     "Retard"
+    ],
+    [
+     9,
+     2,
+     "Absent"
+    ]
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.9,
+   "rows": [
+    6,
+    9
+   ],
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "fill": [
+    255,
+    215,
+    215
+   ],
+   "color": [
+    170,
+    30,
+    30
+   ],
+   "stagger": 0.25
+  }
+ ],
+ "result_caption": "Une formule, 8 motifs traduits, 2 absences à justifier !",
+ "explain": [
+  [
+   "B2, puis cas ; résultat… et le sinon",
+   "yellow"
+  ],
+  [
+   "B2 n'est écrite qu'une fois",
+   "blue"
+  ],
+  [
+   "Sans le sinon : #N/A",
+   "green"
+  ],
+  [
+   "Dispo sur Excel 2019, 2021 et 365",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quelle formule veux-tu demain ?\nÉcris-la en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

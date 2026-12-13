@@ -1,0 +1,154 @@
+{
+ "theme": "violet",
+ "layout": "classic",
+ "music": "percussions",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "GRAPHIQUE • 6H",
+ "file": "Bidons_Kiosque_MbanzaNgungu.xlsx",
+ "hook": "Ton graphique est tout bleu… et personne ne voit l'essentiel ?",
+ "question": "Kiosque à eau à Mbanza-Ngungu : quel jour vend le plus de bidons ?",
+ "headers": [
+  "Jour",
+  "Bidons vendus"
+ ],
+ "col_ratio": [
+  0.5,
+  0.5
+ ],
+ "right_cols": [
+  1
+ ],
+ "rows": [
+  [
+   "Lundi",
+   "140"
+  ],
+  [
+   "Mardi",
+   "165"
+  ],
+  [
+   "Mercredi",
+   "150"
+  ],
+  [
+   "Jeudi",
+   "180"
+  ],
+  [
+   "Vendredi",
+   "210"
+  ],
+  [
+   "Samedi",
+   "265"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Clique une fois sur une barre : toutes sont sélectionnées"
+  },
+  {
+   "at": 9.9,
+   "text": "2. Clique encore sur la barre du samedi : elle seule"
+  },
+  {
+   "at": 11.9,
+   "text": "3. Clic droit › Remplissage › Orange",
+   "path": [
+    "Clic droit",
+    "Remplissage",
+    "Orange"
+   ]
+  },
+  {
+   "at": 13.6,
+   "text": "Samedi : 265 bidons, impossible à rater !"
+  }
+ ],
+ "charts": [
+  {
+   "at": 4.6,
+   "title": "Bidons vendus par jour",
+   "labels": [
+    "Lun",
+    "Mar",
+    "Mer",
+    "Jeu",
+    "Ven",
+    "Sam"
+   ],
+   "values": [
+    140,
+    165,
+    150,
+    180,
+    210,
+    265
+   ],
+   "max": 300,
+   "highlight": 5,
+   "highlight_at": 12.9,
+   "color": [
+    68,
+    114,
+    196
+   ],
+   "hl_color": [
+    237,
+    125,
+    49
+   ],
+   "select_all": [
+    7.9,
+    9.9
+   ],
+   "select_one": [
+    10.2,
+    12.9
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.6,
+   "rows": [
+    7
+   ],
+   "fill": [
+    255,
+    224,
+    200
+   ],
+   "color": [
+    160,
+    70,
+    10
+   ]
+  }
+ ],
+ "result_caption": "Une seule barre en couleur : le message passe en 1 seconde !",
+ "explain": [
+  [
+   "1er clic = toute la série, 2e clic = une seule barre",
+   "yellow"
+  ],
+  [
+   "Astuce pro : mets les autres barres en gris",
+   "blue"
+  ],
+  [
+   "Ça marche aussi en courbe ou en secteurs",
+   "green"
+  ],
+  [
+   "Pas de double-clic : 2 clics lents !",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu fais quel graphique au boulot ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

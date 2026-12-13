@@ -16,10 +16,13 @@ Deux modes :
      "paints": [{"at": 14.0, "rows": [3, 5], "cols": [0,1,2] (défaut : toutes), "fill": [r,g,b], "color": [r,g,b], "stagger": 0.2}]
      "charts": [{"at": 10, "labels": [..], "values": [..], "title": "..", "highlight": 5, "highlight_at": 12}]
        (graphique en colonnes qui apparaît sous la fenêtre, ou dans "box": [x0,y0,x1,y1])
+       ("color"/"hl_color" : couleurs des barres ; "select_all"/"select_one": [début, fin] = poignées de sélection)
      "alerts": [{"at": 13, "until": 15, "message": "..", "title": "Microsoft Excel", "buttons": ["Réessayer","Annuler"]}]
        (boîte d'erreur Excel par-dessus la grille)
      "charts": [{"at": 10, "labels": [..], "values": [..], "title": "..", "highlight": 5, "highlight_at": 12}]
        (graphique en colonnes qui apparaît sous la fenêtre, ou dans "box": [x0,y0,x1,y1])
+       ("color"/"hl_color" : couleurs des barres ; "select_all"/"select_one": [début, fin] = poignées de sélection)
+     "fx_after": [t, "=formule"]  (facultatif : la barre fx garde la formule tapée à partir de t)
      "alerts": [{"at": 13, "until": 15, "message": "..", "buttons": ["Réessayer","Annuler"], "icon": "error"|"info"|"none"}]
        (boîte de dialogue Excel ; "icon": "none" pour une boîte sans icône, ex. Rechercher et remplacer)
      "dropdowns": [{"at": 12.6, "until": 14.0, "cell": [2, 2], "items": ["A","B"], "pick": 0, "arrow_from": 12.0, "arrow_rows": [2,3]}]
@@ -678,6 +681,8 @@ def main(spec_path, out_path):
                 for sl in selects:
                     if t >= sl["at"] and "cell" in sl: sel = sl["cell"]
                 if sel and sel[0] >= 2: typed = cell_value(sel[0], sel[1], t)[0]
+                fa = s.get("fx_after")  # [t, "=formule"] : la barre fx garde la formule après la saisie
+                if fa and t >= fa[0]: typed = fa[1]
         d.text((wx + 85, fy + 16 + (34 - fsz) // 2), typed + cursor, font=ffx, fill=TH["fx_txt"])
         filt_on = active_filter(t) is not None
         for r in row_order(t):
@@ -805,6 +810,10 @@ def main(spec_path, out_path):
                     col = tuple(ch.get("color", (68, 114, 196)))
                     if hi == k and t >= hi_at: col = tuple(ch.get("hl_color", TH["sel"]))
                     if g > 0: d.rectangle([cx - bw / 2, top, cx + bw / 2, py1], fill=rgba(col, a))
+                    sa, so = ch.get("select_all"), ch.get("select_one")  # poignées de sélection de barre(s) : [début, fin]
+                    if g > 0 and ((sa and sa[0] <= t < sa[1]) or (so and k == hi and so[0] <= t < so[1])):
+                        for qx, qy in ((cx - bw / 2, top), (cx + bw / 2, top), (cx - bw / 2, py1), (cx + bw / 2, py1)):
+                            d.rectangle([qx - 6, qy - 6, qx + 6, qy + 6], fill=(255, 255, 255), outline=(40, 40, 40), width=2)
                     d.text((cx - d.textlength(lb, font=fl) / 2, py1 + 10), lb, font=fl, fill=rgba((80, 80, 80), a))
                     if g >= 0.99 and ch.get("data_labels", True):
                         vl = f"{v:,}".replace(",", " "); fv = font(22, True)
