@@ -1,0 +1,180 @@
+{
+ "theme": "lagon",
+ "layout": "banner",
+ "music": "rumba",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "VALIDATION • 6H",
+ "file": "Pesee_Cafe_Butembo.xlsx",
+ "hook": "Tu relis 500 lignes pour trouver UNE faute de frappe ?",
+ "question": "Coopérative de café à Butembo : quels sacs ont un poids impossible ?",
+ "headers": [
+  "Producteur",
+  "Localité",
+  "Poids (kg)"
+ ],
+ "col_ratio": [
+  0.36,
+  0.36,
+  0.28
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Kambale",
+   "Musienene",
+   "60"
+  ],
+  [
+   "Kavira",
+   "Lubero",
+   "62"
+  ],
+  [
+   "Paluku",
+   "Kyondo",
+   "6"
+  ],
+  [
+   "Masika",
+   "Vuhovi",
+   "58"
+  ],
+  [
+   "Muhindo",
+   "Kirumba",
+   "650"
+  ],
+  [
+   "Kasereka",
+   "Musienene",
+   "61"
+  ],
+  [
+   "Vahwere",
+   "Lubero",
+   "75"
+  ],
+  [
+   "Mumbere",
+   "Kyondo",
+   "59"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne la colonne des poids"
+  },
+  {
+   "at": 9.0,
+   "text": "2. Règle : nombre entier entre 50 et 70",
+   "path": [
+    "Données",
+    "Validation des données"
+   ]
+  },
+  {
+   "at": 11.0,
+   "text": "3. Puis, dans la même flèche :",
+   "path": [
+    "Validation",
+    "Entourer les données non valides"
+   ]
+  },
+  {
+   "at": 13.6,
+   "text": "Les erreurs sont entourées en rouge !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    2,
+    9,
+    2
+   ],
+   "until": 12.3
+  }
+ ],
+ "circles": [
+  {
+   "at": 12.4,
+   "cells": [
+    [
+     4,
+     2,
+     19.6
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     8,
+     2
+    ]
+   ],
+   "stagger": 0.3
+  }
+ ],
+ "fills": [
+  {
+   "at": 19.6,
+   "cells": [
+    [
+     4,
+     2,
+     "60"
+    ]
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 19.6,
+   "rows": [
+    4
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    204,
+    245,
+    240
+   ],
+   "color": [
+    0,
+    100,
+    110
+   ]
+  }
+ ],
+ "result_caption": "6, 650 et 75 kg : 3 fautes de frappe trouvées sans rien relire !",
+ "explain": [
+  [
+   "La règle bloque les nouvelles saisies ; ce bouton contrôle les anciennes",
+   "yellow"
+  ],
+  [
+   "Corrige 6 → 60 : le cercle disparaît tout seul",
+   "blue"
+  ],
+  [
+   "Validation › Effacer les cercles pour les retirer",
+   "green"
+  ],
+  [
+   "Parfait avant d'envoyer ton rapport !",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quelle erreur de saisie te fatigue le plus ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

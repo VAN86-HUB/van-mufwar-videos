@@ -41,6 +41,10 @@ Deux modes :
      "sparks": [{"at": 11.8, "col": 6, "rows": [2,..], "src": [1,2,3,4,5], "color": [r,g,b], "stagger": 0.15,
                  "high_at": 14.0, "high_color": [r,g,b], "low_at": (facultatif), "low_color": [r,g,b]}]
        (graphiques sparkline « Courbes » dessinés dans la cellule, à partir des valeurs des colonnes src de la même ligne)
+     "circles": [{"at": 12.4, "cells": [[4, 2, fin (facultatif)], [6, 2]], "stagger": 0.3}]
+       (cercles rouges « Entourer les données non valides » ; 3e valeur = instant où le cercle disparaît)
+     "slicers": [{"at": 10.6, "title": "Mois", "items": ["Oct","Nov","Déc"], "pick": [2], "pick_at": 13.2, "box": [x0,y0,x1,y1]}]
+       (segment de TCD ; à pick_at seuls les boutons de pick restent actifs — combiner avec un 2e pivot "no_slide": true)
 """
 import json, math, os, subprocess, sys, wave
 import numpy as np
@@ -761,6 +765,33 @@ def main(spec_path, out_path):
                     td.rectangle([x0, y0, x1, y1], fill=rgba(TH["sel"], 0.16))
                 d.rectangle([x0 - 2, y0 - 2, x1 + 2, y1 + 2], outline=TH["sel"], width=5)
                 d.rectangle([x1 - 7, y1 - 7, x1 + 7, y1 + 7], fill=TH["sel"])
+            for cg in s.get("circles", []):  # cercles rouges « Entourer les données non valides »
+                for k, ce in enumerate(cg["cells"]):
+                    rr, cc = ce[0], ce[1]; t0 = cg["at"] + k * cg.get("stagger", 0.25)
+                    t1 = ce[2] if len(ce) > 2 else cg.get("until", 1e9)
+                    if not (t0 <= t < t1): continue
+                    a = ease((t - t0) / 0.35); x0, y0, x1, y1 = cell_xy(cc, rr)
+                    mx, my = (x1 - x0) * 0.06 + 8 * (1 - a) * 4, 8 + 30 * (1 - a)
+                    col = tuple(cg.get("color", (230, 20, 20)))
+                    d.ellipse([x0 - mx, y0 - my + 4, x1 + mx, y1 + my - 4], outline=rgba(col, a), width=5)
+            for sc_ in s.get("slicers", []):  # segment de TCD : boutons de filtre ; "pick_at" ne garde que "pick"
+                if not (sc_["at"] <= t < sc_.get("until", 1e9)): continue
+                a = ease((t - sc_["at"]) / 0.4); bx0, by0, bx1, by1 = sc_["box"]; oy = int((1 - a) * 60); by0 += oy; by1 += oy
+                d.rounded_rectangle([bx0 + 8, by0 + 12, bx1 + 8, by1 + 12], 12, fill=rgba((0, 0, 0), 0.3 * a))
+                d.rounded_rectangle([bx0, by0, bx1, by1], 12, fill=rgba((255, 255, 255), a), outline=rgba(TH["sel"], a), width=4)
+                d.text((bx0 + 22, by0 + 14), sc_.get("title", "Segment"), font=font(30, True), fill=rgba((40, 40, 40), a))
+                picked = t >= sc_.get("pick_at", 1e9); its = sc_["items"]; pk = sc_.get("pick", [])
+                fx0, fy0 = bx1 - 60, by0 + 14  # icône « effacer le filtre »
+                d.polygon([(fx0, fy0 + 4), (fx0 + 30, fy0 + 4), (fx0 + 19, fy0 + 18), (fx0 + 19, fy0 + 32), (fx0 + 11, fy0 + 28), (fx0 + 11, fy0 + 18)],
+                          fill=rgba((0, 102, 204) if picked else (170, 170, 170), a))
+                gap = 16; iw = (bx1 - bx0 - 44 - gap * (len(its) - 1)) / len(its); iy0, iy1 = by0 + 66, by1 - 18
+                on_c, off_c = tuple(sc_.get("on", (189, 215, 238))), (242, 242, 242)
+                for k, it in enumerate(its):
+                    ix0 = bx0 + 22 + k * (iw + gap); on = (not picked) or (k in pk)
+                    if picked and k in pk and t - sc_["pick_at"] < 0.5:  # clic
+                        pp = (t - sc_["pick_at"]) / 0.5; d.ellipse([ix0 + iw / 2 - 40 * pp - 10, (iy0 + iy1) / 2 - 40 * pp - 10, ix0 + iw / 2 + 40 * pp + 10, (iy0 + iy1) / 2 + 40 * pp + 10], outline=rgba(TH["sel"], a * (1 - pp)), width=4)
+                    d.rounded_rectangle([ix0, iy0, ix0 + iw, iy1], 8, fill=rgba(on_c if on else off_c, a), outline=rgba((120, 150, 190) if on else (205, 205, 205), a), width=2)
+                    fi_ = font(30, True); d.text((ix0 + (iw - d.textlength(it, font=fi_)) / 2, (iy0 + iy1) / 2 - 18), it, font=fi_, fill=rgba((30, 30, 30) if on else (160, 160, 160), a))
             for dd in s.get("dropdowns", []):  # liste déroulante ouverte sous une cellule
                 if dd.get("arrow_from") is not None and t >= dd["arrow_from"]:
                     for rr in dd.get("arrow_rows", [dd["cell"][0]]):
@@ -823,6 +854,7 @@ def main(spec_path, out_path):
                 a = ease((t - pv["at"]) / 0.4); prow = pv["rows"]; ph_ = 62
                 bx0, bx1 = pv.get("x", [wx + 24, wx + ww - 24])
                 bh_ = 66 + 56 + ph_ * (len(prow) + 1) + 24
+                if pv.get("no_slide"): a = 1.0  # mise à jour en place (ex. après un clic de segment)
                 by0 = pv.get("y", grid_top + 20) + int((1 - a) * 80); by1 = by0 + bh_
                 d.rounded_rectangle([bx0 + 10, by0 + 16, bx1 + 10, by1 + 16], 16, fill=rgba((0, 0, 0), 0.35 * a))
                 d.rounded_rectangle([bx0, by0, bx1, by1], 16, fill=rgba((255, 255, 255), a), outline=rgba(TH["sel"], a), width=4)

@@ -1,0 +1,207 @@
+{
+ "theme": "neon",
+ "layout": "card",
+ "music": "electro",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "TCD • 18H",
+ "file": "Pagnes_Kisangani.xlsx",
+ "hook": "Ton chef veut juste décembre… et tu refais tout le TCD ?",
+ "question": "Boutique de pagnes à Kisangani : ventes de 3 vendeuses sur 3 mois",
+ "headers": [
+  "Vendeuse",
+  "Mois",
+  "Montant ($)"
+ ],
+ "col_ratio": [
+  0.38,
+  0.28,
+  0.34
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Amani",
+   "Oct",
+   "120"
+  ],
+  [
+   "Bahati",
+   "Oct",
+   "90"
+  ],
+  [
+   "Neema",
+   "Oct",
+   "150"
+  ],
+  [
+   "Amani",
+   "Nov",
+   "140"
+  ],
+  [
+   "Bahati",
+   "Nov",
+   "110"
+  ],
+  [
+   "Neema",
+   "Nov",
+   "95"
+  ],
+  [
+   "Amani",
+   "Déc",
+   "210"
+  ],
+  [
+   "Bahati",
+   "Déc",
+   "180"
+  ],
+  [
+   "Neema",
+   "Déc",
+   "165"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Ton TCD : total par vendeuse, tous mois confondus"
+  },
+  {
+   "at": 9.4,
+   "text": "2. Insère un segment : coche « Mois »",
+   "path": [
+    "Analyse du TCD",
+    "Insérer un segment",
+    "Mois"
+   ]
+  },
+  {
+   "at": 12.4,
+   "text": "3. Clique sur « Déc »"
+  },
+  {
+   "at": 14.0,
+   "text": "Le TCD n'affiche plus que décembre !"
+  }
+ ],
+ "pivots": [
+  {
+   "at": 7.5,
+   "until": 13.2,
+   "caption": "Somme de Montant – tous les mois",
+   "headers": [
+    "Étiquettes de lignes",
+    "Somme de Montant"
+   ],
+   "rows": [
+    [
+     "Amani",
+     "470"
+    ],
+    [
+     "Bahati",
+     "380"
+    ],
+    [
+     "Neema",
+     "410"
+    ],
+    [
+     "Total général",
+     "1 260"
+    ]
+   ],
+   "col_ratio": [
+    0.55,
+    0.45
+   ],
+   "first": 0.5,
+   "stagger": 0.3
+  },
+  {
+   "at": 13.2,
+   "no_slide": true,
+   "caption": "Somme de Montant – Mois : Déc",
+   "headers": [
+    "Étiquettes de lignes",
+    "Somme de Montant"
+   ],
+   "rows": [
+    [
+     "Amani",
+     "210"
+    ],
+    [
+     "Bahati",
+     "180"
+    ],
+    [
+     "Neema",
+     "165"
+    ],
+    [
+     "Total général",
+     "555"
+    ]
+   ],
+   "col_ratio": [
+    0.55,
+    0.45
+   ],
+   "first": 0.05,
+   "stagger": 0.12,
+   "highlight": 0,
+   "highlight_at": 15.5
+  }
+ ],
+ "slicers": [
+  {
+   "at": 10.6,
+   "title": "Mois",
+   "items": [
+    "Oct",
+    "Nov",
+    "Déc"
+   ],
+   "pick": [
+    2
+   ],
+   "pick_at": 13.2,
+   "box": [
+    94,
+    1250,
+    986,
+    1430
+   ]
+  }
+ ],
+ "result_caption": "Décembre : 555 $ au total, et Amani en tête avec 210 $ !",
+ "explain": [
+  [
+   "Un clic = un filtre, sans toucher au TCD",
+   "yellow"
+  ],
+  [
+   "Ctrl+clic : plusieurs mois à la fois",
+   "blue"
+  ],
+  [
+   "L'entonnoir en haut à droite efface le filtre",
+   "green"
+  ],
+  [
+   "Un segment peut piloter plusieurs TCD",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu veux filtrer quoi dans ton TCD ?\nÉcris-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}
