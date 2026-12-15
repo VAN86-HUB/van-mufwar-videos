@@ -1,0 +1,268 @@
+{
+ "theme": "soleil",
+ "layout": "classic",
+ "music": "marimba",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "RACCOURCI • 6H",
+ "file": "Paie_Ferme_Gemena.xlsx",
+ "hook": "Tu as oublié quelqu'un au milieu de ta liste ?",
+ "question": "Ferme à Gemena : Kamba manque entre Gbiamo et Kpwanga",
+ "headers": [
+  "Agent",
+  "Poste",
+  "Salaire (FC)"
+ ],
+ "col_ratio": [
+  0.34,
+  0.34,
+  0.32
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Bokungu",
+   "Gardien",
+   "180 000"
+  ],
+  [
+   "Dengo",
+   "Chauffeur",
+   "250 000"
+  ],
+  [
+   "Gbiamo",
+   "Ouvrier",
+   "150 000"
+  ],
+  [
+   "Kpwanga",
+   "Ouvrier",
+   "150 000"
+  ],
+  [
+   "Mbolo",
+   "Comptable",
+   "300 000"
+  ],
+  [
+   "Ngbanda",
+   "Vacher",
+   "160 000"
+  ],
+  [
+   "Yakoma",
+   "Ouvrier",
+   "150 000"
+  ],
+  [
+   "",
+   "",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Clique sur Kpwanga, puis sélectionne la ligne :",
+   "keys": [
+    "Maj",
+    "Espace"
+   ]
+  },
+  {
+   "at": 9.8,
+   "text": "2. Insère une ligne vide au-dessus :",
+   "keys": [
+    "Ctrl",
+    "+"
+   ]
+  },
+  {
+   "at": 12.0,
+   "text": "3. Tape le nouvel agent"
+  },
+  {
+   "at": 13.8,
+   "text": "Rien à recopier, l'ordre est gardé !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    5,
+    0
+   ],
+   "until": 8.6
+  },
+  {
+   "at": 8.6,
+   "range": [
+    5,
+    0,
+    5,
+    2
+   ],
+   "until": 12.0
+  },
+  {
+   "at": 12.0,
+   "cell": [
+    5,
+    0
+   ],
+   "until": 13.8
+  }
+ ],
+ "fills": [
+  {
+   "at": 10.6,
+   "cells": [
+    [
+     5,
+     0,
+     ""
+    ],
+    [
+     5,
+     1,
+     ""
+    ],
+    [
+     5,
+     2,
+     ""
+    ],
+    [
+     6,
+     0,
+     "Kpwanga"
+    ],
+    [
+     6,
+     1,
+     "Ouvrier"
+    ],
+    [
+     6,
+     2,
+     "150 000"
+    ],
+    [
+     7,
+     0,
+     "Mbolo"
+    ],
+    [
+     7,
+     1,
+     "Comptable"
+    ],
+    [
+     7,
+     2,
+     "300 000"
+    ],
+    [
+     8,
+     0,
+     "Ngbanda"
+    ],
+    [
+     8,
+     1,
+     "Vacher"
+    ],
+    [
+     8,
+     2,
+     "160 000"
+    ],
+    [
+     9,
+     0,
+     "Yakoma"
+    ],
+    [
+     9,
+     1,
+     "Ouvrier"
+    ],
+    [
+     9,
+     2,
+     "150 000"
+    ]
+   ]
+  },
+  {
+   "at": 12.3,
+   "cells": [
+    [
+     5,
+     0,
+     "Kamba"
+    ],
+    [
+     5,
+     1,
+     "Tractoriste"
+    ],
+    [
+     5,
+     2,
+     "220 000"
+    ]
+   ],
+   "stagger": 0.35
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.8,
+   "rows": [
+    5
+   ],
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "fill": [
+    255,
+    224,
+    178
+   ],
+   "color": [
+    150,
+    60,
+    0
+   ]
+  }
+ ],
+ "result_caption": "Kamba est à sa place, entre Gbiamo et Kpwanga !",
+ "explain": [
+  [
+   "Maj+Espace = toute la ligne",
+   "yellow"
+  ],
+  [
+   "Sans pavé numérique : Ctrl+Maj+=",
+   "blue"
+  ],
+  [
+   "Ctrl+- (moins) = supprimer la ligne",
+   "green"
+  ],
+  [
+   "Ta SOMME du dessous s'agrandit seule",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quel raccourci utilises-tu le plus ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

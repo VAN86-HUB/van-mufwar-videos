@@ -1,0 +1,201 @@
+{
+ "theme": "ardoise",
+ "layout": "laptop",
+ "music": "lofi",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "TEXTE • 18H",
+ "file": "Formation_Kalemie.xlsx",
+ "hook": "Défi : compter les éléments d'UNE cellule… sans compter à la main",
+ "question": "Centre de formation à Kalemie : combien de modules par apprenant ?",
+ "headers": [
+  "Apprenant",
+  "Modules choisis",
+  "Nb"
+ ],
+ "col_ratio": [
+  0.3,
+  0.55,
+  0.15
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Kalunga Rose",
+   "Word, Excel",
+   ""
+  ],
+  [
+   "Mwenze Éric",
+   "Excel",
+   ""
+  ],
+  [
+   "Kyungu Ange",
+   "Word, Excel, Web",
+   ""
+  ],
+  [
+   "Banza Jules",
+   "Excel, PPT",
+   ""
+  ],
+  [
+   "Ilunga Marie",
+   "Word, Excel, PPT, Web",
+   ""
+  ],
+  [
+   "Mpanga Ruth",
+   "Web",
+   ""
+  ],
+  [
+   "Kasongo Dan",
+   "Excel, Web, PPT",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Longueur du texte − longueur sans les virgules",
+   "fx": "=NBCAR(B2)-NBCAR(SUBSTITUE(B2;\",\";\"\"))+1",
+   "fx_dur": 2.6
+  },
+  {
+   "at": 10.4,
+   "text": "2. Nb de virgules + 1 = nb de modules",
+   "keys": [
+    "Entrée"
+   ]
+  },
+  {
+   "at": 12.0,
+   "text": "3. Double-clic sur la poignée de recopie"
+  },
+  {
+   "at": 13.6,
+   "text": "Chaque liste est comptée !"
+  }
+ ],
+ "fx_after": [
+  10.1,
+  "=NBCAR(B2)-NBCAR(SUBSTITUE(B2;\",\";\"\"))+1"
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    2
+   ],
+   "until": 12.0
+  },
+  {
+   "at": 12.0,
+   "range": [
+    2,
+    2,
+    8,
+    2
+   ],
+   "until": 13.6
+  }
+ ],
+ "fills": [
+  {
+   "at": 10.8,
+   "cells": [
+    [
+     2,
+     2,
+     "2"
+    ]
+   ]
+  },
+  {
+   "at": 12.4,
+   "cells": [
+    [
+     3,
+     2,
+     "1"
+    ],
+    [
+     4,
+     2,
+     "3"
+    ],
+    [
+     5,
+     2,
+     "2"
+    ],
+    [
+     6,
+     2,
+     "4"
+    ],
+    [
+     7,
+     2,
+     "1"
+    ],
+    [
+     8,
+     2,
+     "3"
+    ]
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.9,
+   "rows": [
+    6
+   ],
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "fill": [
+    255,
+    243,
+    176
+   ],
+   "color": [
+    110,
+    80,
+    0
+   ]
+  }
+ ],
+ "result_caption": "16 modules en tout : 16 × 15 $ = 240 $ à encaisser !",
+ "explain": [
+  [
+   "NBCAR = nombre de caractères",
+   "yellow"
+  ],
+  [
+   "SUBSTITUE enlève les virgules",
+   "blue"
+  ],
+  [
+   "Cellule vide ? =SI(B2=\"\";0;…)",
+   "green"
+  ],
+  [
+   "Marche aussi avec « ; » ou « / »",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu veux compter quoi dans tes cellules ?\nÉcris-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}
