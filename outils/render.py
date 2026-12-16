@@ -30,6 +30,7 @@ Deux modes :
         "x": [x0, x1] élargit la liste ; "funnel_from": t remplace la flèche par un entonnoir de filtre)
      "filters": [{"at": 13.4, "keep": [3, 6, 8], "until": (facultatif)}]
        (filtre automatique : seules les lignes Excel de keep restent visibles, numéros de ligne en bleu)
+       ("renumber": true = lignes supprimées (Ctrl+-) : les lignes restantes remontent et sont renumérotées, pas de bleu)
      "pivots": [{"at": 10, "caption": "Nombre de Élève", "headers": [..], "rows": [[..], .., [total]], "col_ratio": [..],
                  "first": 0.5, "stagger": 0.35, "highlight": 0, "highlight_at": 15.5, "y": .., "x": [x0, x1]}]
        (tableau croisé dynamique dans un panneau « Feuil2 » par-dessus la grille ; dernière ligne = Total général)
@@ -724,8 +725,9 @@ def main(spec_path, out_path):
             if r > 0:
                 y0 = cell_xy(0, r)[1]
                 d.rectangle([wx, y0, wx + rown_w, y0 + rowh], fill=TH["hdr"], outline=TH["grid"])
-                nfg = (0, 102, 204) if (filt_on and 2 <= r < len(rows) + 2) else TH["hdr_fg"]
-                num = str(r); d.text((wx + (rown_w - d.textlength(num, font=fsmall)) / 2, y0 + 18), num, font=fsmall if nfg == TH["hdr_fg"] else font(24, True), fill=nfg)
+                af_ = active_filter(t); renum = bool(af_ and af_.get("renumber"))
+                nfg = (0, 102, 204) if (filt_on and not renum and 2 <= r < len(rows) + 2) else TH["hdr_fg"]
+                num = str(row_order(t).index(r) if renum else r); d.text((wx + (rown_w - d.textlength(num, font=fsmall)) / 2, y0 + 18), num, font=fsmall if nfg == TH["hdr_fg"] else font(24, True), fill=nfg)
             else:
                 d.rectangle([wx, grid_top, wx + rown_w, grid_top + rowh], fill=TH["hdr"], outline=TH["grid"])
         if mode == "formula":

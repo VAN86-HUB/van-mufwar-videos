@@ -1,0 +1,170 @@
+{
+ "theme": "terre",
+ "layout": "banner",
+ "music": "percussions",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "NETTOYAGE EXPRESS • 6H",
+ "file": "Inscriptions_Kananga.xlsx",
+ "hook": "Ton tableau est troué de lignes vides ? Supprime-les toutes d'un coup !",
+ "question": "Liste d'inscriptions d'une école à Kananga : 3 lignes vides à enlever",
+ "headers": [
+  "Élève",
+  "Classe",
+  "Frais (FC)"
+ ],
+ "col_ratio": [
+  0.44,
+  0.22,
+  0.34
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Tshiala Grâce",
+   "1re A",
+   "120 000"
+  ],
+  [
+   "Kabeya Jonas",
+   "4e B",
+   "150 000"
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   "Mbuyi Sarah",
+   "2e A",
+   "120 000"
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   "Ngandu Paul",
+   "6e C",
+   "180 000"
+  ],
+  [
+   "Kapinga Esther",
+   "3e B",
+   "150 000"
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   "Lukusa David",
+   "5e A",
+   "165 000"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne tout le tableau (A2:C10)"
+  },
+  {
+   "at": 9.3,
+   "text": "2. Appuie sur F5, puis :",
+   "path": [
+    "Cellules…",
+    "Cellules vides",
+    "OK"
+   ]
+  },
+  {
+   "at": 11.9,
+   "text": "3. Supprime avec :",
+   "keys": [
+    "Ctrl",
+    "-"
+   ]
+  },
+  {
+   "at": 13.2,
+   "text": "4. Choisis :",
+   "path": [
+    "Ligne entière",
+    "OK"
+   ]
+  },
+  {
+   "at": 14.6,
+   "text": "Plus aucun trou dans la liste !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    0,
+    10,
+    2
+   ],
+   "until": 11.0
+  }
+ ],
+ "paints": [
+  {
+   "at": 11.0,
+   "rows": [
+    4,
+    6,
+    9
+   ],
+   "fill": [
+    255,
+    214,
+    170
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "filters": [
+  {
+   "at": 14.4,
+   "keep": [
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "renumber": true
+  }
+ ],
+ "result_caption": "6 élèves, 0 ligne vide : total 885 000 FC prêt à calculer !",
+ "explain": [
+  [
+   "F5 › Cellules › Cellules vides = toutes les cases vides",
+   "yellow"
+  ],
+  [
+   "Ctrl+- › Ligne entière les efface d'un coup",
+   "blue"
+  ],
+  [
+   "Attention : une seule case vide = ligne supprimée !",
+   "green"
+  ],
+  [
+   "Idéal avant un tri, un filtre ou un TCD",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel à 6h et 18h !",
+ "comment_cta": "Quel tableau désordonné veux-tu nettoyer ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
