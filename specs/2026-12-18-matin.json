@@ -1,0 +1,306 @@
+{
+ "theme": "violet",
+ "layout": "classic",
+ "music": "rumba",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "IMPRESSION • 6H",
+ "file": "Loyers_Galerie_Moanda.xlsx",
+ "hook": "2 pages imprimées pour 2 petites lignes qui dépassent ?",
+ "question": "Galerie commerciale à Moanda : imprimer les 10 loyers sur UNE seule page",
+ "headers": [
+  "Boutique",
+  "Locataire",
+  "Loyer ($)"
+ ],
+ "col_ratio": [
+  0.26,
+  0.48,
+  0.26
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "B-01",
+   "Mavinga Rose",
+   "150"
+  ],
+  [
+   "B-02",
+   "Nlandu Pierre",
+   "120"
+  ],
+  [
+   "B-03",
+   "Mpanzu Judith",
+   "200"
+  ],
+  [
+   "B-04",
+   "Ndombasi Paul",
+   "180"
+  ],
+  [
+   "B-05",
+   "Matondo Esther",
+   "100"
+  ],
+  [
+   "B-06",
+   "Lukombo Jean",
+   "250"
+  ],
+  [
+   "B-07",
+   "Nsakala Mireille",
+   "130"
+  ],
+  [
+   "B-08",
+   "Diasivi Albert",
+   "160"
+  ],
+  [
+   "B-09",
+   "Bazola Nadège",
+   "90"
+  ],
+  [
+   "B-10",
+   "Khonde Joseph",
+   "220"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Ouvre l'aperçu avant impression :",
+   "keys": [
+    "Ctrl",
+    "P"
+   ]
+  },
+  {
+   "at": 9.6,
+   "text": "2. Clique sur « Pas de mise à l'échelle » :",
+   "path": [
+    "Paramètres",
+    "Ajuster la feuille à une page"
+   ]
+  },
+  {
+   "at": 11.8,
+   "text": "3. Regarde l'aperçu : une seule page !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    1,
+    0,
+    11,
+    2
+   ],
+   "until": 11.8
+  }
+ ],
+ "paints": [
+  {
+   "at": 8.0,
+   "rows": [
+    10,
+    11
+   ],
+   "fill": [
+    254,
+    226,
+    226
+   ],
+   "color": [
+    185,
+    28,
+    28
+   ],
+   "stagger": 0.15
+  }
+ ],
+ "pages": [
+  {
+   "at": 4.2,
+   "until": 7.4,
+   "title": "Aperçu – AVANT : 2 pages",
+   "headers": [
+    "Boutique",
+    "Locataire",
+    "Loyer"
+   ],
+   "col_ratio": [
+    0.27,
+    0.5,
+    0.23
+   ],
+   "pages": [
+    [
+     [
+      "B-01",
+      "Mavinga Rose",
+      "150"
+     ],
+     [
+      "B-02",
+      "Nlandu Pierre",
+      "120"
+     ],
+     [
+      "B-03",
+      "Mpanzu Judith",
+      "200"
+     ],
+     [
+      "B-04",
+      "Ndombasi Paul",
+      "180"
+     ],
+     [
+      "B-05",
+      "Matondo Esther",
+      "100"
+     ],
+     [
+      "B-06",
+      "Lukombo Jean",
+      "250"
+     ],
+     [
+      "B-07",
+      "Nsakala Mireille",
+      "130"
+     ],
+     [
+      "B-08",
+      "Diasivi Albert",
+      "160"
+     ]
+    ],
+    [
+     [
+      "B-09",
+      "Bazola Nadège",
+      "90"
+     ],
+     [
+      "B-10",
+      "Khonde Joseph",
+      "220"
+     ]
+    ]
+   ],
+   "miss_text": "2 lignes seules !",
+   "font": 21,
+   "row_h": 46,
+   "h": 770
+  },
+  {
+   "at": 11.9,
+   "until": 18.4,
+   "title": "Aperçu – APRÈS : 1 seule page",
+   "headers": [
+    "Boutique",
+    "Locataire",
+    "Loyer"
+   ],
+   "col_ratio": [
+    0.25,
+    0.5,
+    0.25
+   ],
+   "pages": [
+    [
+     [
+      "B-01",
+      "Mavinga Rose",
+      "150"
+     ],
+     [
+      "B-02",
+      "Nlandu Pierre",
+      "120"
+     ],
+     [
+      "B-03",
+      "Mpanzu Judith",
+      "200"
+     ],
+     [
+      "B-04",
+      "Ndombasi Paul",
+      "180"
+     ],
+     [
+      "B-05",
+      "Matondo Esther",
+      "100"
+     ],
+     [
+      "B-06",
+      "Lukombo Jean",
+      "250"
+     ],
+     [
+      "B-07",
+      "Nsakala Mireille",
+      "130"
+     ],
+     [
+      "B-08",
+      "Diasivi Albert",
+      "160"
+     ],
+     [
+      "B-09",
+      "Bazola Nadège",
+      "90"
+     ],
+     [
+      "B-10",
+      "Khonde Joseph",
+      "220"
+     ],
+     [
+      "",
+      "TOTAL",
+      "1 600"
+     ]
+    ]
+   ],
+   "font": 24,
+   "row_h": 42,
+   "h": 770
+  }
+ ],
+ "result_caption": "10 boutiques, 1 600 $ de loyers : tout tient sur 1 feuille A4 !",
+ "explain": [
+  [
+   "Excel réduit juste l'échelle : vérifie que ça reste lisible",
+   "yellow"
+  ],
+  [
+   "Tableau trop large ? « Ajuster toutes les colonnes »",
+   "blue"
+  ],
+  [
+   "Autre chemin : Mise en page › Largeur 1 page",
+   "green"
+  ],
+  [
+   "Le réglage est enregistré avec le fichier",
+   "white"
+  ]
+ ],
+ "cta": "Rejoins @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu imprimes quoi avec Excel ?\nRaconte-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
