@@ -1,0 +1,114 @@
+{
+ "music": "electro",
+ "cta_style": "bar",
+ "badge": "ASTUCE WINDOWS 10 / 11",
+ "hook": "Ctrl+V ne colle que le DERNIER texte copié… et les autres ?",
+ "question": "Windows garde tout ce que tu copies. Voici comment le retrouver :",
+ "steps": [
+  {
+   "at": 7.0,
+   "text": "1. Copie tes infos une par une",
+   "keys": [
+    "Ctrl",
+    "C"
+   ]
+  },
+  {
+   "at": 10.2,
+   "text": "2. Clique dans la case, puis au lieu de Ctrl+V :",
+   "keys": [
+    "Win",
+    "V"
+   ]
+  },
+  {
+   "at": 11.9,
+   "text": "La 1re fois : clique sur « Activer »"
+  },
+  {
+   "at": 13.7,
+   "text": "3. Choisis l'élément copié AVANT"
+  }
+ ],
+ "times": {
+  "copy": [
+   7.4,
+   8.4,
+   9.4
+  ],
+  "focus": 10.2,
+  "panel": 11.0,
+  "enable": 12.9,
+  "pick": 14.6,
+  "close": 14.9,
+  "paste": 15.0,
+  "mouse": [
+   [
+    9.6,
+    620,
+    1000
+   ],
+   [
+    10.15,
+    300,
+    1290
+   ],
+   [
+    12.2,
+    300,
+    1290
+   ],
+   [
+    12.85,
+    770,
+    1255
+   ],
+   [
+    13.9,
+    770,
+    1255
+   ],
+   [
+    14.55,
+    800,
+    1195
+   ]
+  ]
+ },
+ "doc_title": "Contacts_clients.txt – Bloc-notes",
+ "doc_lines": [
+  "Client : Mme Kavira Esther",
+  "Téléphone : +243 81 000 12 34",
+  "Adresse : Av. Lumumba n°12, Matadi"
+ ],
+ "form_title": "Bon de livraison",
+ "form_fields": [
+  "Client",
+  "Téléphone",
+  "Adresse"
+ ],
+ "paste_field": 1,
+ "paste_item": 1,
+ "result_caption": "Le numéro copié AVANT l'adresse est collé : rien n'est perdu !",
+ "explain": [
+  [
+   "Win+V garde jusqu'à 25 éléments copiés",
+   "yellow"
+  ],
+  [
+   "Épingle (···) ton numéro ou ton adresse : ils restent",
+   "blue"
+  ],
+  [
+   "Au redémarrage, tout s'efface sauf les éléments épinglés",
+   "green"
+  ],
+  [
+   "Marche partout : Word, Excel, navigateur, WhatsApp…",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce chaque jour à 6h et 18h !",
+ "next": "Excel, Windows, bureautique : on apprend ensemble",
+ "comment_cta": "Quelle astuce Windows veux-tu ?\nÉcris-la en commentaire !"
+}
