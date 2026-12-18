@@ -1,0 +1,221 @@
+{
+ "theme": "degrade",
+ "layout": "card",
+ "music": "lofi",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "LOGIQUE • 18H",
+ "file": "Bourses_ONG_Kasumbalesa.xlsx",
+ "hook": "Défi : 2 conditions à remplir EN MÊME TEMPS. Tu sais faire ?",
+ "question": "Bourse d'une ONG à Kasumbalesa : moyenne ≥ 14 ET présence ≥ 90 %",
+ "headers": [
+  "Élève",
+  "Moyenne",
+  "Présence",
+  "Bourse"
+ ],
+ "col_ratio": [
+  0.38,
+  0.2,
+  0.22,
+  0.2
+ ],
+ "right_cols": [
+  1,
+  2
+ ],
+ "rows": [
+  [
+   "Kapinga Sarah",
+   "15,5",
+   "96 %",
+   ""
+  ],
+  [
+   "Mbuyi Daniel",
+   "16",
+   "82 %",
+   ""
+  ],
+  [
+   "Tshala Grâce",
+   "13",
+   "98 %",
+   ""
+  ],
+  [
+   "Kabeya Moïse",
+   "14",
+   "90 %",
+   ""
+  ],
+  [
+   "Ngalula Esther",
+   "17,5",
+   "93 %",
+   ""
+  ],
+  [
+   "Mukeba Joël",
+   "12",
+   "75 %",
+   ""
+  ],
+  [
+   "Biaya Rachel",
+   "14,5",
+   "88 %",
+   ""
+  ],
+  [
+   "Kalonji Fiston",
+   "18",
+   "91 %",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. ET( ) vérifie les 2 conditions",
+   "fx": "=SI(ET(B2>=14;C2>=90%);\"Oui\";\"Non\")",
+   "fx_dur": 3.0
+  },
+  {
+   "at": 10.8,
+   "text": "2. Valide, puis double-clic sur la poignée",
+   "keys": [
+    "Entrée"
+   ]
+  },
+  {
+   "at": 12.6,
+   "text": "3. Toutes VRAIES → Oui ; une seule fausse → Non"
+  },
+  {
+   "at": 14.4,
+   "text": "4 bourses sur 8, pas une de plus !"
+  }
+ ],
+ "fx_after": [
+  10.6,
+  "=SI(ET(B2>=14;C2>=90%);\"Oui\";\"Non\")"
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    3
+   ],
+   "until": 12.4
+  },
+  {
+   "at": 12.4,
+   "range": [
+    2,
+    3,
+    9,
+    3
+   ],
+   "until": 14.2
+  }
+ ],
+ "fills": [
+  {
+   "at": 11.1,
+   "cells": [
+    [
+     2,
+     3,
+     "Oui"
+    ]
+   ]
+  },
+  {
+   "at": 12.7,
+   "cells": [
+    [
+     3,
+     3,
+     "Non"
+    ],
+    [
+     4,
+     3,
+     "Non"
+    ],
+    [
+     5,
+     3,
+     "Oui"
+    ],
+    [
+     6,
+     3,
+     "Oui"
+    ],
+    [
+     7,
+     3,
+     "Non"
+    ],
+    [
+     8,
+     3,
+     "Non"
+    ],
+    [
+     9,
+     3,
+     "Oui"
+    ]
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "paints": [
+  {
+   "at": 14.4,
+   "rows": [
+    2,
+    5,
+    6,
+    9
+   ],
+   "fill": [
+    220,
+    252,
+    231
+   ],
+   "color": [
+    21,
+    128,
+    61
+   ],
+   "stagger": 0.15
+  }
+ ],
+ "result_caption": "4 boursiers : Kapinga, Kabeya, Ngalula, Kalonji (Kabeya passe pile à 14 et 90 %)",
+ "explain": [
+  [
+   "Avec OU au lieu de ET : 7 bourses sur 8 !",
+   "yellow"
+  ],
+  [
+   "ET = toutes les conditions ; OU = une seule suffit",
+   "blue"
+  ],
+  [
+   "« >= » inclut la limite (14 et 90 % passent)",
+   "green"
+  ],
+  [
+   "90% s'écrit directement dans la formule",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quelles conditions veux-tu tester ?\nÉcris-les en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}
