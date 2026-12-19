@@ -1,0 +1,198 @@
+{
+ "theme": "lagon",
+ "layout": "classic",
+ "music": "marimba",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "RACCOURCI • 6H",
+ "file": "Presences_Chorale_Watsa.xlsx",
+ "hook": "Tu lis encore 0,9166667 au lieu de 92 % ?",
+ "question": "Chorale à Watsa : taux de présence aux 12 répétitions du mois",
+ "headers": [
+  "Choriste",
+  "Présences",
+  "Répét.",
+  "Taux"
+ ],
+ "col_ratio": [
+  0.3,
+  0.22,
+  0.18,
+  0.3
+ ],
+ "right_cols": [
+  1,
+  2,
+  3
+ ],
+ "rows": [
+  [
+   "Adiba",
+   "11",
+   "12",
+   "0,9166667"
+  ],
+  [
+   "Bakindi",
+   "9",
+   "12",
+   "0,75"
+  ],
+  [
+   "Dhenga",
+   "6",
+   "12",
+   "0,5"
+  ],
+  [
+   "Kasoro",
+   "10",
+   "12",
+   "0,8333333"
+  ],
+  [
+   "Mave",
+   "7",
+   "12",
+   "0,5833333"
+  ],
+  [
+   "Ozia",
+   "8",
+   "12",
+   "0,6666667"
+  ],
+  [
+   "Tabu",
+   "12",
+   "12",
+   "1"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne la colonne des taux (D2:D8)"
+  },
+  {
+   "at": 9.6,
+   "text": "2. Appuie sur :",
+   "keys": [
+    "Ctrl",
+    "Maj",
+    "%"
+   ]
+  },
+  {
+   "at": 12.2,
+   "text": "Sur AZERTY : Ctrl + Maj + ù"
+  },
+  {
+   "at": 14.0,
+   "text": "Moins de 60 % : 2 choristes à relancer"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    3,
+    8,
+    3
+   ],
+   "until": 12.2
+  }
+ ],
+ "fills": [
+  {
+   "at": 10.6,
+   "cells": [
+    [
+     2,
+     3,
+     "92 %"
+    ],
+    [
+     3,
+     3,
+     "75 %"
+    ],
+    [
+     4,
+     3,
+     "50 %"
+    ],
+    [
+     5,
+     3,
+     "83 %"
+    ],
+    [
+     6,
+     3,
+     "58 %"
+    ],
+    [
+     7,
+     3,
+     "67 %"
+    ],
+    [
+     8,
+     3,
+     "100 %"
+    ]
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "paints": [
+  {
+   "at": 14.0,
+   "rows": [
+    4,
+    6
+   ],
+   "cols": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "fill": [
+    255,
+    205,
+    210
+   ],
+   "color": [
+    183,
+    28,
+    28
+   ],
+   "stagger": 0.3
+  }
+ ],
+ "result_caption": "7 taux lisibles d'un coup : Dhenga 50 %, Mave 58 % !",
+ "explain": [
+  [
+   "Ctrl+Maj+% = format Pourcentage",
+   "yellow"
+  ],
+  [
+   "La valeur ne change pas : 0,5 reste 0,5",
+   "blue"
+  ],
+  [
+   "Accueil › Ajouter une décimale pour 91,7 %",
+   "green"
+  ],
+  [
+   "Marche aussi sur une formule =B2/C2",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quel raccourci veux-tu demain ?\nÉcris-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

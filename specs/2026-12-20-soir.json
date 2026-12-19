@@ -1,0 +1,223 @@
+{
+ "theme": "neon",
+ "layout": "laptop",
+ "music": "electro",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "RECHERCHE • 18H",
+ "file": "Prix_Librairie_Luebo.xlsx",
+ "hook": "Ton client dit juste « Physique » et RECHERCHEX répond Introuvable ?",
+ "question": "Librairie à Luebo : trouver le prix avec un seul mot du nom",
+ "headers": [
+  "Article",
+  "Prix (FC)"
+ ],
+ "col_ratio": [
+  0.66,
+  0.34
+ ],
+ "right_cols": [
+  1
+ ],
+ "rows": [
+  [
+   "Cahier 200 pages",
+   "1 500"
+  ],
+  [
+   "Atlas de la RDC",
+   "15 000"
+  ],
+  [
+   "Manuel de Physique 5e",
+   "18 000"
+  ],
+  [
+   "Dictionnaire français",
+   "22 000"
+  ],
+  [
+   "Calculatrice scientifique",
+   "30 000"
+  ],
+  [
+   "Manuel de Chimie 4e",
+   "16 000"
+  ],
+  [
+   "Stylos bleus (boîte de 50)",
+   "25 000"
+  ],
+  [
+   "Mot cherché",
+   "Prix (FC)"
+  ],
+  [
+   "Physique",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Tape juste un mot en A10"
+  },
+  {
+   "at": 9.0,
+   "text": "2. En B10, entoure-le d'étoiles :",
+   "fx": "=RECHERCHEX(\"*\"&A10&\"*\";A2:A8;B2:B8;\"Introuvable\";2)",
+   "fx_dur": 2.6
+  },
+  {
+   "at": 12.0,
+   "text": "3. Le 2 final = mode « caractères génériques »",
+   "fx": "=RECHERCHEX(\"*\"&A10&\"*\";A2:A8;B2:B8;\"Introuvable\";2)",
+   "fx_dur": 0.01
+  },
+  {
+   "at": 13.6,
+   "text": "4. Valide :",
+   "keys": [
+    "Entrée"
+   ],
+   "fx": "=RECHERCHEX(\"*\"&A10&\"*\";A2:A8;B2:B8;\"Introuvable\";2)",
+   "fx_dur": 0.01
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    10,
+    0
+   ],
+   "until": 9.0
+  },
+  {
+   "at": 9.0,
+   "cell": [
+    10,
+    1
+   ],
+   "until": 15.5
+  }
+ ],
+ "paints": [
+  {
+   "at": 0.3,
+   "rows": [
+    9
+   ],
+   "cols": [
+    0,
+    1
+   ],
+   "fill": [
+    40,
+    20,
+    90
+   ],
+   "color": [
+    0,
+    255,
+    230
+   ]
+  },
+  {
+   "at": 7.8,
+   "rows": [
+    10
+   ],
+   "cols": [
+    0
+   ],
+   "fill": [
+    255,
+    236,
+    179
+   ],
+   "color": [
+    150,
+    80,
+    0
+   ]
+  },
+  {
+   "at": 14.1,
+   "rows": [
+    4
+   ],
+   "cols": [
+    0,
+    1
+   ],
+   "fill": [
+    255,
+    236,
+    179
+   ],
+   "color": [
+    150,
+    80,
+    0
+   ]
+  },
+  {
+   "at": 14.3,
+   "rows": [
+    10
+   ],
+   "cols": [
+    1
+   ],
+   "fill": [
+    198,
+    239,
+    206
+   ],
+   "color": [
+    0,
+    97,
+    0
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 14.3,
+   "cells": [
+    [
+     10,
+     1,
+     "18 000"
+    ]
+   ]
+  }
+ ],
+ "fx_after": [
+  14.3,
+  "=RECHERCHEX(\"*\"&A10&\"*\";A2:A8;B2:B8;\"Introuvable\";2)"
+ ],
+ "result_caption": "« Physique » → Manuel de Physique 5e = 18 000 FC !",
+ "explain": [
+  [
+   "\"*\" = n'importe quels caractères avant/après",
+   "yellow"
+  ],
+  [
+   "Sans le 2 final : « Introuvable »",
+   "blue"
+  ],
+  [
+   "Tape « Chimie » : 16 000 FC",
+   "green"
+  ],
+  [
+   "2 articles avec le mot ? Le 1er trouvé",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quelle recherche te bloque au travail ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}
