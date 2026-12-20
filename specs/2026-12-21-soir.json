@@ -1,0 +1,325 @@
+{
+ "theme": "terre",
+ "layout": "card",
+ "music": "rumba",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "DATES • 18H",
+ "file": "Commandes_Traiteur_Kikwit.xlsx",
+ "hook": "Piège de fin d'année : le 1er janvier coupe ta semaine en deux !",
+ "question": "Traiteur à Kikwit : regrouper les commandes des fêtes par semaine",
+ "headers": [
+  "Client",
+  "Date",
+  "Montant $",
+  "Sem."
+ ],
+ "col_ratio": [
+  0.27,
+  0.33,
+  0.24,
+  0.16
+ ],
+ "right_cols": [
+  2,
+  3
+ ],
+ "rows": [
+  [
+   "Makiadi",
+   "lun 28/12/2026",
+   "120",
+   ""
+  ],
+  [
+   "Kafuti",
+   "jeu 31/12/2026",
+   "250",
+   ""
+  ],
+  [
+   "Kianza",
+   "ven 01/01/2027",
+   "180",
+   ""
+  ],
+  [
+   "Mavungu",
+   "sam 02/01/2027",
+   "90",
+   ""
+  ],
+  [
+   "Lukeba",
+   "dim 03/01/2027",
+   "140",
+   ""
+  ],
+  [
+   "Kimbembe",
+   "lun 04/01/2027",
+   "60",
+   ""
+  ],
+  [
+   "Ntumba",
+   "mer 06/01/2027",
+   "110",
+   ""
+  ],
+  [
+   "Mbiyavanga",
+   "jeu 07/01/2027",
+   "75",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Le réflexe classique…",
+   "fx": "=NO.SEMAINE(B2)",
+   "fx_dur": 1.6
+  },
+  {
+   "at": 9.9,
+   "text": "Le 01/01 passe en semaine 1, le 03/01 en 2 : faux !"
+  },
+  {
+   "at": 12.0,
+   "text": "2. La bonne formule :",
+   "fx": "=NO.SEMAINE.ISO(B2)",
+   "fx_dur": 1.6
+  },
+  {
+   "at": 14.0,
+   "text": "Du lundi 28/12 au dimanche 03/01 : semaine 53 !"
+  }
+ ],
+ "fx_after": [
+  13.7,
+  "=NO.SEMAINE.ISO(B2)"
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    3
+   ],
+   "until": 9.4
+  },
+  {
+   "at": 9.4,
+   "range": [
+    2,
+    3,
+    9,
+    3
+   ],
+   "until": 12.0
+  },
+  {
+   "at": 12.0,
+   "cell": [
+    2,
+    3
+   ],
+   "until": 13.7
+  },
+  {
+   "at": 13.7,
+   "range": [
+    2,
+    3,
+    9,
+    3
+   ],
+   "until": 15.2
+  }
+ ],
+ "fills": [
+  {
+   "at": 9.4,
+   "cells": [
+    [
+     2,
+     3,
+     "53"
+    ],
+    [
+     3,
+     3,
+     "53"
+    ],
+    [
+     4,
+     3,
+     "1"
+    ],
+    [
+     5,
+     3,
+     "1"
+    ],
+    [
+     6,
+     3,
+     "2"
+    ],
+    [
+     7,
+     3,
+     "2"
+    ],
+    [
+     8,
+     3,
+     "2"
+    ],
+    [
+     9,
+     3,
+     "2"
+    ]
+   ],
+   "stagger": 0.08
+  },
+  {
+   "at": 13.7,
+   "cells": [
+    [
+     2,
+     3,
+     "53"
+    ],
+    [
+     3,
+     3,
+     "53"
+    ],
+    [
+     4,
+     3,
+     "53"
+    ],
+    [
+     5,
+     3,
+     "53"
+    ],
+    [
+     6,
+     3,
+     "53"
+    ],
+    [
+     7,
+     3,
+     "1"
+    ],
+    [
+     8,
+     3,
+     "1"
+    ],
+    [
+     9,
+     3,
+     "1"
+    ]
+   ],
+   "stagger": 0.08
+  }
+ ],
+ "paints": [
+  {
+   "at": 10.0,
+   "rows": [
+    4,
+    5,
+    6
+   ],
+   "cols": [
+    1,
+    3
+   ],
+   "fill": [
+    255,
+    205,
+    210
+   ],
+   "color": [
+    183,
+    28,
+    28
+   ],
+   "stagger": 0.15
+  },
+  {
+   "at": 13.7,
+   "rows": [
+    4,
+    5,
+    6
+   ],
+   "cols": [
+    1,
+    3
+   ],
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "color": [
+    40,
+    30,
+    20
+   ]
+  },
+  {
+   "at": 14.2,
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "fill": [
+    255,
+    236,
+    179
+   ],
+   "color": [
+    120,
+    60,
+    0
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "result_caption": "Semaine 53 : 5 commandes = 780 $ (semaine 1 : 245 $) !",
+ "explain": [
+  [
+   "NO.SEMAINE : semaine du dimanche, recoupée au 01/01",
+   "yellow"
+  ],
+  [
+   "NO.SEMAINE.ISO : du lundi au dimanche, sans coupure",
+   "blue"
+  ],
+  [
+   "2026 compte 53 semaines ISO",
+   "green"
+  ],
+  [
+   "Ensuite : un TCD par semaine",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu prépares quel tableau pour 2027 ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

@@ -1,0 +1,181 @@
+{
+ "theme": "epure",
+ "layout": "banner",
+ "music": "piano",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "MISE EN FORME • 6H",
+ "file": "Motos_Cooperative_Mbandaka.xlsx",
+ "hook": "Tu cherches encore les motos en panne ligne par ligne ?",
+ "question": "Coopérative de moto-taxis à Mbandaka : faire ressortir chaque panne",
+ "headers": [
+  "Moto",
+  "Chauffeur",
+  "État"
+ ],
+ "col_ratio": [
+  0.22,
+  0.32,
+  0.46
+ ],
+ "rows": [
+  [
+   "MB-01",
+   "Bokele",
+   "Roule"
+  ],
+  [
+   "MB-02",
+   "Elonga",
+   "En panne"
+  ],
+  [
+   "MB-03",
+   "Ikolo",
+   "Roule"
+  ],
+  [
+   "MB-04",
+   "Lokuli",
+   "Panne de frein"
+  ],
+  [
+   "MB-05",
+   "Mpia",
+   "Roule"
+  ],
+  [
+   "MB-06",
+   "Bolumbu",
+   "Roule"
+  ],
+  [
+   "MB-07",
+   "Bompeka",
+   "panne moteur"
+  ],
+  [
+   "MB-08",
+   "Itoko",
+   "Roule"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne la colonne État (C2:C9)"
+  },
+  {
+   "at": 9.2,
+   "text": "2. Mise en forme conditionnelle :",
+   "path": [
+    "Accueil",
+    "Mise en forme cond.",
+    "Surbrillance des cellules",
+    "Texte qui contient…"
+   ]
+  },
+  {
+   "at": 11.6,
+   "text": "3. Tape juste « panne » puis OK"
+  },
+  {
+   "at": 13.3,
+   "text": "En panne, Panne, panne : les 3 s'allument !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    2,
+    9,
+    2
+   ],
+   "until": 13.3
+  }
+ ],
+ "alerts": [
+  {
+   "at": 11.6,
+   "until": 13.2,
+   "title": "Texte qui contient",
+   "message": "Cellules qui contiennent le texte : panne\navec Remplissage rouge clair",
+   "buttons": [
+    "OK",
+    "Annuler"
+   ],
+   "icon": "none"
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.3,
+   "rows": [
+    3,
+    5,
+    8
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    255,
+    199,
+    206
+   ],
+   "color": [
+    156,
+    0,
+    6
+   ],
+   "stagger": 0.2
+  },
+  {
+   "at": 14.2,
+   "rows": [
+    3,
+    5,
+    8
+   ],
+   "cols": [
+    0,
+    1
+   ],
+   "fill": [
+    255,
+    235,
+    238
+   ],
+   "color": [
+    156,
+    0,
+    6
+   ],
+   "stagger": 0.15
+  }
+ ],
+ "result_caption": "3 motos à réparer : MB-02, MB-04 et MB-07 !",
+ "explain": [
+  [
+   "Majuscules ou minuscules : pas de différence",
+   "yellow"
+  ],
+  [
+   "Le mot peut être au début, au milieu, à la fin",
+   "blue"
+  ],
+  [
+   "Tu tapes « panne » demain ? Ça s'allume seul",
+   "green"
+  ],
+  [
+   "Marche aussi avec « impayé », « retard »…",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quel mot veux-tu faire ressortir ?\nÉcris-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
