@@ -1,0 +1,262 @@
+{
+ "theme": "soleil",
+ "layout": "classic",
+ "music": "likembe",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "TCD • 6H",
+ "file": "Parking_Boma.xlsx",
+ "hook": "Tu as corrigé ton tableau… mais ton TCD affiche toujours l'ancien total ?",
+ "question": "Parking de taxis-bus à Boma : la recette de Nsimba mardi était 15 000 FC, pas 1 500 FC",
+ "headers": [
+  "Agent",
+  "Jour",
+  "Recette (FC)"
+ ],
+ "col_ratio": [
+  0.36,
+  0.26,
+  0.38
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Nsimba",
+   "Lundi",
+   "25 000"
+  ],
+  [
+   "Lukombo",
+   "Lundi",
+   "30 000"
+  ],
+  [
+   "Nkiambi",
+   "Lundi",
+   "20 000"
+  ],
+  [
+   "Nsimba",
+   "Mardi",
+   "1 500"
+  ],
+  [
+   "Lukombo",
+   "Mardi",
+   "28 000"
+  ],
+  [
+   "Nkiambi",
+   "Mardi",
+   "22 000"
+  ],
+  [
+   "Nsimba",
+   "Mercredi",
+   "27 000"
+  ],
+  [
+   "Lukombo",
+   "Mercredi",
+   "26 000"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Tu corriges 1 500 en 15 000 dans la feuille"
+  },
+  {
+   "at": 9.6,
+   "text": "2. Retour au TCD : Nsimba toujours à 53 500 ?!"
+  },
+  {
+   "at": 11.6,
+   "text": "3. Clic droit dans le TCD › Actualiser",
+   "path": [
+    "Clic droit",
+    "Actualiser"
+   ]
+  },
+  {
+   "at": 13.4,
+   "text": "Ou plus vite : Alt+F5",
+   "keys": [
+    "Alt",
+    "F5"
+   ]
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    5,
+    2
+   ],
+   "until": 9.6
+  }
+ ],
+ "fills": [
+  {
+   "at": 8.4,
+   "cells": [
+    [
+     5,
+     2,
+     "15 000"
+    ]
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 8.4,
+   "rows": [
+    5
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    255,
+    236,
+    179
+   ],
+   "color": [
+    150,
+    50,
+    0
+   ]
+  }
+ ],
+ "pivots": [
+  {
+   "at": 4.2,
+   "until": 7.5,
+   "caption": "Somme de Recette (FC)",
+   "headers": [
+    "Agent",
+    "Recette (FC)"
+   ],
+   "rows": [
+    [
+     "Lukombo",
+     "84 000"
+    ],
+    [
+     "Nkiambi",
+     "42 000"
+    ],
+    [
+     "Nsimba",
+     "53 500"
+    ],
+    [
+     "Total général",
+     "179 500"
+    ]
+   ],
+   "col_ratio": [
+    0.55,
+    0.45
+   ],
+   "first": 0.4,
+   "stagger": 0.25
+  },
+  {
+   "at": 9.6,
+   "until": 12.9,
+   "caption": "Somme de Recette (FC)",
+   "headers": [
+    "Agent",
+    "Recette (FC)"
+   ],
+   "rows": [
+    [
+     "Lukombo",
+     "84 000"
+    ],
+    [
+     "Nkiambi",
+     "42 000"
+    ],
+    [
+     "Nsimba",
+     "53 500"
+    ],
+    [
+     "Total général",
+     "179 500"
+    ]
+   ],
+   "col_ratio": [
+    0.55,
+    0.45
+   ],
+   "first": 0.0,
+   "stagger": 0.0,
+   "highlight": 2,
+   "highlight_at": 10.2
+  },
+  {
+   "at": 12.9,
+   "no_slide": true,
+   "caption": "Somme de Recette (FC)",
+   "headers": [
+    "Agent",
+    "Recette (FC)"
+   ],
+   "rows": [
+    [
+     "Lukombo",
+     "84 000"
+    ],
+    [
+     "Nkiambi",
+     "42 000"
+    ],
+    [
+     "Nsimba",
+     "67 000"
+    ],
+    [
+     "Total général",
+     "193 000"
+    ]
+   ],
+   "col_ratio": [
+    0.55,
+    0.45
+   ],
+   "first": 0.0,
+   "stagger": 0.0,
+   "highlight": 2,
+   "highlight_at": 12.9
+  }
+ ],
+ "result_caption": "Nsimba passe à 67 000 FC et le total à 193 000 FC !",
+ "explain": [
+  [
+   "Un TCD ne se met PAS à jour tout seul",
+   "yellow"
+  ],
+  [
+   "Alt+F5 = actualiser ce TCD",
+   "blue"
+  ],
+  [
+   "Ctrl+Alt+F5 = actualiser tous les TCD",
+   "green"
+  ],
+  [
+   "Nouvelles lignes ? Mets tes données en tableau (Ctrl+T)",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Ton TCD t'a déjà joué ce tour ?\nRaconte-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

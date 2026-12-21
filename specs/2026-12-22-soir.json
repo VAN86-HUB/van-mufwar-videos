@@ -1,0 +1,276 @@
+{
+ "theme": "vert_excel",
+ "layout": "laptop",
+ "music": "lofi_nuit",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "TEXTE • 18H",
+ "file": "Cooperative_Cacao_Mambasa.xlsx",
+ "hook": "« KAHINDO Esther » dans UNE seule case ? Coupe-la en Nom et Prénom avec une formule",
+ "question": "Coopérative de cacao à Mambasa : il faut le Nom et le Prénom séparés pour les cartes de membre",
+ "headers": [
+  "Producteur",
+  "Nom",
+  "Prénom"
+ ],
+ "col_ratio": [
+  0.42,
+  0.29,
+  0.29
+ ],
+ "rows": [
+  [
+   "KAHINDO Esther",
+   "",
+   ""
+  ],
+  [
+   "MUMBERE Josué",
+   "",
+   ""
+  ],
+  [
+   "KAVIRA Annie",
+   "",
+   ""
+  ],
+  [
+   "PALUKU Moïse",
+   "",
+   ""
+  ],
+  [
+   "MASIKA Grâce",
+   "",
+   ""
+  ],
+  [
+   "KASEREKA Élie",
+   "",
+   ""
+  ],
+  [
+   "KAVUGHO Rachel",
+   "",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Le Nom = tout ce qui est AVANT l'espace",
+   "fx": "=GAUCHE(A2;TROUVE(\" \";A2)-1)",
+   "fx_dur": 2.0
+  },
+  {
+   "at": 10.2,
+   "text": "2. Le Prénom = tout ce qui est APRÈS l'espace",
+   "fx": "=DROITE(A2;NBCAR(A2)-TROUVE(\" \";A2))",
+   "fx_dur": 2.2
+  },
+  {
+   "at": 12.9,
+   "text": "3. Double-clic sur la poignée de recopie"
+  },
+  {
+   "at": 14.3,
+   "text": "7 membres séparés, rien retapé !"
+  }
+ ],
+ "fx_after": [
+  12.6,
+  "=DROITE(A2;NBCAR(A2)-TROUVE(\" \";A2))"
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    1
+   ],
+   "until": 10.2
+  },
+  {
+   "at": 10.2,
+   "cell": [
+    2,
+    2
+   ],
+   "until": 12.9
+  },
+  {
+   "at": 12.9,
+   "range": [
+    2,
+    1,
+    8,
+    2
+   ],
+   "until": 14.3
+  }
+ ],
+ "fills": [
+  {
+   "at": 9.6,
+   "cells": [
+    [
+     2,
+     1,
+     "KAHINDO"
+    ]
+   ]
+  },
+  {
+   "at": 12.5,
+   "cells": [
+    [
+     2,
+     2,
+     "Esther"
+    ]
+   ]
+  },
+  {
+   "at": 13.2,
+   "cells": [
+    [
+     3,
+     1,
+     "MUMBERE"
+    ],
+    [
+     3,
+     2,
+     "Josué"
+    ],
+    [
+     4,
+     1,
+     "KAVIRA"
+    ],
+    [
+     4,
+     2,
+     "Annie"
+    ],
+    [
+     5,
+     1,
+     "PALUKU"
+    ],
+    [
+     5,
+     2,
+     "Moïse"
+    ],
+    [
+     6,
+     1,
+     "MASIKA"
+    ],
+    [
+     6,
+     2,
+     "Grâce"
+    ],
+    [
+     7,
+     1,
+     "KASEREKA"
+    ],
+    [
+     7,
+     2,
+     "Élie"
+    ],
+    [
+     8,
+     1,
+     "KAVUGHO"
+    ],
+    [
+     8,
+     2,
+     "Rachel"
+    ]
+   ],
+   "stagger": 0.07
+  }
+ ],
+ "paints": [
+  {
+   "at": 14.3,
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "cols": [
+    1
+   ],
+   "fill": [
+    226,
+    239,
+    218
+   ],
+   "color": [
+    16,
+    80,
+    46
+   ],
+   "stagger": 0.08
+  },
+  {
+   "at": 14.3,
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    255,
+    242,
+    204
+   ],
+   "color": [
+    120,
+    80,
+    0
+   ],
+   "stagger": 0.08
+  }
+ ],
+ "result_caption": "Nom à gauche, Prénom à droite : prêts pour les cartes de membre !",
+ "explain": [
+  [
+   "TROUVE(\" \";A2) = position de l'espace",
+   "yellow"
+  ],
+  [
+   "GAUCHE prend avant, DROITE prend après",
+   "blue"
+  ],
+  [
+   "Tu corriges A2 ? Nom et Prénom suivent seuls",
+   "green"
+  ],
+  [
+   "Pour « Nom, Prénom » : remplace \" \" par \",\"",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu veux découper quoi dans tes cellules ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}
