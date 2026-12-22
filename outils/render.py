@@ -46,6 +46,8 @@ Deux modes :
        (cercles rouges « Entourer les données non valides » ; 3e valeur = instant où le cercle disparaît)
      "slicers": [{"at": 10.6, "title": "Mois", "items": ["Oct","Nov","Déc"], "pick": [2], "pick_at": 13.2, "box": [x0,y0,x1,y1]}]
        (segment de TCD ; à pick_at seuls les boutons de pick restent actifs — combiner avec un 2e pivot "no_slide": true)
+     "tips": [{"at": 13.4, "until": 15.3, "cell": [5, 2], "title": "Litres", "message": "..", "w": 500}]
+       (bulle jaune « Message de saisie » de la validation des données, affichée sous la cellule)
 """
 import json, math, os, subprocess, sys, wave
 import numpy as np
@@ -794,6 +796,18 @@ def main(spec_path, out_path):
                         pp = (t - sc_["pick_at"]) / 0.5; d.ellipse([ix0 + iw / 2 - 40 * pp - 10, (iy0 + iy1) / 2 - 40 * pp - 10, ix0 + iw / 2 + 40 * pp + 10, (iy0 + iy1) / 2 + 40 * pp + 10], outline=rgba(TH["sel"], a * (1 - pp)), width=4)
                     d.rounded_rectangle([ix0, iy0, ix0 + iw, iy1], 8, fill=rgba(on_c if on else off_c, a), outline=rgba((120, 150, 190) if on else (205, 205, 205), a), width=2)
                     fi_ = font(30, True); d.text((ix0 + (iw - d.textlength(it, font=fi_)) / 2, (iy0 + iy1) / 2 - 18), it, font=fi_, fill=rgba((30, 30, 30) if on else (160, 160, 160), a))
+            for tp in s.get("tips", []):  # bulle « Message de saisie » (validation des données) sous une cellule
+                if not (tp["at"] <= t < tp.get("until", 1e9)): continue
+                rr, cc = tp["cell"]; x0, y0, x1, y1 = cell_xy(cc, rr)
+                a = ease((t - tp["at"]) / 0.3); fT, fM = font(30, True), font(28)
+                bw = tp.get("w", 500); lines = wrap(d, tp["message"], fM, bw - 40)
+                bh = 22 + 44 + len(lines) * 38 + 16
+                bx0 = min(x0 + tp.get("dx", 30), wx + ww - bw - 12); by0 = y1 + 12 + int((1 - a) * 20)
+                d.rectangle([bx0 + 8, by0 + 10, bx0 + bw + 8, by0 + bh + 10], fill=rgba((0, 0, 0), 0.25 * a))
+                d.rectangle([bx0, by0, bx0 + bw, by0 + bh], fill=rgba((255, 255, 225), a), outline=rgba((110, 110, 110), a), width=2)
+                d.text((bx0 + 20, by0 + 18), tp.get("title", ""), font=fT, fill=rgba((20, 20, 20), a))
+                for k, ln in enumerate(lines):
+                    d.text((bx0 + 20, by0 + 66 + k * 38), ln, font=fM, fill=rgba((40, 40, 40), a))
             for dd in s.get("dropdowns", []):  # liste déroulante ouverte sous une cellule
                 if dd.get("arrow_from") is not None and t >= dd["arrow_from"]:
                     for rr in dd.get("arrow_rows", [dd["cell"][0]]):

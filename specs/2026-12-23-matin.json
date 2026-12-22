@@ -1,0 +1,207 @@
+{
+ "theme": "degrade",
+ "layout": "banner",
+ "music": "marimba",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "VALIDATION • 6H",
+ "file": "Carburant_Projet_Tshikapa.xlsx",
+ "hook": "Ils tapent « 40 L » au lieu de 40 ? Guide-les AVANT l'erreur",
+ "question": "Carnet de carburant à Tshikapa : chaque chauffeur note lui-même ses litres",
+ "headers": [
+  "Véhicule",
+  "Chauffeur",
+  "Litres"
+ ],
+ "col_ratio": [
+  0.3,
+  0.4,
+  0.3
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "TS-101",
+   "Mbuyi",
+   "45"
+  ],
+  [
+   "TS-102",
+   "Kabamba",
+   "60"
+  ],
+  [
+   "TS-103",
+   "Tshibola",
+   "38"
+  ],
+  [
+   "TS-104",
+   "Mukendi",
+   ""
+  ],
+  [
+   "TS-105",
+   "Kanku",
+   "52"
+  ],
+  [
+   "TS-106",
+   "Ilunga",
+   ""
+  ],
+  [
+   "TS-107",
+   "Mujinga",
+   "41"
+  ],
+  [
+   "TS-108",
+   "Ntumba",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne la colonne Litres (C2:C9)"
+  },
+  {
+   "at": 9.2,
+   "text": "2. Ouvre l'onglet Message de saisie :",
+   "path": [
+    "Données",
+    "Validation des données",
+    "Message de saisie"
+   ]
+  },
+  {
+   "at": 11.4,
+   "text": "3. Un titre, un petit message, puis OK"
+  },
+  {
+   "at": 13.3,
+   "text": "4. Clique sur une case : la bulle s'affiche !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    2,
+    9,
+    2
+   ],
+   "until": 13.3
+  },
+  {
+   "at": 13.3,
+   "cell": [
+    5,
+    2
+   ],
+   "until": 15.3
+  },
+  {
+   "at": 15.3,
+   "cell": [
+    7,
+    2
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "at": 11.4,
+   "until": 13.2,
+   "title": "Validation des données",
+   "icon": "none",
+   "message": "Titre : Litres\nMessage : Entre 1 et 80, chiffres seulement (sans « L »)",
+   "buttons": [
+    "OK",
+    "Annuler"
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "at": 13.5,
+   "until": 15.3,
+   "cell": [
+    5,
+    2
+   ],
+   "title": "Litres",
+   "message": "Entre 1 et 80, chiffres seulement (sans « L »)",
+   "w": 480
+  },
+  {
+   "at": 15.5,
+   "cell": [
+    7,
+    2
+   ],
+   "title": "Litres",
+   "message": "Entre 1 et 80, chiffres seulement (sans « L »)",
+   "w": 480
+  }
+ ],
+ "fills": [
+  {
+   "at": 14.6,
+   "cells": [
+    [
+     5,
+     2,
+     "47"
+    ]
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 14.6,
+   "rows": [
+    5
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    226,
+    239,
+    218
+   ],
+   "color": [
+    16,
+    80,
+    46
+   ]
+  }
+ ],
+ "result_caption": "Plus de « 40 L » : la consigne s'affiche dans la case !",
+ "explain": [
+  [
+   "La bulle apparaît dès qu'on clique la case",
+   "yellow"
+  ],
+  [
+   "Rien n'est bloqué : c'est un guide, pas un verrou",
+   "blue"
+  ],
+  [
+   "Ajoute une règle 1 à 80 pour refuser le reste",
+   "green"
+  ],
+  [
+   "Parfait pour un fichier partagé avec l'équipe",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quelle consigne mettrais-tu dans ta bulle ?\nÉcris-la en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

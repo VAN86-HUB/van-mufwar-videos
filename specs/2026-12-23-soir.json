@@ -1,0 +1,351 @@
+{
+ "theme": "ardoise",
+ "layout": "card",
+ "music": "piano",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "FORMULES DYNAMIQUES • 18H",
+ "file": "Inscriptions_Kolwezi.xlsx",
+ "hook": "Deux listes d'élèves à fusionner ? Arrête le copier-coller !",
+ "question": "École à Kolwezi : une liste par site, il faut UNE liste triée pour l'appel",
+ "headers": [
+  "Site Manika",
+  "Site Mutoshi",
+  "Tous (triés)"
+ ],
+ "col_ratio": [
+  0.32,
+  0.32,
+  0.36
+ ],
+ "rows": [
+  [
+   "Kasongo Ruth",
+   "Banza Esther",
+   ""
+  ],
+  [
+   "Mwamba Joël",
+   "Ngoy David",
+   ""
+  ],
+  [
+   "Ilunga Sarah",
+   "Mutombo Lydie",
+   ""
+  ],
+  [
+   "Kyungu Paul",
+   "Kalenga Marc",
+   ""
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   "",
+   "",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. ASSEMB.V empile les 2 listes",
+   "fx": "=ASSEMB.V(A2:A5;B2:B5)",
+   "fx_dur": 2.0
+  },
+  {
+   "at": 10.9,
+   "text": "2. Entoure-la de TRIER",
+   "fx": "=TRIER(ASSEMB.V(A2:A5;B2:B5))",
+   "fx_dur": 2.0
+  },
+  {
+   "at": 13.6,
+   "text": "8 élèves, de A à Z, en 1 formule !"
+  }
+ ],
+ "fx_after": [
+  13.0,
+  "=TRIER(ASSEMB.V(A2:A5;B2:B5))"
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    2
+   ],
+   "until": 13.6
+  }
+ ],
+ "fills": [
+  {
+   "at": 9.6,
+   "cells": [
+    [
+     2,
+     2,
+     "Kasongo Ruth"
+    ],
+    [
+     3,
+     2,
+     "Mwamba Joël"
+    ],
+    [
+     4,
+     2,
+     "Ilunga Sarah"
+    ],
+    [
+     5,
+     2,
+     "Kyungu Paul"
+    ],
+    [
+     6,
+     2,
+     "Banza Esther"
+    ],
+    [
+     7,
+     2,
+     "Ngoy David"
+    ],
+    [
+     8,
+     2,
+     "Mutombo Lydie"
+    ],
+    [
+     9,
+     2,
+     "Kalenga Marc"
+    ]
+   ],
+   "stagger": 0.09
+  },
+  {
+   "at": 13.0,
+   "cells": [
+    [
+     2,
+     2,
+     "Banza Esther"
+    ],
+    [
+     3,
+     2,
+     "Ilunga Sarah"
+    ],
+    [
+     4,
+     2,
+     "Kalenga Marc"
+    ],
+    [
+     5,
+     2,
+     "Kasongo Ruth"
+    ],
+    [
+     6,
+     2,
+     "Kyungu Paul"
+    ],
+    [
+     7,
+     2,
+     "Mutombo Lydie"
+    ],
+    [
+     8,
+     2,
+     "Mwamba Joël"
+    ],
+    [
+     9,
+     2,
+     "Ngoy David"
+    ]
+   ],
+   "stagger": 0.06
+  }
+ ],
+ "paints": [
+  {
+   "at": 10.0,
+   "rows": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "cols": [
+    0
+   ],
+   "fill": [
+    221,
+    235,
+    247
+   ],
+   "color": [
+    31,
+    78,
+    121
+   ],
+   "stagger": 0.05
+  },
+  {
+   "at": 10.0,
+   "rows": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "cols": [
+    1
+   ],
+   "fill": [
+    252,
+    228,
+    214
+   ],
+   "color": [
+    150,
+    60,
+    10
+   ],
+   "stagger": 0.05
+  },
+  {
+   "at": 10.0,
+   "rows": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    221,
+    235,
+    247
+   ],
+   "color": [
+    31,
+    78,
+    121
+   ],
+   "stagger": 0.09
+  },
+  {
+   "at": 10.36,
+   "rows": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    252,
+    228,
+    214
+   ],
+   "color": [
+    150,
+    60,
+    10
+   ],
+   "stagger": 0.09
+  },
+  {
+   "at": 13.0,
+   "rows": [
+    3,
+    5,
+    6,
+    8
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    221,
+    235,
+    247
+   ],
+   "color": [
+    31,
+    78,
+    121
+   ],
+   "stagger": 0.06
+  },
+  {
+   "at": 13.0,
+   "rows": [
+    2,
+    4,
+    7,
+    9
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    252,
+    228,
+    214
+   ],
+   "color": [
+    150,
+    60,
+    10
+   ],
+   "stagger": 0.06
+  }
+ ],
+ "result_caption": "Bleu = Manika, orange = Mutoshi : tout est mélangé et trié !",
+ "explain": [
+  [
+   "ASSEMB.V = empiler verticalement",
+   "yellow"
+  ],
+  [
+   "Ajoute un élève en A ou B, la liste suit seule",
+   "blue"
+  ],
+  [
+   "Plages vides ? Mets FILTRE autour pour ôter les 0",
+   "green"
+  ],
+  [
+   "Excel 365 / 2024 (VSTACK en anglais)",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu as quelles listes à fusionner ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}
