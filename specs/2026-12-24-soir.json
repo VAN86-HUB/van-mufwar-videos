@@ -1,0 +1,249 @@
+{
+ "theme": "bleu_nuit",
+ "layout": "laptop",
+ "music": "rumba",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "LOGIQUE • 18H",
+ "file": "Ventes_Gbadolite.xlsx",
+ "hook": "Ton SI affiche #VALEUR! dès que le mot n'est pas là ? Voici la parade",
+ "question": "Quincaillerie à Gbadolite : repérer les ventes à crédit écrites dans la note",
+ "headers": [
+  "Client",
+  "Note",
+  "Prix $",
+  "Statut"
+ ],
+ "col_ratio": [
+  0.26,
+  0.34,
+  0.14,
+  0.26
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Kengo Alain",
+   "Tôles, cash",
+   "90",
+   ""
+  ],
+  [
+   "Ndima Claire",
+   "Ciment, crédit",
+   "48",
+   ""
+  ],
+  [
+   "Yangba Ruth",
+   "Clous, Crédit 15 j",
+   "22",
+   ""
+  ],
+  [
+   "Zamba Didier",
+   "Fer à béton, payé",
+   "64",
+   ""
+  ],
+  [
+   "Mbilo Esther",
+   "Peinture, Crédit",
+   "35",
+   ""
+  ],
+  [
+   "Mongbo Jean",
+   "Tuyaux, cash",
+   "27",
+   ""
+  ],
+  [
+   "Sengi Marthe",
+   "Serrure, à crédit",
+   "18",
+   ""
+  ],
+  [
+   "Ndolo Pierre",
+   "Brouette, cash",
+   "55",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Le piège : CHERCHE seul",
+   "fx": "=SI(CHERCHE(\"crédit\";B2);\"À encaisser\";\"Payé\")",
+   "fx_dur": 2.2
+  },
+  {
+   "at": 10.3,
+   "text": "2. Entoure-le avec ESTNUM( )",
+   "fx": "=SI(ESTNUM(CHERCHE(\"crédit\";B2));\"À encaisser\";\"Payé\")",
+   "fx_dur": 2.0
+  },
+  {
+   "at": 12.9,
+   "text": "3. Double-clic sur la poignée de recopie"
+  },
+  {
+   "at": 14.4,
+   "text": "4 ventes à crédit : 123 $ à encaisser"
+  }
+ ],
+ "fx_after": [
+  12.4,
+  "=SI(ESTNUM(CHERCHE(\"crédit\";B2));\"À encaisser\";\"Payé\")"
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    3
+   ],
+   "until": 12.9
+  },
+  {
+   "at": 12.9,
+   "range": [
+    2,
+    3,
+    9,
+    3
+   ],
+   "until": 14.4
+  }
+ ],
+ "fills": [
+  {
+   "at": 9.8,
+   "cells": [
+    [
+     2,
+     3,
+     "#VALEUR!"
+    ]
+   ]
+  },
+  {
+   "at": 12.4,
+   "cells": [
+    [
+     2,
+     3,
+     "Payé"
+    ]
+   ]
+  },
+  {
+   "at": 13.1,
+   "cells": [
+    [
+     3,
+     3,
+     "À encaisser"
+    ],
+    [
+     4,
+     3,
+     "À encaisser"
+    ],
+    [
+     5,
+     3,
+     "Payé"
+    ],
+    [
+     6,
+     3,
+     "À encaisser"
+    ],
+    [
+     7,
+     3,
+     "Payé"
+    ],
+    [
+     8,
+     3,
+     "À encaisser"
+    ],
+    [
+     9,
+     3,
+     "Payé"
+    ]
+   ],
+   "stagger": 0.1
+  }
+ ],
+ "paints": [
+  {
+   "at": 9.8,
+   "rows": [
+    2
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    255,
+    220,
+    220
+   ],
+   "color": [
+    200,
+    30,
+    30
+   ],
+   "until": 12.4
+  },
+  {
+   "at": 14.4,
+   "rows": [
+    3,
+    4,
+    6,
+    8
+   ],
+   "fill": [
+    255,
+    236,
+    179
+   ],
+   "color": [
+    150,
+    80,
+    0
+   ],
+   "stagger": 0.15
+  }
+ ],
+ "result_caption": "Crédit ou crédit : toutes les ventes à crédit sont repérées !",
+ "explain": [
+  [
+   "CHERCHE donne la position du mot… ou #VALEUR!",
+   "yellow"
+  ],
+  [
+   "ESTNUM change ça en VRAI / FAUX",
+   "blue"
+  ],
+  [
+   "CHERCHE ignore les majuscules",
+   "green"
+  ],
+  [
+   "Marche aussi avec « avance » ou « reste »",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quel mot veux-tu repérer dans tes notes ?\nÉcris-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

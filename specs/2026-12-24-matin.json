@@ -1,0 +1,265 @@
+{
+ "theme": "violet",
+ "layout": "classic",
+ "music": "percussions",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "GRAPHIQUE • 6H",
+ "file": "Inscriptions_Institut_Kenge.xlsx",
+ "hook": "Ton graphique ressemble à des escaliers cassés ? Range-le en 1 clic",
+ "question": "Institut à Kenge : élèves inscrits par section, le graphique est en désordre",
+ "headers": [
+  "Section",
+  "Inscrits"
+ ],
+ "col_ratio": [
+  0.6,
+  0.4
+ ],
+ "right_cols": [
+  1
+ ],
+ "rows": [
+  [
+   "Pédagogie",
+   "84"
+  ],
+  [
+   "Commerciale",
+   "126"
+  ],
+  [
+   "Couture",
+   "38"
+  ],
+  [
+   "Mécanique",
+   "95"
+  ],
+  [
+   "Électricité",
+   "71"
+  ],
+  [
+   "Nutrition",
+   "52"
+  ]
+ ],
+ "charts": [
+  {
+   "at": 4.2,
+   "until": 11.8,
+   "labels": [
+    "Pédagogie",
+    "Commerciale",
+    "Couture",
+    "Mécanique",
+    "Électricité",
+    "Nutrition"
+   ],
+   "values": [
+    84,
+    126,
+    38,
+    95,
+    71,
+    52
+   ],
+   "title": "Inscrits par section",
+   "color": [
+    124,
+    58,
+    237
+   ]
+  },
+  {
+   "at": 11.8,
+   "labels": [
+    "Commerciale",
+    "Mécanique",
+    "Pédagogie",
+    "Électricité",
+    "Nutrition",
+    "Couture"
+   ],
+   "values": [
+    126,
+    95,
+    84,
+    71,
+    52,
+    38
+   ],
+   "title": "Inscrits par section",
+   "color": [
+    124,
+    58,
+    237
+   ],
+   "hl_color": [
+    244,
+    114,
+    182
+   ],
+   "highlight": 0,
+   "highlight_at": 13.4
+  }
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Clique une case de la colonne Inscrits"
+  },
+  {
+   "at": 9.2,
+   "text": "2. Trie du plus grand au plus petit :",
+   "path": [
+    "Données",
+    "Trier du plus grand au plus petit"
+   ]
+  },
+  {
+   "at": 11.8,
+   "text": "3. Le tableau ET le graphique se rangent !"
+  },
+  {
+   "at": 13.4,
+   "text": "Commerciale en tête : 126 élèves"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    3,
+    1
+   ],
+   "until": 11.8
+  },
+  {
+   "at": 11.8,
+   "range": [
+    2,
+    0,
+    7,
+    1
+   ],
+   "until": 13.4
+  },
+  {
+   "at": 13.4,
+   "cell": [
+    2,
+    1
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 11.8,
+   "cells": [
+    [
+     2,
+     0,
+     "Commerciale"
+    ],
+    [
+     2,
+     1,
+     "126"
+    ],
+    [
+     3,
+     0,
+     "Mécanique"
+    ],
+    [
+     3,
+     1,
+     "95"
+    ],
+    [
+     4,
+     0,
+     "Pédagogie"
+    ],
+    [
+     4,
+     1,
+     "84"
+    ],
+    [
+     5,
+     0,
+     "Électricité"
+    ],
+    [
+     5,
+     1,
+     "71"
+    ],
+    [
+     6,
+     0,
+     "Nutrition"
+    ],
+    [
+     6,
+     1,
+     "52"
+    ],
+    [
+     7,
+     0,
+     "Couture"
+    ],
+    [
+     7,
+     1,
+     "38"
+    ]
+   ],
+   "stagger": 0.05
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.4,
+   "rows": [
+    2
+   ],
+   "fill": [
+    250,
+    232,
+    255
+   ],
+   "color": [
+    134,
+    25,
+    143
+   ]
+  }
+ ],
+ "result_caption": "Du plus grand au plus petit : le classement saute aux yeux !",
+ "explain": [
+  [
+   "Trier les données = trier les barres",
+   "yellow"
+  ],
+  [
+   "Bouton Z-A : le plus grand en premier",
+   "blue"
+  ],
+  [
+   "Bouton A-Z pour l'ordre inverse",
+   "green"
+  ],
+  [
+   "Clique UNE case, pas toute la colonne",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quel graphique fais-tu le plus souvent ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

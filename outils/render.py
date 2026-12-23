@@ -13,7 +13,7 @@ Deux modes :
      "steps": [{"at": 7.5, "text": "...", "keys": ["Ctrl","E"] | "path": ["Accueil","..."], "fx": "texte tapé"}]
      "select": [{"at": 7.5, "cell": [ligne, col]} | {"at": .., "range": [l1, c1, l2, c2]}]  (lignes Excel, col 0 = A)
      "fills":  [{"at": 9.0, "cells": [[ligne, col, "valeur"], ...], "stagger": 0.12}]
-     "paints": [{"at": 14.0, "rows": [3, 5], "cols": [0,1,2] (défaut : toutes), "fill": [r,g,b], "color": [r,g,b], "stagger": 0.2}]
+     "paints": [{"at": 14.0, "rows": [3, 5], "cols": [0,1,2] (défaut : toutes), "fill": [r,g,b], "color": [r,g,b], "stagger": 0.2, "until": (facultatif)}]
      "charts": [{"at": 10, "labels": [..], "values": [..], "title": "..", "highlight": 5, "highlight_at": 12}]
        (graphique en colonnes qui apparaît sous la fenêtre, ou dans "box": [x0,y0,x1,y1])
        ("color"/"hl_color" : couleurs des barres ; "select_all"/"select_one": [début, fin] = poignées de sélection)
@@ -600,7 +600,7 @@ def main(spec_path, out_path):
         res = None
         for p in paints:
             cols = p.get("cols", list(range(ncols)))
-            if c not in cols: continue
+            if c not in cols or t >= p.get("until", 1e9): continue
             for k, rr in enumerate(p["rows"]):
                 at = p["at"] + k * p.get("stagger", 0)
                 if rr == r_excel and t >= at: res = (p, ease((t - at) / 0.4))
