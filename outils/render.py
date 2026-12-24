@@ -48,6 +48,8 @@ Deux modes :
        (segment de TCD ; à pick_at seuls les boutons de pick restent actifs — combiner avec un 2e pivot "no_slide": true)
      "tips": [{"at": 13.4, "until": 15.3, "cell": [5, 2], "title": "Litres", "message": "..", "w": 500}]
        (bulle jaune « Message de saisie » de la validation des données, affichée sous la cellule)
+     "status": [{"at": 12.0, "until": 14.6, "text": "Moyenne : …  Nb : 8  Somme : …", "glow": true}]
+       (barre d'état en bas de la fenêtre : « Prêt » à gauche, statistiques de la sélection à droite)
 """
 import json, math, os, subprocess, sys, wave
 import numpy as np
@@ -530,6 +532,7 @@ def main(spec_path, out_path):
     nrows_total = len(rows) + (3 if mode == "formula" else 1)
     grid_top = wy + 80 + 70
     wh = 80 + 70 + rowh * (nrows_total + 1) + 10
+    stat_h = 58 if s.get("status") else 0; wh += stat_h  # barre d'état Excel (facultative)
     res_row = len(rows) + 3
     res_col = s.get("result_col", ncols - 1)
     hl_col, hl_val, sum_col = s.get("criteria_col"), s.get("criteria_value"), s.get("sum_col")
@@ -796,6 +799,22 @@ def main(spec_path, out_path):
                         pp = (t - sc_["pick_at"]) / 0.5; d.ellipse([ix0 + iw / 2 - 40 * pp - 10, (iy0 + iy1) / 2 - 40 * pp - 10, ix0 + iw / 2 + 40 * pp + 10, (iy0 + iy1) / 2 + 40 * pp + 10], outline=rgba(TH["sel"], a * (1 - pp)), width=4)
                     d.rounded_rectangle([ix0, iy0, ix0 + iw, iy1], 8, fill=rgba(on_c if on else off_c, a), outline=rgba((120, 150, 190) if on else (205, 205, 205), a), width=2)
                     fi_ = font(30, True); d.text((ix0 + (iw - d.textlength(it, font=fi_)) / 2, (iy0 + iy1) / 2 - 18), it, font=fi_, fill=rgba((30, 30, 30) if on else (160, 160, 160), a))
+            if s.get("status"):  # barre d'état en bas de la fenêtre : « Prêt » + Moyenne / Nb / Somme…
+                sy0 = wy + wh - stat_h; sy1 = wy + wh
+                d.rectangle([wx + 2, sy0, wx + ww - 2, sy1 - 12], fill=TH["hdr"])
+                d.rounded_rectangle([wx, sy1 - 24, wx + ww, sy1], 20, fill=TH["hdr"]); d.line([wx, sy0, wx + ww, sy0], fill=TH["grid"], width=2)
+                d.text((wx + 22, sy0 + 13), "Prêt", font=font(26), fill=TH["hdr_fg"])
+                cur_st = None
+                for st_ in s["status"]:
+                    if st_["at"] <= t < st_.get("until", 1e9): cur_st = st_
+                if cur_st:
+                    a = ease((t - cur_st["at"]) / 0.4); txt = cur_st["text"]; fz_ = 28
+                    while fz_ > 18 and d.textlength(txt, font=font(fz_, True)) > ww - 150: fz_ -= 1
+                    fs_ = font(fz_, True); tw_ = d.textlength(txt, font=fs_); tx_ = wx + ww - 24 - tw_
+                    if cur_st.get("glow", True):
+                        g = 0.5 + 0.5 * math.sin((t - cur_st["at"]) * 5)
+                        for k in range(3): td.rounded_rectangle([tx_ - 14 - 4 * k, sy0 + 4 - 4 * k, wx + ww - 10 + 4 * k, sy1 - 4 + 4 * k], 10, outline=rgba(TH["sel"], (0.55 - 0.15 * k) * g * a), width=3)
+                    d.text((tx_, sy0 + (stat_h - fz_) / 2 - 3), txt, font=fs_, fill=rgba(TH["txt"], a))
             for tp in s.get("tips", []):  # bulle « Message de saisie » (validation des données) sous une cellule
                 if not (tp["at"] <= t < tp.get("until", 1e9)): continue
                 rr, cc = tp["cell"]; x0, y0, x1, y1 = cell_xy(cc, rr)

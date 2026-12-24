@@ -1,0 +1,275 @@
+{
+ "theme": "epure",
+ "layout": "card",
+ "music": "lofi_nuit",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "SOMME FILTRÉE • 18H",
+ "file": "Budget_Mariage_Mweka.xlsx",
+ "hook": "Tu filtres ton tableau… mais le total ne bouge pas ? Le piège de SOMME",
+ "question": "Mariage coutumier à Mweka : combien coûte seulement la nourriture ?",
+ "headers": [
+  "Poste",
+  "Catégorie",
+  "Montant $"
+ ],
+ "col_ratio": [
+  0.38,
+  0.32,
+  0.3
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Chèvres (3)",
+   "Nourriture",
+   "180"
+  ],
+  [
+   "Chaises louées",
+   "Salle",
+   "60"
+  ],
+  [
+   "Riz 50 kg",
+   "Nourriture",
+   "55"
+  ],
+  [
+   "Bières",
+   "Boisson",
+   "120"
+  ],
+  [
+   "Sono + DJ",
+   "Musique",
+   "90"
+  ],
+  [
+   "Poisson salé",
+   "Nourriture",
+   "45"
+  ],
+  [
+   "Bâche",
+   "Salle",
+   "40"
+  ],
+  [
+   "Jus et eau",
+   "Boisson",
+   "35"
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   "TOTAL",
+   "",
+   "625"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Total avec SOMME : 625 $",
+   "fx": "=SOMME(C2:C9)",
+   "fx_dur": 1.0
+  },
+  {
+   "at": 8.6,
+   "text": "2. Filtre la Catégorie › Nourriture",
+   "fx": "=SOMME(C2:C9)",
+   "fx_dur": 0.01
+  },
+  {
+   "at": 10.3,
+   "text": "SOMME compte encore les lignes cachées !",
+   "fx": "=SOMME(C2:C9)",
+   "fx_dur": 0.01
+  },
+  {
+   "at": 11.6,
+   "text": "3. Remplace par SOUS.TOTAL(9;…)",
+   "fx": "=SOUS.TOTAL(9;C2:C9)",
+   "fx_dur": 1.6
+  },
+  {
+   "at": 13.4,
+   "text": "Filtre Boisson : le total suit tout seul",
+   "fx": "=SOUS.TOTAL(9;C2:C9)",
+   "fx_dur": 0.01
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    11,
+    2
+   ]
+  }
+ ],
+ "dropdowns": [
+  {
+   "at": 99,
+   "until": 99,
+   "cell": [
+    1,
+    0
+   ],
+   "items": [],
+   "arrow_from": 8.6,
+   "arrow_rows": [
+    1
+   ]
+  },
+  {
+   "at": 8.8,
+   "until": 10.2,
+   "cell": [
+    1,
+    1
+   ],
+   "x": [
+    400,
+    860
+   ],
+   "items": [
+    "☐ (Sélectionner tout)",
+    "☐ Boisson",
+    "☐ Musique",
+    "☑ Nourriture",
+    "☐ Salle"
+   ],
+   "pick": 3,
+   "hover_after": 0.8,
+   "arrow_from": 8.6,
+   "arrow_rows": [
+    1
+   ],
+   "funnel_from": 10.2
+  },
+  {
+   "at": 99,
+   "until": 99,
+   "cell": [
+    1,
+    2
+   ],
+   "items": [],
+   "arrow_from": 8.6,
+   "arrow_rows": [
+    1
+   ]
+  }
+ ],
+ "filters": [
+  {
+   "at": 10.2,
+   "keep": [
+    2,
+    4,
+    7,
+    10,
+    11
+   ],
+   "until": 13.9
+  },
+  {
+   "at": 13.9,
+   "keep": [
+    5,
+    9,
+    10,
+    11
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 13.3,
+   "cells": [
+    [
+     11,
+     2,
+     "280"
+    ]
+   ]
+  },
+  {
+   "at": 13.9,
+   "cells": [
+    [
+     11,
+     2,
+     "155"
+    ]
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 10.3,
+   "rows": [
+    11
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    254,
+    226,
+    226
+   ],
+   "color": [
+    185,
+    28,
+    28
+   ],
+   "until": 13.3
+  },
+  {
+   "at": 13.3,
+   "rows": [
+    11
+   ],
+   "fill": [
+    209,
+    250,
+    229
+   ],
+   "color": [
+    4,
+    120,
+    87
+   ]
+  }
+ ],
+ "result_caption": "Nourriture 280 $, boissons 155 $ : le total suit le filtre !",
+ "explain": [
+  [
+   "9 = somme des lignes visibles seulement",
+   "yellow"
+  ],
+  [
+   "109 ignore aussi les lignes masquées à la main",
+   "blue"
+  ],
+  [
+   "Alt+= sous un tableau filtré l'écrit pour toi",
+   "green"
+  ],
+  [
+   "1 = moyenne, 2 = compter, 4 = max",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quel piège Excel t'a déjà eu ?\nRaconte-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}
