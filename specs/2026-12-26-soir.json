@@ -1,0 +1,257 @@
+{
+ "theme": "ardoise",
+ "layout": "laptop",
+ "music": "percussions",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "DATES • 18H",
+ "file": "Releve_MobileMoney_Kindu.xlsx",
+ "hook": "20261128… ton logiciel exporte les dates comme ça ? Répare-les en 1 formule",
+ "question": "Agent Mobile Money à Kindu : transformer 20261128 en vraie date",
+ "headers": [
+  "Date brute",
+  "Client",
+  "USD",
+  "Vraie date"
+ ],
+ "col_ratio": [
+  0.24,
+  0.3,
+  0.18,
+  0.28
+ ],
+ "right_cols": [
+  2,
+  3
+ ],
+ "rows": [
+  [
+   "20261128",
+   "Byamungu Eric",
+   "70",
+   ""
+  ],
+  [
+   "20261203",
+   "Amisi Jeanne",
+   "50",
+   ""
+  ],
+  [
+   "20261207",
+   "Lokando Pierre",
+   "120",
+   ""
+  ],
+  [
+   "20261212",
+   "Ramazani Aline",
+   "35",
+   ""
+  ],
+  [
+   "20261218",
+   "Kalunga Moïse",
+   "80",
+   ""
+  ],
+  [
+   "20261221",
+   "Feza Mireille",
+   "60",
+   ""
+  ],
+  [
+   "20261224",
+   "Saleh Omari",
+   "150",
+   ""
+  ],
+  [
+   "20261226",
+   "Asumani Rose",
+   "45",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Le piège : format Date sur 20261128",
+   "fx": "=A2",
+   "fx_dur": 0.8
+  },
+  {
+   "at": 9.6,
+   "text": "2. Découpe année, mois et jour",
+   "fx": "=DATE(GAUCHE(A2;4);STXT(A2;5;2);DROITE(A2;2))",
+   "fx_dur": 2.4
+  },
+  {
+   "at": 12.6,
+   "text": "3. Double-clic sur la poignée de recopie"
+  },
+  {
+   "at": 14.2,
+   "text": "8 vraies dates, prêtes à trier et filtrer !"
+  }
+ ],
+ "fx_after": [
+  12.2,
+  "=DATE(GAUCHE(A2;4);STXT(A2;5;2);DROITE(A2;2))"
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    3
+   ],
+   "until": 12.6
+  },
+  {
+   "at": 12.6,
+   "range": [
+    2,
+    3,
+    9,
+    3
+   ],
+   "until": 14.2
+  }
+ ],
+ "fills": [
+  {
+   "at": 8.6,
+   "cells": [
+    [
+     2,
+     3,
+     "########"
+    ]
+   ]
+  },
+  {
+   "at": 12.2,
+   "cells": [
+    [
+     2,
+     3,
+     "28/11/2026"
+    ]
+   ]
+  },
+  {
+   "at": 12.8,
+   "cells": [
+    [
+     3,
+     3,
+     "03/12/2026"
+    ],
+    [
+     4,
+     3,
+     "07/12/2026"
+    ],
+    [
+     5,
+     3,
+     "12/12/2026"
+    ],
+    [
+     6,
+     3,
+     "18/12/2026"
+    ],
+    [
+     7,
+     3,
+     "21/12/2026"
+    ],
+    [
+     8,
+     3,
+     "24/12/2026"
+    ],
+    [
+     9,
+     3,
+     "26/12/2026"
+    ]
+   ],
+   "stagger": 0.1
+  }
+ ],
+ "paints": [
+  {
+   "at": 8.6,
+   "rows": [
+    2
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    255,
+    220,
+    220
+   ],
+   "color": [
+    200,
+    30,
+    30
+   ],
+   "until": 12.2
+  },
+  {
+   "at": 14.2,
+   "rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    205,
+    228,
+    255
+   ],
+   "color": [
+    20,
+    60,
+    140
+   ],
+   "stagger": 0.08
+  }
+ ],
+ "result_caption": "Du 28/11 au 26/12/2026 : Excel les comprend enfin !",
+ "explain": [
+  [
+   "GAUCHE(A2;4) = l'année 2026",
+   "yellow"
+  ],
+  [
+   "STXT(A2;5;2) = le mois 11",
+   "blue"
+  ],
+  [
+   "DROITE(A2;2) = le jour 28",
+   "green"
+  ],
+  [
+   "Sans formule : Données › Convertir › Date AMJ",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Ton logiciel exporte quel format bizarre ?\nMontre-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

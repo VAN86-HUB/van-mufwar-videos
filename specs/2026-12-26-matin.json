@@ -1,0 +1,212 @@
+{
+ "theme": "soleil",
+ "layout": "classic",
+ "music": "marimba",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "MISE EN FORME • 6H",
+ "file": "Notes_Maths_Lodja.xlsx",
+ "hook": "Qui est au-dessus de la moyenne ? Excel te le montre en 1 clic",
+ "question": "École à Lodja : repérer les élèves au-dessus de la moyenne de la classe",
+ "headers": [
+  "N°",
+  "Élève",
+  "Note /20"
+ ],
+ "col_ratio": [
+  0.14,
+  0.56,
+  0.3
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "1",
+   "Okitundu Grâce",
+   "14"
+  ],
+  [
+   "2",
+   "Shako Daniel",
+   "9"
+  ],
+  [
+   "3",
+   "Lomami Ruth",
+   "16"
+  ],
+  [
+   "4",
+   "Onema Paul",
+   "11"
+  ],
+  [
+   "5",
+   "Wembo Sarah",
+   "12"
+  ],
+  [
+   "6",
+   "Diumi Joseph",
+   "7"
+  ],
+  [
+   "7",
+   "Omba Esther",
+   "15"
+  ],
+  [
+   "8",
+   "Tshomba Marc",
+   "10"
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   "",
+   "Moyenne de la classe",
+   "11,75"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne les notes (C2:C9)"
+  },
+  {
+   "at": 9.2,
+   "text": "2. Mise en forme conditionnelle :",
+   "path": [
+    "Accueil",
+    "Mise en forme cond.",
+    "Règles des valeurs",
+    "Au-dessus de la moyenne"
+   ]
+  },
+  {
+   "at": 11.8,
+   "text": "3. Choisis Remplissage vert, puis OK"
+  },
+  {
+   "at": 13.4,
+   "text": "4 élèves au-dessus de 11,75 !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    2,
+    9,
+    2
+   ],
+   "until": 13.4
+  }
+ ],
+ "alerts": [
+  {
+   "at": 11.8,
+   "until": 13.3,
+   "title": "Au-dessus de la moyenne",
+   "message": "Cellules AU-DESSUS de la moyenne\navec Remplissage vert clair et texte vert foncé",
+   "buttons": [
+    "OK",
+    "Annuler"
+   ],
+   "icon": "none"
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.4,
+   "rows": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    198,
+    239,
+    206
+   ],
+   "color": [
+    0,
+    97,
+    0
+   ],
+   "stagger": 0.2
+  },
+  {
+   "at": 14.3,
+   "rows": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "cols": [
+    0,
+    1
+   ],
+   "fill": [
+    232,
+    248,
+    236
+   ],
+   "color": [
+    0,
+    97,
+    0
+   ],
+   "stagger": 0.15
+  },
+  {
+   "at": 13.4,
+   "rows": [
+    11
+   ],
+   "fill": [
+    255,
+    236,
+    179
+   ],
+   "color": [
+    150,
+    80,
+    0
+   ]
+  }
+ ],
+ "result_caption": "Okitundu, Lomami, Wembo et Omba passent devant !",
+ "explain": [
+  [
+   "Excel calcule la moyenne tout seul (11,75)",
+   "yellow"
+  ],
+  [
+   "Change une note : les couleurs suivent",
+   "blue"
+  ],
+  [
+   "Bonus : « En dessous de la moyenne » en rouge",
+   "green"
+  ],
+  [
+   "Marche pour ventes, stock, présences…",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu veux colorer quoi dans ton tableau ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
