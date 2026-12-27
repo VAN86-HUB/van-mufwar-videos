@@ -1,0 +1,252 @@
+{
+ "theme": "wax",
+ "layout": "laptop",
+ "music": "percussions",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "FORMULE DU SOIR",
+ "file": "Factures_Imprimerie_Isiro.xlsx",
+ "hook": "Tu écris B2*C2 trois fois dans la même formule ? Stop !",
+ "question": "Imprimerie à Isiro : remise de 5 % dès 500 $ de commande",
+ "headers": [
+  "Client",
+  "Qté",
+  "Prix ($)",
+  "À payer ($)"
+ ],
+ "col_ratio": [
+  0.38,
+  0.17,
+  0.18,
+  0.27
+ ],
+ "right_cols": [
+  1,
+  2,
+  3
+ ],
+ "rows": [
+  [
+   "Paroisse St Joseph",
+   "2 000",
+   "0,30",
+   ""
+  ],
+  [
+   "École Mapendo",
+   "150",
+   "2,50",
+   ""
+  ],
+  [
+   "Hôtel Uele",
+   "30",
+   "18,00",
+   ""
+  ],
+  [
+   "Boutique Neema",
+   "500",
+   "0,40",
+   ""
+  ],
+  [
+   "Mairie d'Isiro",
+   "1 000",
+   "0,85",
+   ""
+  ],
+  [
+   "Clinique Amani",
+   "300",
+   "1,20",
+   ""
+  ],
+  [
+   "Église CECA",
+   "2 500",
+   "0,25",
+   ""
+  ],
+  [
+   "Pharmacie Bondeko",
+   "80",
+   "6,00",
+   ""
+  ],
+  [
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Total à encaisser",
+   "",
+   "",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sans LET : le même calcul répété 3 fois",
+   "fx": "=SI(B2*C2>=500;B2*C2*0,95;B2*C2)",
+   "fx_dur": 1.6
+  },
+  {
+   "at": 9.6,
+   "text": "2. LET le nomme « ht » une seule fois",
+   "fx": "=LET(ht;B2*C2;SI(ht>=500;ht*0,95;ht))",
+   "fx_dur": 2.0
+  },
+  {
+   "at": 12.4,
+   "text": "3. On recopie, puis on additionne",
+   "fx": "=SOMME(D2:D9)",
+   "fx_dur": 0.9
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    3
+   ]
+  },
+  {
+   "at": 12.4,
+   "cell": [
+    11,
+    3
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 11.7,
+   "cells": [
+    [
+     2,
+     3,
+     "570,00"
+    ],
+    [
+     3,
+     3,
+     "375,00"
+    ],
+    [
+     4,
+     3,
+     "513,00"
+    ],
+    [
+     5,
+     3,
+     "200,00"
+    ],
+    [
+     6,
+     3,
+     "807,50"
+    ],
+    [
+     7,
+     3,
+     "360,00"
+    ],
+    [
+     8,
+     3,
+     "593,75"
+    ],
+    [
+     9,
+     3,
+     "480,00"
+    ]
+   ],
+   "stagger": 0.09
+  },
+  {
+   "at": 13.6,
+   "cells": [
+    [
+     11,
+     3,
+     "3 899,25"
+    ]
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 14.1,
+   "rows": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "cols": [
+    0,
+    3
+   ],
+   "fill": [
+    204,
+    242,
+    238
+   ],
+   "color": [
+    0,
+    105,
+    100
+   ],
+   "stagger": 0.12
+  },
+  {
+   "at": 14.1,
+   "rows": [
+    11
+   ],
+   "cols": [
+    0,
+    3
+   ],
+   "fill": [
+    255,
+    224,
+    178
+   ],
+   "color": [
+    150,
+    60,
+    0
+   ]
+  }
+ ],
+ "result_caption": "4 clients au-dessus de 500 $ ont leur remise : 3 899,25 $ à encaisser",
+ "explain": [
+  [
+   "LET(nom;calcul;formule) : on calcule une seule fois",
+   "yellow"
+  ],
+  [
+   "Plus court à lire, plus facile à corriger",
+   "blue"
+  ],
+  [
+   "Plusieurs noms possibles : LET(ht;…;tva;…;…)",
+   "green"
+  ],
+  [
+   "Excel 2021 / Microsoft 365",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quelle formule veux-tu demain ?\nÉcris-la en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

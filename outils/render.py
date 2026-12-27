@@ -188,6 +188,17 @@ THEMES = {
         key_shadow=(120, 85, 50), path_bg=(255, 226, 120), path_fg=(30, 45, 40),
         layout="laptop", entry="fade", result_style="marker", cta_style="card", music="lofi",
         cta_bg=(24, 36, 31), cta_btn=(200, 120, 40), sig_fg=(245, 245, 235, 210)),
+    "wax": dict(  # pagne wax : indigo profond, motifs orange et turquoise
+        bg=("radial", (34, 40, 120), (12, 14, 52)), pattern="wax", pattern_color=(255, 140, 40, 46),
+        pattern_color2=(40, 200, 190, 34),
+        badge_bg=(255, 140, 40), badge_fg=(20, 20, 60), badge_text="EXCEL EN WAX", font="poppins",
+        cap_fg=(255, 255, 255), accent=(255, 170, 60), accent2=(90, 225, 215), accent3=(255, 230, 120),
+        cap_style="pill", cap_box=(14, 16, 58, 225), cap_anim="slide",
+        win_bar=(200, 80, 20), win_bar_fg=(255, 255, 255), sel=(200, 80, 20), row1=(255, 236, 214),
+        res_fill=(204, 242, 238), res_txt=(0, 105, 100), key_bg=(255, 250, 240), key_fg=(30, 30, 80),
+        key_shadow=(200, 80, 20), path_bg=(40, 170, 160), path_fg=(255, 255, 255),
+        layout="laptop", entry="zoom", result_style="stamp", cta_style="bar", music="percussions",
+        cta_bg=(16, 18, 64), cta_btn=(255, 140, 40), sig_fg=(255, 220, 170, 230)),
 }
 
 def get_theme(name):
@@ -332,6 +343,17 @@ def build_background(th):
                 d.rectangle([0, y, W, y + 18], fill=pc)
                 for x in range(0, W, 80):
                     d.polygon([(x, y + 40), (x + 40, y + 80), (x + 80, y + 40), (x + 40, y + 120)], outline=pc, width=3)
+        elif p == "wax":  # motif pagne : cercles concentriques et losanges en quinconce
+            pc2 = th.get("pattern_color2", pc)
+            for j, y in enumerate(range(0, H + 200, 200)):
+                for i, x in enumerate(range(0, W + 200, 200)):
+                    cx = x + (100 if j % 2 else 0)
+                    if (i + j) % 2 == 0:
+                        for r in (78, 56, 34, 14):
+                            d.ellipse([cx - r, y - r, cx + r, y + r], outline=pc, width=8)
+                    else:
+                        d.polygon([(cx, y - 70), (cx + 70, y), (cx, y + 70), (cx - 70, y)], fill=pc2)
+                        d.ellipse([cx - 16, y - 16, cx + 16, y + 16], fill=pc)
         elif p == "chalk":  # poussière de craie + traces effacées
             for _ in range(26):
                 x, y = int(rng.integers(-200, W)), int(rng.integers(0, H)); w = int(rng.integers(200, 520))

@@ -1,0 +1,213 @@
+{
+ "theme": "lagon",
+ "layout": "classic",
+ "music": "marimba",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "TEXTE • 6H",
+ "file": "Tontine_Butembo.xlsx",
+ "hook": "Qui a payé sa tontine ? Devine sans lire un seul chiffre !",
+ "question": "Tontine de 10 semaines à Butembo : une barre de progression par membre",
+ "headers": [
+  "Membre",
+  "Versés",
+  "Progression (sur 10)"
+ ],
+ "col_ratio": [
+  0.36,
+  0.16,
+  0.48
+ ],
+ "right_cols": [
+  1
+ ],
+ "rows": [
+  [
+   "Kavira Esther",
+   "10",
+   ""
+  ],
+  [
+   "Kambale Jean",
+   "7",
+   ""
+  ],
+  [
+   "Masika Rose",
+   "4",
+   ""
+  ],
+  [
+   "Paluku David",
+   "9",
+   ""
+  ],
+  [
+   "Kahindo Grâce",
+   "2",
+   ""
+  ],
+  [
+   "Muhindo Paul",
+   "6",
+   ""
+  ],
+  [
+   "Mbusa Alain",
+   "8",
+   ""
+  ],
+  [
+   "Kasoki Ruth",
+   "5",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En C2, REPT répète un symbole",
+   "fx": "=REPT(\"●\";B2)&REPT(\"○\";10-B2)",
+   "fx_dur": 2.3
+  },
+  {
+   "at": 10.9,
+   "text": "2. Double-clic sur la poignée : toute la colonne"
+  },
+  {
+   "at": 13.3,
+   "text": "3. D'un coup d'œil : qui est à jour ?"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    2
+   ]
+  },
+  {
+   "at": 10.9,
+   "range": [
+    2,
+    2,
+    9,
+    2
+   ]
+  }
+ ],
+ "fx_after": [
+  10.0,
+  "=REPT(\"●\";B2)&REPT(\"○\";10-B2)"
+ ],
+ "fills": [
+  {
+   "at": 10.0,
+   "cells": [
+    [
+     2,
+     2,
+     "●●●●●●●●●●"
+    ]
+   ]
+  },
+  {
+   "at": 11.4,
+   "cells": [
+    [
+     3,
+     2,
+     "●●●●●●●○○○"
+    ],
+    [
+     4,
+     2,
+     "●●●●○○○○○○"
+    ],
+    [
+     5,
+     2,
+     "●●●●●●●●●○"
+    ],
+    [
+     6,
+     2,
+     "●●○○○○○○○○"
+    ],
+    [
+     7,
+     2,
+     "●●●●●●○○○○"
+    ],
+    [
+     8,
+     2,
+     "●●●●●●●●○○"
+    ],
+    [
+     9,
+     2,
+     "●●●●●○○○○○"
+    ]
+   ],
+   "stagger": 0.15
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.6,
+   "rows": [
+    2
+   ],
+   "fill": [
+    198,
+    239,
+    206
+   ],
+   "color": [
+    0,
+    97,
+    0
+   ]
+  },
+  {
+   "at": 14.2,
+   "rows": [
+    6
+   ],
+   "fill": [
+    255,
+    220,
+    220
+   ],
+   "color": [
+    180,
+    30,
+    30
+   ]
+  }
+ ],
+ "result_caption": "Kavira a tout payé, Kahindo n'en est qu'à 2 sur 10 !",
+ "explain": [
+  [
+   "REPT(\"●\";B2) : un rond plein par versement",
+   "yellow"
+  ],
+  [
+   "10-B2 : les ronds vides qui restent",
+   "blue"
+  ],
+  [
+   "Change B2 : la barre bouge toute seule",
+   "green"
+  ],
+  [
+   "Essaie aussi \"■\" ou \"|\" pour d'autres barres",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel à 6h et 18h !",
+ "comment_cta": "Quelle formule veux-tu demain ?\nÉcris-la en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
