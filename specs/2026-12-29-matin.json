@@ -1,0 +1,180 @@
+{
+ "theme": "degrade",
+ "layout": "banner",
+ "music": "electro",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "VALIDATION • 6H",
+ "file": "Parents_Gemena.xlsx",
+ "hook": "Un numéro à 9 chiffres… et le parent est injoignable ?",
+ "question": "École à Gemena : obliger chaque numéro de téléphone à avoir 10 chiffres",
+ "headers": [
+  "Élève",
+  "Classe",
+  "Tél. parent"
+ ],
+ "col_ratio": [
+  0.4,
+  0.22,
+  0.38
+ ],
+ "rows": [
+  [
+   "Yangongo Esther",
+   "3e B",
+   "0823456781"
+  ],
+  [
+   "Gbema Patrick",
+   "3e B",
+   "0975123408"
+  ],
+  [
+   "Kpama Divine",
+   "4e A",
+   "0813567290"
+  ],
+  [
+   "Ndimba Joël",
+   "4e A",
+   "0856102934"
+  ],
+  [
+   "Zalo Grâce",
+   "5e C",
+   "0991478236"
+  ],
+  [
+   "Mbonzo Josué",
+   "5e C",
+   "0824690175"
+  ],
+  [
+   "Nganzi Ruth",
+   "6e A",
+   "0898213470"
+  ],
+  [
+   "Gbiama Sarah",
+   "6e A",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne la colonne des numéros"
+  },
+  {
+   "at": 9.0,
+   "text": "2. Autoriser : Longueur du texte, égale à 10",
+   "path": [
+    "Données",
+    "Validation des données"
+   ]
+  },
+  {
+   "at": 10.9,
+   "text": "3. Onglet Alerte d'erreur : écris ton message",
+   "path": [
+    "Alerte d'erreur",
+    "Message"
+   ]
+  },
+  {
+   "at": 12.6,
+   "text": "Test : on tape seulement 9 chiffres…",
+   "fx": "081234567"
+  },
+  {
+   "at": 15.6,
+   "text": "Avec 10 chiffres, c'est accepté !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    2,
+    9,
+    2
+   ],
+   "until": 12.6
+  },
+  {
+   "at": 12.6,
+   "cell": [
+    9,
+    2
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "at": 13.4,
+   "until": 15.5,
+   "title": "Numéro invalide",
+   "message": "Le numéro doit avoir 10 chiffres (ex. 0812345670).",
+   "buttons": [
+    "Réessayer",
+    "Annuler"
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 15.6,
+   "cells": [
+    [
+     9,
+     2,
+     "0812345670"
+    ]
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 15.6,
+   "rows": [
+    9
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    220,
+    252,
+    231
+   ],
+   "color": [
+    22,
+    101,
+    52
+   ]
+  }
+ ],
+ "result_caption": "Plus aucun numéro incomplet : Excel refuse 9 ou 11 chiffres !",
+ "explain": [
+  [
+   "Format Texte d'abord : le 0 reste",
+   "yellow"
+  ],
+  [
+   "Longueur = nombre de caractères",
+   "blue"
+  ],
+  [
+   "Valable pour un matricule aussi",
+   "green"
+  ],
+  [
+   "Fini les numéros incomplets !",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quelle saisie veux-tu bloquer dans ton fichier ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

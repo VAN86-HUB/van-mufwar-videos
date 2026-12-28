@@ -1,0 +1,182 @@
+{
+ "theme": "vert_excel",
+ "layout": "card",
+ "music": "piano",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "TCD • 18H",
+ "file": "Depot_Boissons_MbujiMayi.xlsx",
+ "hook": "Ton TCD dit 445 $… mais QUELLES ventes se cachent derrière ?",
+ "question": "Dépôt de boissons à Mbuji-Mayi : retrouver le détail des livraisons de Kabongo",
+ "headers": [
+  "Livreur",
+  "Client",
+  "Montant ($)"
+ ],
+ "col_ratio": [
+  0.3,
+  0.44,
+  0.26
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Kabongo",
+   "Bar Lumière",
+   "120"
+  ],
+  [
+   "Tshibangu",
+   "Hôtel Kasaï",
+   "200"
+  ],
+  [
+   "Mbuyi",
+   "Resto Bonne Mère",
+   "85"
+  ],
+  [
+   "Kabongo",
+   "Bar Tshala",
+   "150"
+  ],
+  [
+   "Mbuyi",
+   "Bar Kanshi",
+   "60"
+  ],
+  [
+   "Tshibangu",
+   "Bar Muya",
+   "90"
+  ],
+  [
+   "Kabongo",
+   "Hôtel Diamant",
+   "175"
+  ],
+  [
+   "Mbuyi",
+   "Buvette Dibindi",
+   "110"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Ton TCD : total des ventes par livreur"
+  },
+  {
+   "at": 9.8,
+   "text": "2. Double-clic sur le montant de Kabongo",
+   "path": [
+    "Double-clic",
+    "445"
+   ]
+  },
+  {
+   "at": 12.6,
+   "text": "Excel crée une nouvelle feuille avec SES ventes !"
+  },
+  {
+   "at": 15.2,
+   "text": "3 livraisons : 120 + 150 + 175 = 445 $"
+  }
+ ],
+ "pivots": [
+  {
+   "at": 7.5,
+   "until": 12.6,
+   "caption": "Somme de Montant ($)",
+   "headers": [
+    "Livreur",
+    "Montant ($)"
+   ],
+   "rows": [
+    [
+     "Kabongo",
+     "445"
+    ],
+    [
+     "Mbuyi",
+     "255"
+    ],
+    [
+     "Tshibangu",
+     "290"
+    ],
+    [
+     "Total général",
+     "990"
+    ]
+   ],
+   "col_ratio": [
+    0.55,
+    0.45
+   ],
+   "first": 0.4,
+   "stagger": 0.25,
+   "highlight": 0,
+   "highlight_at": 10.4
+  },
+  {
+   "at": 12.6,
+   "title": "Feuil3 – Détails (Kabongo)",
+   "caption": "Créé tout seul par le double-clic",
+   "headers": [
+    "Livreur",
+    "Client",
+    "Montant ($)"
+   ],
+   "rows": [
+    [
+     "Kabongo",
+     "Bar Lumière",
+     "120"
+    ],
+    [
+     "Kabongo",
+     "Bar Tshala",
+     "150"
+    ],
+    [
+     "Kabongo",
+     "Hôtel Diamant",
+     "175"
+    ]
+   ],
+   "col_ratio": [
+    0.3,
+    0.44,
+    0.26
+   ],
+   "first": 0.5,
+   "stagger": 0.35,
+   "no_total": true
+  }
+ ],
+ "result_caption": "Le détail des 445 $ en 1 double-clic, sans filtrer !",
+ "explain": [
+  [
+   "Marche sur n'importe quel chiffre du TCD",
+   "yellow"
+  ],
+  [
+   "Cette feuille est une COPIE : supprime-la après",
+   "blue"
+  ],
+  [
+   "Idéal pour vérifier un montant qui paraît bizarre",
+   "green"
+  ],
+  [
+   "Bloqué ? Options du TCD › Afficher les détails",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu utilises déjà les TCD ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

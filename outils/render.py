@@ -33,7 +33,7 @@ Deux modes :
        ("renumber": true = lignes supprimées (Ctrl+-) : les lignes restantes remontent et sont renumérotées, pas de bleu)
      "pivots": [{"at": 10, "caption": "Nombre de Élève", "headers": [..], "rows": [[..], .., [total]], "col_ratio": [..],
                  "first": 0.5, "stagger": 0.35, "highlight": 0, "highlight_at": 15.5, "y": .., "x": [x0, x1]}]
-       (tableau croisé dynamique dans un panneau « Feuil2 » par-dessus la grille ; dernière ligne = Total général)
+       (tableau croisé dynamique dans un panneau « Feuil2 » par-dessus la grille ; dernière ligne = Total général, sauf "no_total": true)
      "pages": [{"at": 4, "until": 7.3, "title": "Aperçu – AVANT", "headers": [..], "col_ratio": [..], "pages": [[[..], ..], ..],
                 "titles_at": 13.2 (facultatif : les titres apparaissent sur les pages 2, 3…), "miss_text": "Titres ?"}]
        (aperçu avant impression : pages côte à côte ; sans titres_at, les pages 2+ montrent un bandeau rouge « Titres ? »)
@@ -925,7 +925,7 @@ def main(spec_path, out_path):
                     ra = 1.0 if ri == 0 else ease((t - pv["at"] - pv.get("first", 0.5) - (ri - 1) * pv.get("stagger", 0.35)) / 0.35)
                     if ra <= 0: continue
                     ry = gy0 + ri * ph_; x = bx0 + 20
-                    last = ri == len(prow)
+                    last = ri == len(prow) and not pv.get("no_total")  # "no_total": true = liste de détails sans Total général
                     if ri == 0 or last: d.rectangle([bx0 + 20, ry, bx1 - 20, ry + ph_], fill=rgba(hdr_bg, a * ra))
                     if hi is not None and ri == hi + 1 and t >= hi_at:
                         d.rectangle([bx0 + 20, ry, bx1 - 20, ry + ph_], fill=rgba(TH["res_fill"], a))
