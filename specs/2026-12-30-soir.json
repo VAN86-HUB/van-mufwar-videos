@@ -1,0 +1,242 @@
+{
+ "theme": "neon",
+ "layout": "laptop",
+ "music": "lofi_nuit",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "DATES • 18H",
+ "file": "Chantier_Kalemie.xlsx",
+ "hook": "Tes ouvriers bossent le samedi… mais Excel ne le compte pas ?",
+ "question": "Chantier à Kalemie : jours travaillés du lundi au samedi (repos le dimanche)",
+ "headers": [
+  "Ouvrier",
+  "Début",
+  "Fin",
+  "Jours"
+ ],
+ "col_ratio": [
+  0.32,
+  0.255,
+  0.255,
+  0.17
+ ],
+ "right_cols": [
+  1,
+  2,
+  3
+ ],
+ "rows": [
+  [
+   "Mutombo Jean",
+   "01/09/2026",
+   "30/09/2026",
+   ""
+  ],
+  [
+   "Kalunga Ruth",
+   "07/09/2026",
+   "26/09/2026",
+   ""
+  ],
+  [
+   "Ilunga Patrick",
+   "01/09/2026",
+   "19/09/2026",
+   ""
+  ],
+  [
+   "Mwamba Esther",
+   "14/09/2026",
+   "30/09/2026",
+   ""
+  ],
+  [
+   "Kitenge Joël",
+   "03/09/2026",
+   "12/09/2026",
+   ""
+  ],
+  [
+   "Nyembo Sarah",
+   "21/09/2026",
+   "30/09/2026",
+   ""
+  ],
+  [
+   "Banza David",
+   "01/09/2026",
+   "30/09/2026",
+   ""
+  ],
+  [
+   "Mulumba Grâce",
+   "10/09/2026",
+   "25/09/2026",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. NB.JOURS.OUVRES enlève aussi les samedis…",
+   "fx": "=NB.JOURS.OUVRES(B2;C2)",
+   "fx_dur": 1.2
+  },
+  {
+   "at": 10.4,
+   "text": "2. Version .INTL, code 11 = repos le dimanche seul",
+   "fx": "=NB.JOURS.OUVRES.INTL(B2;C2;11)",
+   "fx_dur": 1.8
+  },
+  {
+   "at": 13.6,
+   "text": "Les 4 samedis de septembre sont comptés !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    3
+   ]
+  },
+  {
+   "at": 12.6,
+   "range": [
+    2,
+    3,
+    9,
+    3
+   ]
+  }
+ ],
+ "fills": [
+  {
+   "at": 8.9,
+   "cells": [
+    [
+     2,
+     3,
+     "22"
+    ]
+   ]
+  },
+  {
+   "at": 12.4,
+   "cells": [
+    [
+     2,
+     3,
+     "26"
+    ],
+    [
+     3,
+     3,
+     "18"
+    ],
+    [
+     4,
+     3,
+     "17"
+    ],
+    [
+     5,
+     3,
+     "15"
+    ],
+    [
+     6,
+     3,
+     "9"
+    ],
+    [
+     7,
+     3,
+     "9"
+    ],
+    [
+     8,
+     3,
+     "26"
+    ],
+    [
+     9,
+     3,
+     "14"
+    ]
+   ],
+   "stagger": 0.1
+  }
+ ],
+ "paints": [
+  {
+   "at": 9.1,
+   "rows": [
+    2
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    255,
+    205,
+    210
+   ],
+   "color": [
+    183,
+    28,
+    28
+   ],
+   "until": 10.4
+  },
+  {
+   "at": 13.6,
+   "rows": [
+    2,
+    8
+   ],
+   "cols": [
+    0,
+    3
+   ],
+   "fill": [
+    0,
+    90,
+    80
+   ],
+   "color": [
+    0,
+    255,
+    230
+   ],
+   "stagger": 0.15
+  }
+ ],
+ "result_caption": "Mutombo et Banza : 26 jours payés, pas 22 !",
+ "explain": [
+  [
+   "Code 11 = dimanche seul ; 1 = samedi + dimanche",
+   "yellow"
+  ],
+  [
+   "Ou en texte : \"0000001\" (1 = jour de repos)",
+   "blue"
+  ],
+  [
+   "Jours fériés : leur plage en 4e argument",
+   "green"
+  ],
+  [
+   "Le 1er et le dernier jour sont comptés",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tes équipes travaillent le samedi ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h",
+ "fx_after": [
+  12.4,
+  "=NB.JOURS.OUVRES.INTL(B2;C2;11)"
+ ]
+}

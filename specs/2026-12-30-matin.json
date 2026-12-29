@@ -1,0 +1,196 @@
+{
+ "theme": "papier",
+ "layout": "classic",
+ "music": "lofi",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "RACCOURCI • 6H",
+ "file": "Stock_Pagnes_Kananga.xlsx",
+ "hook": "Tu retournes 10 fois dans le menu pour la même couleur ?",
+ "question": "Boutique de pagnes à Kananga : surligner les articles à recommander",
+ "headers": [
+  "Article",
+  "Stock",
+  "Seuil"
+ ],
+ "col_ratio": [
+  0.5,
+  0.25,
+  0.25
+ ],
+ "right_cols": [
+  1,
+  2
+ ],
+ "rows": [
+  [
+   "Wax hollandais",
+   "24",
+   "10"
+  ],
+  [
+   "Super wax",
+   "6",
+   "10"
+  ],
+  [
+   "Java imprimé",
+   "18",
+   "8"
+  ],
+  [
+   "Bazin riche",
+   "3",
+   "5"
+  ],
+  [
+   "Pagne Vlisco",
+   "12",
+   "6"
+  ],
+  [
+   "Tissu kitenge",
+   "15",
+   "10"
+  ],
+  [
+   "Dentelle",
+   "2",
+   "4"
+  ],
+  [
+   "Wax enfant",
+   "9",
+   "5"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Colorie UNE fois la 1re ligne en jaune",
+   "path": [
+    "Accueil",
+    "Couleur de remplissage"
+   ]
+  },
+  {
+   "at": 10.0,
+   "text": "2. Clique sur la ligne suivante… et appuie sur F4",
+   "keys": [
+    "F4"
+   ]
+  },
+  {
+   "at": 12.2,
+   "text": "3. Encore : clic, F4",
+   "keys": [
+    "F4"
+   ]
+  },
+  {
+   "at": 14.0,
+   "text": "F4 refait ta DERNIÈRE action !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    3,
+    0,
+    3,
+    2
+   ]
+  },
+  {
+   "at": 10.0,
+   "range": [
+    5,
+    0,
+    5,
+    2
+   ]
+  },
+  {
+   "at": 12.2,
+   "range": [
+    8,
+    0,
+    8,
+    2
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 9.0,
+   "rows": [
+    3
+   ],
+   "fill": [
+    255,
+    235,
+    59
+   ],
+   "color": [
+    90,
+    70,
+    0
+   ]
+  },
+  {
+   "at": 10.9,
+   "rows": [
+    5
+   ],
+   "fill": [
+    255,
+    235,
+    59
+   ],
+   "color": [
+    90,
+    70,
+    0
+   ]
+  },
+  {
+   "at": 13.0,
+   "rows": [
+    8
+   ],
+   "fill": [
+    255,
+    235,
+    59
+   ],
+   "color": [
+    90,
+    70,
+    0
+   ]
+  }
+ ],
+ "result_caption": "3 articles sous le seuil en jaune, sans repasser par le menu !",
+ "explain": [
+  [
+   "F4 répète : couleur, gras, bordure, insérer une ligne…",
+   "yellow"
+  ],
+  [
+   "Portable : Fn+F4 si F4 ne réagit pas",
+   "blue"
+  ],
+  [
+   "Ctrl+Y fait la même chose",
+   "green"
+  ],
+  [
+   "Dans une formule, F4 met les $ : autre usage",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quel raccourci utilises-tu le plus ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
