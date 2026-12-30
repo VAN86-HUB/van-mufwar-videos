@@ -1,0 +1,176 @@
+{
+ "theme": "terre",
+ "layout": "banner",
+ "music": "marimba",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "GRAPHIQUE • 6H",
+ "file": "Charbon_MbanzaNgungu.xlsx",
+ "hook": "Tu devines les chiffres de ton graphique à l'œil ?",
+ "question": "Dépôt de charbon à Mbanza-Ngungu : sacs vendus par semaine en décembre",
+ "headers": [
+  "Semaine",
+  "Sacs vendus"
+ ],
+ "col_ratio": [
+  0.55,
+  0.45
+ ],
+ "right_cols": [
+  1
+ ],
+ "rows": [
+  [
+   "Semaine 1",
+   "142"
+  ],
+  [
+   "Semaine 2",
+   "118"
+  ],
+  [
+   "Semaine 3",
+   "165"
+  ],
+  [
+   "Semaine 4",
+   "97"
+  ],
+  [
+   "Semaine 5",
+   "131"
+  ]
+ ],
+ "charts": [
+  {
+   "at": 4.2,
+   "until": 11.6,
+   "labels": [
+    "Sem 1",
+    "Sem 2",
+    "Sem 3",
+    "Sem 4",
+    "Sem 5"
+   ],
+   "values": [
+    142,
+    118,
+    165,
+    97,
+    131
+   ],
+   "title": "Sacs vendus par semaine",
+   "color": [
+    180,
+    83,
+    9
+   ],
+   "data_labels": false,
+   "select_all": [
+    7.5,
+    11.6
+   ]
+  },
+  {
+   "at": 11.6,
+   "labels": [
+    "Sem 1",
+    "Sem 2",
+    "Sem 3",
+    "Sem 4",
+    "Sem 5"
+   ],
+   "values": [
+    142,
+    118,
+    165,
+    97,
+    131
+   ],
+   "title": "Sacs vendus par semaine",
+   "color": [
+    180,
+    83,
+    9
+   ],
+   "hl_color": [
+    22,
+    163,
+    74
+   ],
+   "highlight": 2,
+   "highlight_at": 13.2
+  }
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Clique sur le graphique"
+  },
+  {
+   "at": 9.0,
+   "text": "2. Bouton + à droite du graphique :",
+   "path": [
+    "+",
+    "Étiquettes de données"
+   ]
+  },
+  {
+   "at": 11.6,
+   "text": "3. Chaque barre affiche son chiffre !"
+  },
+  {
+   "at": 13.2,
+   "text": "Semaine 3 en tête : 165 sacs"
+  }
+ ],
+ "select": [
+  {
+   "at": 13.2,
+   "cell": [
+    4,
+    1
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 13.2,
+   "rows": [
+    4
+   ],
+   "fill": [
+    220,
+    252,
+    231
+   ],
+   "color": [
+    21,
+    128,
+    61
+   ]
+  }
+ ],
+ "result_caption": "Plus besoin de deviner : les chiffres sont sur les barres !",
+ "explain": [
+  [
+   "Bouton + › Étiquettes de données",
+   "yellow"
+  ],
+  [
+   "Ou : Création › Ajouter un élément",
+   "blue"
+  ],
+  [
+   "Petite flèche : au-dessus ou dedans",
+   "green"
+  ],
+  [
+   "Le chiffre suit si la donnée change",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Quel graphique veux-tu apprendre ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

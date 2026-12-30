@@ -1,0 +1,307 @@
+{
+ "theme": "lagon",
+ "layout": "card",
+ "music": "rumba",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "LOGIQUE • 18H",
+ "file": "Location_Baches_Matadi.xlsx",
+ "hook": "Ton SI dit « À temps »… pour une bâche jamais rendue ?",
+ "question": "Location de bâches et chaises à Matadi : qui a rendu le matériel à temps ?",
+ "headers": [
+  "Client",
+  "Prévu le",
+  "Rendu le",
+  "Statut"
+ ],
+ "col_ratio": [
+  0.29,
+  0.22,
+  0.22,
+  0.27
+ ],
+ "right_cols": [
+  1,
+  2
+ ],
+ "rows": [
+  [
+   "Lukusa Fils",
+   "05/12/2026",
+   "05/12/2026",
+   ""
+  ],
+  [
+   "Mavungu Rose",
+   "08/12/2026",
+   "10/12/2026",
+   ""
+  ],
+  [
+   "Nzuzi Patrick",
+   "12/12/2026",
+   "",
+   ""
+  ],
+  [
+   "Mbuku Esther",
+   "13/12/2026",
+   "12/12/2026",
+   ""
+  ],
+  [
+   "Lutete Daniel",
+   "19/12/2026",
+   "22/12/2026",
+   ""
+  ],
+  [
+   "Kiese Marie",
+   "20/12/2026",
+   "20/12/2026",
+   ""
+  ],
+  [
+   "Mpanzu Joël",
+   "24/12/2026",
+   "",
+   ""
+  ],
+  [
+   "Ndombasi Grâce",
+   "26/12/2026",
+   "29/12/2026",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Un SI simple : rendu après la date ?",
+   "fx": "=SI(C2>B2;\"En retard\";\"À temps\")",
+   "fx_dur": 1.6
+  },
+  {
+   "at": 9.9,
+   "text": "Piège : case vide = « À temps » !"
+  },
+  {
+   "at": 11.0,
+   "text": "2. Ajoute ESTVIDE dans un SI imbriqué",
+   "fx": "=SI(ESTVIDE(C2);\"Pas rendu\";SI(C2>B2;\"En retard\";\"À temps\"))",
+   "fx_dur": 2.2
+  },
+  {
+   "at": 13.8,
+   "text": "3 en retard, 2 bâches pas rendues"
+  }
+ ],
+ "fx_after": [
+  13.3,
+  "=SI(ESTVIDE(C2);\"Pas rendu\";SI(C2>B2;\"En retard\";\"À temps\"))"
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    3
+   ],
+   "until": 9.2
+  },
+  {
+   "at": 9.2,
+   "range": [
+    2,
+    3,
+    9,
+    3
+   ],
+   "until": 13.8
+  }
+ ],
+ "fills": [
+  {
+   "at": 9.2,
+   "cells": [
+    [
+     2,
+     3,
+     "À temps"
+    ],
+    [
+     3,
+     3,
+     "En retard"
+    ],
+    [
+     4,
+     3,
+     "À temps"
+    ],
+    [
+     5,
+     3,
+     "À temps"
+    ],
+    [
+     6,
+     3,
+     "En retard"
+    ],
+    [
+     7,
+     3,
+     "À temps"
+    ],
+    [
+     8,
+     3,
+     "À temps"
+    ],
+    [
+     9,
+     3,
+     "En retard"
+    ]
+   ],
+   "stagger": 0.05
+  },
+  {
+   "at": 13.3,
+   "cells": [
+    [
+     2,
+     3,
+     "À temps"
+    ],
+    [
+     3,
+     3,
+     "En retard"
+    ],
+    [
+     4,
+     3,
+     "Pas rendu"
+    ],
+    [
+     5,
+     3,
+     "À temps"
+    ],
+    [
+     6,
+     3,
+     "En retard"
+    ],
+    [
+     7,
+     3,
+     "À temps"
+    ],
+    [
+     8,
+     3,
+     "Pas rendu"
+    ],
+    [
+     9,
+     3,
+     "En retard"
+    ]
+   ],
+   "stagger": 0.05
+  }
+ ],
+ "paints": [
+  {
+   "at": 9.9,
+   "rows": [
+    4,
+    8
+   ],
+   "cols": [
+    2,
+    3
+   ],
+   "fill": [
+    255,
+    220,
+    220
+   ],
+   "color": [
+    200,
+    30,
+    30
+   ],
+   "until": 13.3
+  },
+  {
+   "at": 13.8,
+   "rows": [
+    3,
+    6,
+    9
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    255,
+    236,
+    179
+   ],
+   "color": [
+    150,
+    80,
+    0
+   ],
+   "stagger": 0.12
+  },
+  {
+   "at": 14.3,
+   "rows": [
+    4,
+    8
+   ],
+   "cols": [
+    0,
+    3
+   ],
+   "fill": [
+    255,
+    205,
+    210
+   ],
+   "color": [
+    183,
+    28,
+    28
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "result_caption": "Nzuzi et Mpanzu n'ont rien rendu : Excel le voit enfin !",
+ "explain": [
+  [
+   "Case vide = 0 : elle passe avant toute date",
+   "yellow"
+  ],
+  [
+   "ESTVIDE(C2) teste d'abord le vide",
+   "blue"
+  ],
+  [
+   "Le 2e SI ne compare que les dates saisies",
+   "green"
+  ],
+  [
+   "Un 3e SI ? « En avance » possible",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu loues du matériel toi aussi ?\nRaconte en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}
