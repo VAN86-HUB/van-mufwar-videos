@@ -1,0 +1,237 @@
+{
+ "theme": "violet",
+ "layout": "laptop",
+ "music": "piano",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "FORMULE DYNAMIQUE • 18H",
+ "file": "Primes_Kasangulu.xlsx",
+ "hook": "Classer tes agents par prime… sans afficher les montants ?",
+ "question": "Société de gardiennage à Kasangulu : le classement des primes de fin d'année",
+ "headers": [
+  "Agent",
+  "Poste",
+  "Prime ($)",
+  "Classement"
+ ],
+ "col_ratio": [
+  0.27,
+  0.22,
+  0.22,
+  0.29
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Mukendi Paul",
+   "Gardien",
+   "120",
+   ""
+  ],
+  [
+   "Kabasele Rita",
+   "Secrétaire",
+   "180",
+   ""
+  ],
+  [
+   "Lokwa Jean",
+   "Chauffeur",
+   "150",
+   ""
+  ],
+  [
+   "Mbala Sarah",
+   "Comptable",
+   "250",
+   ""
+  ],
+  [
+   "Nsimba Eric",
+   "Gardien",
+   "110",
+   ""
+  ],
+  [
+   "Tshala Nadine",
+   "Caissière",
+   "200",
+   ""
+  ],
+  [
+   "Kalala Alain",
+   "Superviseur",
+   "300",
+   ""
+  ],
+  [
+   "Bokeli Ruth",
+   "Gardien",
+   "130",
+   ""
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. En D2, une seule formule :",
+   "fx": "=TRIERPAR(A2:A9;C2:C9;-1)",
+   "fx_dur": 1.6
+  },
+  {
+   "at": 10.2,
+   "text": "2. Entrée : la liste se remplit toute seule !"
+  },
+  {
+   "at": 12.0,
+   "text": "-1 = de la plus grosse prime à la plus petite"
+  },
+  {
+   "at": 13.9,
+   "text": "Le classement ne montre aucun montant"
+  }
+ ],
+ "fx_after": [
+  9.7,
+  "=TRIERPAR(A2:A9;C2:C9;-1)"
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    2,
+    3
+   ],
+   "until": 9.7
+  },
+  {
+   "at": 9.7,
+   "range": [
+    2,
+    3,
+    9,
+    3
+   ],
+   "until": 13.9
+  }
+ ],
+ "fills": [
+  {
+   "at": 9.7,
+   "cells": [
+    [
+     2,
+     3,
+     "Kalala Alain"
+    ],
+    [
+     3,
+     3,
+     "Mbala Sarah"
+    ],
+    [
+     4,
+     3,
+     "Tshala Nadine"
+    ],
+    [
+     5,
+     3,
+     "Kabasele Rita"
+    ],
+    [
+     6,
+     3,
+     "Lokwa Jean"
+    ],
+    [
+     7,
+     3,
+     "Bokeli Ruth"
+    ],
+    [
+     8,
+     3,
+     "Mukendi Paul"
+    ],
+    [
+     9,
+     3,
+     "Nsimba Eric"
+    ]
+   ],
+   "stagger": 0.1
+  }
+ ],
+ "paints": [
+  {
+   "at": 12.0,
+   "rows": [
+    8,
+    5,
+    7
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    250,
+    232,
+    255
+   ],
+   "color": [
+    134,
+    25,
+    143
+   ],
+   "stagger": 0.2,
+   "until": 13.9
+  },
+  {
+   "at": 13.9,
+   "rows": [
+    2,
+    3,
+    4
+   ],
+   "cols": [
+    3
+   ],
+   "fill": [
+    252,
+    231,
+    243
+   ],
+   "color": [
+    157,
+    23,
+    77
+   ],
+   "stagger": 0.15
+  }
+ ],
+ "result_caption": "Kalala, Mbala, Tshala sur le podium… et les primes restent privées !",
+ "explain": [
+  [
+   "TRIERPAR trie selon une colonne qu'il n'affiche pas",
+   "yellow"
+  ],
+  [
+   "Le tableau d'origine ne bouge pas",
+   "blue"
+  ],
+  [
+   "1 = croissant, -1 = décroissant",
+   "green"
+  ],
+  [
+   "Excel 365 / 2021 : la liste suit les changements",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu fais comment tes classements ?\nRéponds en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

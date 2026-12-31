@@ -1,0 +1,206 @@
+{
+ "theme": "soleil",
+ "layout": "classic",
+ "music": "electro",
+ "cta_style": "card",
+ "mode": "steps",
+ "badge": "FORMAT DE DATE • 6H",
+ "file": "Tontine_Mamans_Bandundu_2027.xlsx",
+ "hook": "05/06/2027… c'est quel jour de la semaine ?",
+ "question": "Tontine des mamans à Bandundu : le calendrier 2027 avec le jour en toutes lettres",
+ "headers": [
+  "Tour",
+  "Bénéficiaire",
+  "Date de réunion"
+ ],
+ "col_ratio": [
+  0.13,
+  0.39,
+  0.48
+ ],
+ "right_cols": [
+  0,
+  2
+ ],
+ "rows": [
+  [
+   "1",
+   "Mbo Thérèse",
+   "05/01/2027"
+  ],
+  [
+   "2",
+   "Ikwa Pauline",
+   "05/02/2027"
+  ],
+  [
+   "3",
+   "Mpia Charlotte",
+   "05/03/2027"
+  ],
+  [
+   "4",
+   "Ngobila Agnès",
+   "05/04/2027"
+  ],
+  [
+   "5",
+   "Mputu Brigitte",
+   "05/05/2027"
+  ],
+  [
+   "6",
+   "Lusamba Odile",
+   "05/06/2027"
+  ],
+  [
+   "7",
+   "Bolamba Jeanne",
+   "05/07/2027"
+  ],
+  [
+   "8",
+   "Nkoy Solange",
+   "05/08/2027"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Sélectionne les dates C2:C9"
+  },
+  {
+   "at": 9.4,
+   "text": "2. Ouvre Format de cellule :",
+   "keys": [
+    "Ctrl",
+    "1"
+   ]
+  },
+  {
+   "at": 11.4,
+   "text": "3. Personnalisée, tape :",
+   "path": [
+    "Personnalisée",
+    "jjjj j mmmm aaaa"
+   ]
+  },
+  {
+   "at": 14.0,
+   "text": "4. OK : le jour s'écrit tout seul !"
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "range": [
+    2,
+    2,
+    9,
+    2
+   ],
+   "until": 16.5
+  }
+ ],
+ "alerts": [
+  {
+   "at": 12.0,
+   "until": 13.9,
+   "title": "Format de cellule",
+   "message": "Personnalisée › Type :  jjjj j mmmm aaaa\nAperçu : mardi 5 janvier 2027",
+   "buttons": [
+    "OK",
+    "Annuler"
+   ],
+   "icon": "none"
+  }
+ ],
+ "fills": [
+  {
+   "at": 14.0,
+   "cells": [
+    [
+     2,
+     2,
+     "mardi 5 janvier 2027"
+    ],
+    [
+     3,
+     2,
+     "vendredi 5 février 2027"
+    ],
+    [
+     4,
+     2,
+     "vendredi 5 mars 2027"
+    ],
+    [
+     5,
+     2,
+     "lundi 5 avril 2027"
+    ],
+    [
+     6,
+     2,
+     "mercredi 5 mai 2027"
+    ],
+    [
+     7,
+     2,
+     "samedi 5 juin 2027"
+    ],
+    [
+     8,
+     2,
+     "lundi 5 juillet 2027"
+    ],
+    [
+     9,
+     2,
+     "jeudi 5 août 2027"
+    ]
+   ],
+   "stagger": 0.12
+  }
+ ],
+ "paints": [
+  {
+   "at": 15.0,
+   "rows": [
+    7
+   ],
+   "fill": [
+    255,
+    224,
+    178
+   ],
+   "color": [
+    150,
+    50,
+    0
+   ]
+  }
+ ],
+ "result_caption": "Réunion de juin un samedi : on le voit tout de suite !",
+ "explain": [
+  [
+   "jjjj = jour en lettres, mmmm = mois en lettres",
+   "yellow"
+  ],
+  [
+   "La date reste une vraie date : tri et calculs OK",
+   "blue"
+  ],
+  [
+   "jjj mmm donne « sam. juin » en court",
+   "green"
+  ],
+  [
+   "Bonne année 2027 à toute la tontine !",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu fais partie d'une tontine ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}
