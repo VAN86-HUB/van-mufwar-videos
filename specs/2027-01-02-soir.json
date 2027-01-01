@@ -1,0 +1,199 @@
+{
+ "theme": "bleu_nuit",
+ "layout": "card",
+ "music": "lofi_nuit",
+ "cta_style": "pulse",
+ "mode": "steps",
+ "badge": "TCD • 18H",
+ "file": "Moto_Taxis_Bunia.xlsx",
+ "hook": "Calculer la part de la coopérative DANS ton TCD ? Voici le secret",
+ "question": "Coopérative de taxis-motos à Bunia : la part de 20 % sur les recettes de chaque chauffeur",
+ "headers": [
+  "Chauffeur",
+  "Jour",
+  "Recette ($)"
+ ],
+ "col_ratio": [
+  0.44,
+  0.22,
+  0.34
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Dhedonga Jean",
+   "Lun",
+   "25"
+  ],
+  [
+   "Ngabu Alain",
+   "Lun",
+   "30"
+  ],
+  [
+   "Lokana Pierre",
+   "Lun",
+   "20"
+  ],
+  [
+   "Dhedonga Jean",
+   "Mar",
+   "35"
+  ],
+  [
+   "Ngabu Alain",
+   "Mar",
+   "28"
+  ],
+  [
+   "Lokana Pierre",
+   "Mar",
+   "22"
+  ],
+  [
+   "Dhedonga Jean",
+   "Mer",
+   "30"
+  ],
+  [
+   "Ngabu Alain",
+   "Mer",
+   "40"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "1. Ton TCD : recette par chauffeur"
+  },
+  {
+   "at": 9.6,
+   "text": "2. Clic dans le TCD, puis :",
+   "path": [
+    "Analyse du TCD",
+    "Champ calculé"
+   ]
+  },
+  {
+   "at": 11.4,
+   "text": "3. Nom Part_coop, formule =Recette*0,2"
+  },
+  {
+   "at": 13.4,
+   "text": "4. OK : la colonne se calcule toute seule !"
+  }
+ ],
+ "pivots": [
+  {
+   "at": 7.5,
+   "until": 13.4,
+   "caption": "Somme de Recette ($)",
+   "headers": [
+    "Chauffeur",
+    "Recette ($)"
+   ],
+   "rows": [
+    [
+     "Dhedonga Jean",
+     "90"
+    ],
+    [
+     "Lokana Pierre",
+     "42"
+    ],
+    [
+     "Ngabu Alain",
+     "98"
+    ],
+    [
+     "Total général",
+     "230"
+    ]
+   ],
+   "col_ratio": [
+    0.58,
+    0.42
+   ],
+   "first": 0.4,
+   "stagger": 0.25
+  },
+  {
+   "at": 13.4,
+   "no_slide": true,
+   "caption": "Nouveau champ : Part_coop",
+   "headers": [
+    "Chauffeur",
+    "Recette ($)",
+    "Part_coop"
+   ],
+   "rows": [
+    [
+     "Dhedonga Jean",
+     "90",
+     "18"
+    ],
+    [
+     "Lokana Pierre",
+     "42",
+     "8,4"
+    ],
+    [
+     "Ngabu Alain",
+     "98",
+     "19,6"
+    ],
+    [
+     "Total général",
+     "230",
+     "46"
+    ]
+   ],
+   "col_ratio": [
+    0.44,
+    0.28,
+    0.28
+   ],
+   "first": 0.3,
+   "stagger": 0.25,
+   "highlight": 3,
+   "highlight_at": 15.3
+  }
+ ],
+ "alerts": [
+  {
+   "at": 11.4,
+   "until": 13.3,
+   "title": "Insérer un champ calculé",
+   "message": "Nom :  Part_coop\nFormule :  =Recette*0,2",
+   "buttons": [
+    "OK",
+    "Annuler"
+   ],
+   "icon": "none"
+  }
+ ],
+ "result_caption": "46 $ pour la coopérative, calculés dans le TCD !",
+ "explain": [
+  [
+   "Le tableau source ne bouge pas",
+   "yellow"
+  ],
+  [
+   "Il suit les filtres du TCD",
+   "blue"
+  ],
+  [
+   "Il calcule sur les totaux",
+   "green"
+  ],
+  [
+   "Modifier : Analyse › Champ calculé",
+   "white"
+  ]
+ ],
+ "cta": "Suis @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Tu gères une coopérative ou une tontine ?\nDis-le en commentaire !",
+ "next": "Prochaine astuce demain à 6h"
+}

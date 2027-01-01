@@ -1,0 +1,292 @@
+{
+ "theme": "epure",
+ "layout": "banner",
+ "music": "likembe",
+ "cta_style": "bar",
+ "mode": "steps",
+ "badge": "NETTOYAGE • 6H",
+ "file": "Frais_Scolaires_Kisangani.xlsx",
+ "hook": "Ton total fait 0 ? Regarde les petits triangles verts…",
+ "question": "Complexe scolaire à Kisangani : les paiements copiés depuis le relevé de la banque",
+ "headers": [
+  "Élève",
+  "Classe",
+  "Payé ($)"
+ ],
+ "col_ratio": [
+  0.42,
+  0.22,
+  0.36
+ ],
+ "right_cols": [
+  2
+ ],
+ "rows": [
+  [
+   "Amisi Grâce",
+   "6e A",
+   "120"
+  ],
+  [
+   "Lokele Jonas",
+   "5e B",
+   "95"
+  ],
+  [
+   "Bolamba Ruth",
+   "6e A",
+   "150"
+  ],
+  [
+   "Assani Moïse",
+   "4e A",
+   "80"
+  ],
+  [
+   "Tuwa Esther",
+   "5e B",
+   "120"
+  ],
+  [
+   "Lingonga Paul",
+   "3e A",
+   "60"
+  ],
+  [
+   "Bosenge Nelly",
+   "6e A",
+   "150"
+  ],
+  [
+   "Kombozi Éric",
+   "4e A",
+   "100"
+  ],
+  [
+   "TOTAL",
+   "",
+   "0"
+  ]
+ ],
+ "steps": [
+  {
+   "at": 7.5,
+   "text": "=SOMME(C2:C9) donne 0 : ces montants sont du TEXTE",
+   "fx": "=SOMME(C2:C9)",
+   "fx_dur": 0.8
+  },
+  {
+   "at": 9.6,
+   "text": "1. Sélectionne les montants C2:C9",
+   "fx": "120",
+   "fx_dur": 0.05
+  },
+  {
+   "at": 11.2,
+   "text": "2. Clique sur le losange jaune",
+   "path": [
+    "Losange !",
+    "Convertir en nombre"
+   ],
+   "fx": "120",
+   "fx_dur": 0.05
+  },
+  {
+   "at": 13.3,
+   "text": "3. Les nombres passent à droite : Somme = 875",
+   "fx": "120",
+   "fx_dur": 0.05
+  },
+  {
+   "at": 14.6,
+   "text": "Le total se corrige tout seul !",
+   "fx": "=SOMME(C2:C9)",
+   "fx_dur": 0.05
+  }
+ ],
+ "select": [
+  {
+   "at": 7.5,
+   "cell": [
+    10,
+    2
+   ],
+   "until": 9.6
+  },
+  {
+   "at": 9.6,
+   "range": [
+    2,
+    2,
+    9,
+    2
+   ],
+   "until": 14.6
+  },
+  {
+   "at": 14.6,
+   "cell": [
+    10,
+    2
+   ]
+  }
+ ],
+ "triangles": [
+  {
+   "at": 0,
+   "until": 13.3,
+   "cells": [
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     2
+    ]
+   ],
+   "icon_cell": [
+    2,
+    2
+   ],
+   "icon_at": 11.2,
+   "click_at": 11.7
+  }
+ ],
+ "dropdowns": [
+  {
+   "at": 11.9,
+   "until": 13.3,
+   "cell": [
+    2,
+    2
+   ],
+   "x": [
+    400,
+    1020
+   ],
+   "items": [
+    "Nombre stocké sous forme de texte",
+    "Convertir en nombre",
+    "Aide sur cette erreur",
+    "Ignorer l'erreur"
+   ],
+   "pick": 1,
+   "hover_after": 0.5
+  }
+ ],
+ "fills": [
+  {
+   "at": 14.6,
+   "cells": [
+    [
+     10,
+     2,
+     "875"
+    ]
+   ]
+  }
+ ],
+ "paints": [
+  {
+   "at": 8.1,
+   "until": 14.6,
+   "rows": [
+    10
+   ],
+   "cols": [
+    2
+   ],
+   "fill": [
+    254,
+    226,
+    226
+   ],
+   "color": [
+    185,
+    28,
+    28
+   ]
+  },
+  {
+   "at": 14.6,
+   "rows": [
+    10
+   ],
+   "cols": [
+    0,
+    1,
+    2
+   ],
+   "fill": [
+    220,
+    252,
+    231
+   ],
+   "color": [
+    21,
+    128,
+    61
+   ]
+  }
+ ],
+ "status": [
+  {
+   "at": 9.9,
+   "until": 13.3,
+   "text": "Nb : 8",
+   "glow": false
+  },
+  {
+   "at": 13.4,
+   "until": 14.6,
+   "text": "Moyenne : 109,375   Nb : 8   Somme : 875"
+  }
+ ],
+ "result_caption": "0 → 875 $ : les 8 paiements comptent enfin !",
+ "explain": [
+  [
+   "Triangle vert = nombre stocké en texte",
+   "yellow"
+  ],
+  [
+   "Fréquent après un copier-coller (banque, WhatsApp)",
+   "blue"
+  ],
+  [
+   "Texte à gauche, vrai nombre à droite",
+   "green"
+  ],
+  [
+   "Sans losange ? Données › Convertir › Terminer",
+   "white"
+  ]
+ ],
+ "cta": "Abonne-toi à @bleuddymufwar : une astuce Excel chaque jour à 6h et 18h !",
+ "comment_cta": "Ça t'est déjà arrivé, le total à 0 ?\nRaconte en commentaire !",
+ "next": "Prochaine astuce à 18h"
+}

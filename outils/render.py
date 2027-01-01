@@ -48,6 +48,8 @@ Deux modes :
        (segment de TCD ; à pick_at seuls les boutons de pick restent actifs — combiner avec un 2e pivot "no_slide": true)
      "tips": [{"at": 13.4, "until": 15.3, "cell": [5, 2], "title": "Litres", "message": "..", "w": 500}]
        (bulle jaune « Message de saisie » de la validation des données, affichée sous la cellule)
+     "triangles": [{"at": 0, "until": 13.3, "cells": [[2, 2], ..], "icon_cell": [2, 2], "icon_at": 11.2, "click_at": 11.6}]
+       (triangles verts « nombre stocké sous forme de texte » : ces cellules sont alignées à gauche ; losange ⚠ à gauche de icon_cell)
      "status": [{"at": 12.0, "until": 14.6, "text": "Moyenne : …  Nb : 8  Somme : …", "glow": true}]
        (barre d'état en bas de la fenêtre : « Prêt » à gauche, statistiques de la sélection à droite)
 """
@@ -672,6 +674,10 @@ def main(spec_path, out_path):
                     mc = tuple(sp.get(key + "_color", (220, 38, 38) if key == "high" else (240, 140, 0)))
                     rr_ = 7 + 3 * (1 - ease((t - sp[key + "_at"] - k * 0.08) / 0.3)); px, py = pts[idx]
                     d.ellipse([px - rr_, py - rr_, px + rr_, py + rr_], fill=mc, outline=(255, 255, 255), width=2)
+    def is_text_num(r_excel, c, t):  # nombre stocké en texte (triangle vert actif) : aligné à gauche comme dans Excel
+        for tg in s.get("triangles", []):
+            if tg.get("at", 0) <= t < tg.get("until", 1e9) and [r_excel, c] in [list(x) for x in tg["cells"]]: return True
+        return False
     def current_step(t):
         cur = None
         for st in steps:
@@ -747,7 +753,7 @@ def main(spec_path, out_path):
                             a = ease((t - ta) / 0.35); tcol = tuple(int(cv * a + bv * (1 - a)) for cv, bv in zip(tcol, fill))
                     else:
                         v = str(rows[data_i][c])
-                    if c in s.get("right_cols", []): d.text((x1 - 12 - d.textlength(v, font=fcell), y0 + 15), v, font=fcell, fill=tcol)
+                    if c in s.get("right_cols", []) and not is_text_num(r, c, t): d.text((x1 - 12 - d.textlength(v, font=fcell), y0 + 15), v, font=fcell, fill=tcol)
                     else: d.text((x0 + 10, y0 + 15), v, font=fcell, fill=tcol)
             if r > 0:
                 y0 = cell_xy(0, r)[1]
@@ -794,6 +800,22 @@ def main(spec_path, out_path):
                     td.rectangle([x0, y0, x1, y1], fill=rgba(TH["sel"], 0.16))
                 d.rectangle([x0 - 2, y0 - 2, x1 + 2, y1 + 2], outline=TH["sel"], width=5)
                 d.rectangle([x1 - 7, y1 - 7, x1 + 7, y1 + 7], fill=TH["sel"])
+            for tg in s.get("triangles", []):  # triangles verts « Nombre stocké sous forme de texte » + losange d'erreur
+                if not (tg.get("at", 0) <= t < tg.get("until", 1e9)): continue
+                gc = tuple(tg.get("color", (0, 140, 60)))
+                for rr, cc in tg["cells"]:
+                    x0, y0, x1, y1 = cell_xy(cc, rr)
+                    d.polygon([(x0 + 3, y0 + 3), (x0 + 21, y0 + 3), (x0 + 3, y0 + 21)], fill=gc)
+                if tg.get("icon_cell") and t >= tg.get("icon_at", 1e9):
+                    rr, cc = tg["icon_cell"]; x0, y0, x1, y1 = cell_xy(cc, rr)
+                    a = ease((t - tg["icon_at"]) / 0.3); ix0, iy0 = x0 - 58, y0 + 6
+                    d.rectangle([ix0, iy0, ix0 + 50, iy0 + 50], fill=rgba((255, 255, 255), a), outline=rgba((150, 150, 150), a), width=2)
+                    cx_, cy_ = ix0 + 25, iy0 + 25
+                    d.polygon([(cx_, cy_ - 19), (cx_ + 19, cy_), (cx_, cy_ + 19), (cx_ - 19, cy_)], fill=rgba((255, 196, 0), a), outline=rgba((170, 120, 0), a))
+                    fe = font(26, True); d.text((cx_ - d.textlength("!", font=fe) / 2, cy_ - 16), "!", font=fe, fill=rgba((40, 30, 0), a))
+                    if t >= tg.get("click_at", 1e9) and t - tg["click_at"] < 0.5:
+                        pp = (t - tg["click_at"]) / 0.5
+                        d.ellipse([cx_ - 20 - 30 * pp, cy_ - 20 - 30 * pp, cx_ + 20 + 30 * pp, cy_ + 20 + 30 * pp], outline=rgba(TH["sel"], 1 - pp), width=4)
             for cg in s.get("circles", []):  # cercles rouges « Entourer les données non valides »
                 for k, ce in enumerate(cg["cells"]):
                     rr, cc = ce[0], ce[1]; t0 = cg["at"] + k * cg.get("stagger", 0.25)
